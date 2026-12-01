@@ -1,0 +1,1643 @@
+{
+  "fecha": "2026-12-01",
+  "generado": "2026-12-01T01:15:19+00:00",
+  "tipo_cambio": 3.465,
+  "tipo_cambio_fuente": "SUNAT",
+  "productos": [
+    {
+      "id": "kickee_pijama",
+      "marca": "Kickee Pants",
+      "nombre": "Pijama de bambú",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Baby Riddle",
+          "precio_usd": 8.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:7128235515506905718,productid:12345744440880148512,headlineOfferDocid:3017733292559225220,imageDocid:18432097343431750313,rds:PC_2182834143688924557|PROD_PC_2182834143688924557,gpcid:2182834143688924557,mid:576462912638136588,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Baby Footie",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": "75% OFF"
+        },
+        {
+          "tienda": "Little Labels Co",
+          "precio_usd": 15.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:10655455600389873198,productid:11410387057342418338,headlineOfferDocid:6424200755761688651,imageDocid:9968084585378963413,gpcid:2888090337697723881,mid:576462556127400634,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Footie",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Dreams of Cuteness",
+          "precio_usd": 15.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:7205444000835845493,headlineOfferDocid:7205444000835845493,imageDocid:14457249395802515301,rds:PC_7935842706288476747|PROD_PC_7935842706288476747,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Print Footie with Zipper - Bay Gingerbread, 0-3 Months",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "kickeepants",
+          "precio_usd": 15.3,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:2695780587271525866,productid:1207608350975510521,headlineOfferDocid:11512135765194905913,imageDocid:8065633954872407453,rds:PC_3533199036338123860|PROD_PC_3533199036338123860,gpcid:16352034631347856926,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "KicKee Pants Ruffle Fitted Footie Pajamas in Lotus Lightning at Nordstrom Rack",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": "64% OFF"
+        },
+        {
+          "tienda": "Kid's Anthem",
+          "precio_usd": 18.24,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:2558469680511226153,headlineOfferDocid:2558469680511226153,imageDocid:6352542876988609996,rds:PC_16632058195102892341|PROD_PC_16632058195102892341,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants | Zipper Footie | Agave 9/12M",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": "52% OFF"
+        },
+        {
+          "tienda": "BabySupermarket",
+          "precio_usd": 18.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:8767689404341084472,headlineOfferDocid:8767689404341084472,imageDocid:9896249726636236355,rds:PC_10654761521766072123|PROD_PC_10654761521766072123,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Seaside Blue Porthole Ruber Ducky 2 Way Zipper Footie Blue / 6-9 Mo",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": "49% OFF"
+        },
+        {
+          "tienda": "Pacifier Kids",
+          "precio_usd": 20.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:4567982945684231028,productid:1012951226787184882,headlineOfferDocid:12294526872932072286,imageDocid:14182343594983315494,gpcid:13967065389229564203,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Print Footie with 2 Way Zipper Stormy Sea Gingerbread Town by Kickee Pants",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": "50% OFF"
+        },
+        {
+          "tienda": "babygoroundinc",
+          "precio_usd": 35.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:9420829205718180071,productid:12722061008924263506,headlineOfferDocid:16591117484934914692,imageDocid:15567648489061319517,gpcid:4067113618187259845,mid:576462896874215124,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Natural Tractor and Grass Footie with Zipper",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Eden Lifestyle Boutique",
+          "precio_usd": 36.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:10143273841641599720,headlineOfferDocid:10143273841641599720,imageDocid:5144228821883125525,rds:PC_824620108738556625|PROD_PC_824620108738556625,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Print Footie with 2 Way Zipper in Blush Stork 0-3M",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Kids on King",
+          "precio_usd": 38.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:1818068887929999963,productid:13469546003689798344,headlineOfferDocid:2296408889470646532,imageDocid:3286018246579355400,rds:PC_14037504057568924342|PROD_PC_14037504057568924342,gpcid:10600442217070074636,mid:576462916609434197,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Print Footie with Zipper",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Ellington & French",
+          "precio_usd": 39.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:1582958590811616666,productid:10103753468703961677,headlineOfferDocid:10378103608276702786,imageDocid:705893406854943080,gpcid:16368645399746121201,mid:576462916900311633,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "KicKee Pants Baby Print Footie with Snaps",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Peek a Boo Baby",
+          "precio_usd": 39.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:17371328955766833824,productid:7043027697797172963,headlineOfferDocid:25742514875689766,imageDocid:17470112499090484943,rds:PC_7844101018212985544|PROD_PC_7844101018212985544,gpcid:8929616494368795261,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Baby Footie in Natural Bees & Honey | Print | Bamboo | KicKee Pants 12-18 M",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Zappos",
+          "precio_usd": 41.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:16502299985700508873,productid:15838918218444561784,headlineOfferDocid:8845887844595647995,imageDocid:38311888749240135,gpcid:6987480462112004994,mid:576462576599597343,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Baby KicKee Pants Footie with 2-Way Zipper",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Millie Bo Peep",
+          "precio_usd": 41.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:889267008384496234,headlineOfferDocid:889267008384496234,imageDocid:6742911675090978565,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "KicKee Pants - Print Footie with 2 Way Zipper in Moonlight Scandinavian Animals 3-6M",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Lil Rascals",
+          "precio_usd": 48.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:5278672334882742503,productid:10638021745508779126,headlineOfferDocid:10618128478297800980,imageDocid:603415219555119621,rds:PC_14037504057568924342|PROD_PC_14037504057568924342,gpcid:8181282565603478174,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Baby KicKee Pants Print Footie w/ 2 Way Zipper",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Kickee Pants",
+      "ofertas_lima": [],
+      "precio_usa_usd": 8.0,
+      "tienda_ganadora": "Baby Riddle",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:7128235515506905718,productid:12345744440880148512,headlineOfferDocid:3017733292559225220,imageDocid:18432097343431750313,rds:PC_2182834143688924557|PROD_PC_2182834143688924557,gpcid:2182834143688924557,mid:576462912638136588,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kickee Pants Baby Footie",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-27",
+      "nota_usa": "75% OFF",
+      "precio_lima_ref_pen": 270,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 35,
+      "venta_objetivo_pen": 248,
+      "margen_pen": 214,
+      "margen_pct": 86.1,
+      "estado": "VERDE",
+      "precio_usa_ayer": 8.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Baby Riddle"
+    },
+    {
+      "id": "halo_sleepsack",
+      "marca": "Halo",
+      "nombre": "Saco de dormir SleepSack",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Me 'n Mommy To Be",
+          "precio_usd": 9.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:14581984377795929569,headlineOfferDocid:14581984377795929569,imageDocid:4872519996753965701,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo Fleece SleepSack Swaddle Pink sz 3-6m",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Whatnot",
+          "precio_usd": 10.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:7359852528280349425,headlineOfferDocid:7359852528280349425,imageDocid:16756793401275574855,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo SleepSack Wearable Blanket Sage Green Fleece Back Is Best Moon Stars Large",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "eBay",
+          "precio_usd": 18.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:14864716789072012291,productid:18236441034684951389,headlineOfferDocid:4169878709251847404,imageDocid:840522927177245487,rds:PC_10743724719545818629|PROD_PC_10743724719545818629,gpcid:10743724719545818629,mid:576462912425587842,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Micro Fleece Sleepsack Swaddle",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "Lexicon Medical Supply Co",
+          "precio_usd": 18.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:5096600240576129855,productid:7979764209025965663,headlineOfferDocid:15480442808717793314,imageDocid:6598217719082720760,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Cotton SleepSack Wearable Blanket",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Depop",
+          "precio_usd": 20.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:2834593772340071471,productid:6314205337390293556,headlineOfferDocid:6876091272859877855,imageDocid:4876042039578950349,rds:PC_8742068502446822365|PROD_PC_8742068502446822365,gpcid:8742068502446822365,mid:576462914533409059,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo Sleepsack Swaddle Micro-Fleece",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "HALO Sleep",
+          "precio_usd": 26.24,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12607011949005768680,productid:4795270154226812528,headlineOfferDocid:425595890186634734,imageDocid:13346172103281996109,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo SleepSack Wearable Blanket",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Babylist",
+          "precio_usd": 27.96,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12607011949005768680,productid:4795270154226812528,headlineOfferDocid:81865115990810417,imageDocid:13346172103281996109,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo SleepSack Wearable Blanket",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "Target",
+          "precio_usd": 27.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:413102718140638813,productid:26171422784314097,headlineOfferDocid:17003001590190423331,imageDocid:14535130673798572565,rds:PC_4500276547896153356|PROD_PC_4500276547896153356,gpcid:4500276547896153356,mid:576462916466436659,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO SleepSack Wearable Blanket Velboa",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "Goldtex",
+          "precio_usd": 29.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:15571326880680751151,headlineOfferDocid:15571326880680751151,imageDocid:11854448831899986037,rds:PC_211131897989035573|PROD_PC_211131897989035573,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO SleepSack Wearable Blanket Midnight Moons Grey L",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "limolin",
+          "precio_usd": 32.36,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:5096600240576129855,productid:7979764209025965663,headlineOfferDocid:7873796464744123802,imageDocid:6598217719082720760,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Cotton SleepSack Wearable Blanket",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "10% OFF"
+        },
+        {
+          "tienda": "Albee Baby",
+          "precio_usd": 34.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:10619489948574111501,productid:1678852273471687339,headlineOfferDocid:855374484575753875,imageDocid:8459306071129859320,rds:PC_5839137378436160267|PROD_PC_5839137378436160267,gpcid:5839137378436160267,mid:576462568263820156,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo Cotton SleepSack Swaddle",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Zola",
+          "precio_usd": 34.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:5096600240576129855,productid:7979764209025965663,headlineOfferDocid:7445430360527004770,imageDocid:6598217719082720760,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Cotton SleepSack Wearable Blanket",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Macy's",
+          "precio_usd": 34.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:5096600240576129855,productid:7979764209025965663,headlineOfferDocid:255107802777203366,imageDocid:6598217719082720760,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Cotton SleepSack Wearable Blanket",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "NameDropperKids",
+          "precio_usd": 34.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:413102718140638813,productid:26171422784314097,headlineOfferDocid:13080466315881146879,imageDocid:14535130673798572565,rds:PC_4500276547896153356|PROD_PC_4500276547896153356,gpcid:4500276547896153356,mid:576462916466436659,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO SleepSack Wearable Blanket Velboa",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Kohl's",
+          "precio_usd": 35.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:9020234709168630316,productid:1971920724923431149,headlineOfferDocid:675945588565997526,imageDocid:12300576149434622983,rds:PC_1576702370962515801|PROD_PC_1576702370962515801,gpcid:1576702370962515801,mid:576462851343411993,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "HALO Supersoft Bamboo Sleepsack Wearable Blanket",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "Walmart",
+          "precio_usd": 37.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:10855922387058019748,productid:11129016959075516512,headlineOfferDocid:11358972716840127089,imageDocid:15494080204755201297,rds:PC_18222015725419429701|PROD_PC_18222015725419429701,gpcid:15067503909868450689,mid:576462918870735982,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo Disney Baby SleepSack Wearable Blanket Cotton",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Bed Bath & Beyond",
+          "precio_usd": 39.49,
+          "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:6514318577423300601,productid:17775822076697179814,headlineOfferDocid:7297191390873850190,imageDocid:16131707663133500457,rds:PC_5839137378436160267|PROD_PC_5839137378436160267,gpcid:3316588909526238688,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Halo Cotton SleepSack Swaddle",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": false,
+      "busqueda_lima": "Halo SleepSack",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 219.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/160136831/manta-swaddle-halo-sleepsack-ajustable-3-posiciones",
+          "titulo": "MANTA Swaddle HALO Sleepsack Ajustable 3 Posiciones"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 239.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/155608328/saco-de-dormir-halo-sleepsack-algodan-mediano-verde-unisex",
+          "titulo": "HALO Saco de Dormir SleepSack Algodan Mediano Verde Unisex"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 249.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/155611008/swaddle-halo-sleepsack-microfleece-crema-talla-s-unisex",
+          "titulo": "HALO Swaddle SleepSack Microfleece Crema Talla S Unisex"
+        }
+      ],
+      "precio_usa_usd": 9.99,
+      "tienda_ganadora": "Me 'n Mommy To Be",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:14581984377795929569,headlineOfferDocid:14581984377795929569,imageDocid:4872519996753965701,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Halo Fleece SleepSack Swaddle Pink sz 3-6m",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-11-28",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 219,
+      "tienda_lima_ref": "Falabella",
+      "costo_lima_pen": 43,
+      "venta_objetivo_pen": 201,
+      "margen_pen": 158,
+      "margen_pct": 78.5,
+      "estado": "VERDE",
+      "precio_usa_ayer": 9.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Me 'n Mommy To Be"
+    },
+    {
+      "id": "posh_peanut_swaddle",
+      "marca": "Posh Peanut",
+      "nombre": "Swaddle de bambú",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Mercari",
+          "precio_usd": 15.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:17663558468126745369,headlineOfferDocid:17663558468126745369,imageDocid:15469433867694807393,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh peanut NIB Rainbow Hearts Swaddle Blanket And Headband - New Kids | Color: Pink",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "eBay",
+          "precio_usd": 20.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:16881679365245224973,headlineOfferDocid:16881679365245224973,imageDocid:5742405275760191402,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Pink Rose Floral Bamboo Viscose Swaddle + Headwrap Set",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "Whatnot",
+          "precio_usd": 25.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:15042627548143560376,headlineOfferDocid:15042627548143560376,imageDocid:4352915457565815651,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh peanut swaddle vguc",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "Posh Peanut",
+          "precio_usd": 32.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:8298648195260499230,productid:11531634430850265209,headlineOfferDocid:350011787931407821,imageDocid:10888093254878089939,gpcid:3875149981474198573,mid:576462563928483393,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Girl's Hattie Picot Swaddle Headband Set",
+          "envio_gratis": true,
+          "fecha": "2026-11-26",
+          "nota": "15% OFF"
+        },
+        {
+          "tienda": "Maisonette",
+          "precio_usd": 38.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:14767824303099341180,productid:5697978116400508209,headlineOfferDocid:4903270312339552874,imageDocid:13994582540565405451,gpcid:14549986353678487702,mid:576462915810973487,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Swaddle Headband Set",
+          "envio_gratis": true,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "Posh Peanut (sitio oficial)",
+          "precio_usd": 38.0,
+          "url": "https://poshpeanut.com/products/vintage-pink-rose-swaddle-set",
+          "titulo": "Posh Peanut Swaddle & Headband Set | Vintage Pink Rose | Floral Baby Girl Swaddle",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Mom's Milk Boutique",
+          "precio_usd": 42.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:14748119356387706349,productid:10088354969964611706,headlineOfferDocid:17053466814676925024,imageDocid:13908299190455792323,rds:PC_17403301191176313915|PROD_PC_17403301191176313915,gpcid:17403301191176313915,mid:576462566973196662,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Swaddle Beanie Set",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 45.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:12297717299932151318,headlineOfferDocid:12297717299932151318,imageDocid:7935113228425479420,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut One Pieces | Posh Peanut Amethyst Swaddle (No Headwrap) | Color: Purple | Size: Newborn | Pm-95254173's Closet",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "mercari",
+          "precio_usd": 65.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:1416884939793965930,headlineOfferDocid:1416884939793965930,imageDocid:4580845745466160302,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut country Rose swaddle and headwrap set NIB",
+          "envio_gratis": false,
+          "fecha": "2026-11-26",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Posh Peanut swaddle",
+      "ofertas_lima": [],
+      "precio_usa_usd": 15.0,
+      "tienda_ganadora": "Mercari",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:17663558468126745369,headlineOfferDocid:17663558468126745369,imageDocid:15469433867694807393,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Posh peanut NIB Rainbow Hearts Swaddle Blanket And Headband - New Kids | Color: Pink",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-26",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 290,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 65,
+      "venta_objetivo_pen": 267,
+      "margen_pen": 202,
+      "margen_pct": 75.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 15.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Mercari"
+    },
+    {
+      "id": "posh_peanut_enterizo",
+      "marca": "Posh Peanut",
+      "nombre": "Enterizo de bambú estampado",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Posh Peanut",
+          "precio_usd": 15.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:17412890554880106619,productid:13084175135629970453,headlineOfferDocid:2360577284124802775,imageDocid:6719086477135056070,gpcid:11292266142873678143,mid:576462894550251539,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Baby Baby Black Pointelle Footie Ruffled Zippered One Piece",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": "58% OFF"
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Posh Peanut",
+      "ofertas_lima": [],
+      "precio_usa_usd": 15.0,
+      "tienda_ganadora": "Posh Peanut",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:17412890554880106619,productid:13084175135629970453,headlineOfferDocid:2360577284124802775,imageDocid:6719086477135056070,gpcid:11292266142873678143,mid:576462894550251539,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Posh Peanut Baby Baby Black Pointelle Footie Ruffled Zippered One Piece",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-27",
+      "nota_usa": "58% OFF",
+      "precio_lima_ref_pen": 290,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 65,
+      "venta_objetivo_pen": 267,
+      "margen_pen": 202,
+      "margen_pct": 75.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 15.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Posh Peanut"
+    },
+    {
+      "id": "hanna_pijama",
+      "marca": "Hanna Andersson",
+      "nombre": "Pijama de algodón orgánico",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 20.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:15342493970539801716,headlineOfferDocid:15342493970539801716,imageDocid:13415955150570470983,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson Pajamas | Hanna Andersson Moon And Back Newborn Organic Cotton Footless Pajamas New | Color: Blue/Green | Size: Newborn | Tjhagg's",
+          "envio_gratis": false,
+          "fecha": "2026-11-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Hanna Andersson",
+          "precio_usd": 22.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:1939520811319223950,productid:4402015842370278117,headlineOfferDocid:15881073323320420743,imageDocid:6956294953509278840,rds:PC_1014524020930663389|PROD_PC_1014524020930663389,gpcid:1014524020930663389,mid:576462896448450929,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson HannaJams Sleeper Pajamas in 100% Organic Combed Cotton Baby Girls'",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": "50% OFF"
+        },
+        {
+          "tienda": "Zappos",
+          "precio_usd": 35.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:15496004837274588235,productid:10145734190399038065,headlineOfferDocid:4574986019764032368,imageDocid:6153250558323647427,rds:PC_1610242805139682323|PROD_PC_1610242805139682323,gpcid:4372731260324335722,mid:576462888309710033,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson Long John Pajama Set",
+          "envio_gratis": true,
+          "fecha": "2026-11-27",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Hanna Andersson pijama",
+      "ofertas_lima": [],
+      "precio_usa_usd": 20.0,
+      "tienda_ganadora": "Poshmark",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:15342493970539801716,headlineOfferDocid:15342493970539801716,imageDocid:13415955150570470983,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Hanna Andersson Pajamas | Hanna Andersson Moon And Back Newborn Organic Cotton Footless Pajamas New | Color: Blue/Green | Size: Newborn | Tjhagg's",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-27",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 310,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 87,
+      "venta_objetivo_pen": 285,
+      "margen_pen": 199,
+      "margen_pct": 69.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 20.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Poshmark"
+    },
+    {
+      "id": "carters_pants4",
+      "marca": "Carter's",
+      "nombre": "Pack pantalones x4 (control)",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Carter's",
+          "precio_usd": 3.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:6671944027479537952,productid:15692912051422284427,headlineOfferDocid:11980642252349363152,imageDocid:11746506483234487161,rds:PC_17796970355685663464|PROD_PC_17796970355685663464,gpcid:17796970355685663464,mid:576462916875122198,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Baby Boy Racecar Fleece Pants",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": "75% OFF"
+        }
+      ],
+      "lima_estimado": false,
+      "busqueda_lima": "Carters pantalon pack x4 bebe",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 59.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 59.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 59.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993846/pantalon-buzo-bebe-nino-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
+        }
+      ],
+      "precio_usa_usd": 3.99,
+      "tienda_ganadora": "Carter's",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:6671944027479537952,productid:15692912051422284427,headlineOfferDocid:11980642252349363152,imageDocid:11746506483234487161,rds:PC_17796970355685663464|PROD_PC_17796970355685663464,gpcid:17796970355685663464,mid:576462916875122198,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Carter's Baby Boy Racecar Fleece Pants",
+      "envio_gratis": true,
+      "fecha_precio_usa": null,
+      "nota_usa": "75% OFF",
+      "precio_lima_ref_pen": 60,
+      "tienda_lima_ref": "Falabella",
+      "costo_lima_pen": 17,
+      "venta_objetivo_pen": 55,
+      "margen_pen": 38,
+      "margen_pct": 68.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 3.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Carter's"
+    },
+    {
+      "id": "kyte_sleep_bag",
+      "marca": "Kyte Baby",
+      "nombre": "Saco de dormir 1.0 TOG",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Me 'n Mommy To Be",
+          "precio_usd": 21.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:6393786360741640309,productid:18098927307064713899,headlineOfferDocid:14345057802814291774,imageDocid:10722881059800456124,gpcid:15628690997798452705,mid:576462916373348780,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby 1.0 TOG Bamboo Sleep Bag Blue sz M",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Bloomingdale's",
+          "precio_usd": 43.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:15464840920723685752,headlineOfferDocid:15464840920723685752,imageDocid:2551943230750491288,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Sleep Bag 1.0 - Baby - Green - Size Medium - Sage",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 47.59,
+          "url": "https://www.amazon.com/dp/B07PH258LW",
+          "titulo": "KYTE BABY Sleep Bag 1.0 TOG, Rayon Made From Bamboo Wearable Blanket, Dual Zipper For Infants And Toddlers Nursery Essentials",
+          "envio_gratis": true,
+          "fecha": "2026-11-26",
+          "nota": ""
+        },
+        {
+          "tienda": "The Natural Baby Company",
+          "precio_usd": 52.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:5881728874298691354,headlineOfferDocid:5881728874298691354,imageDocid:2060911910642600634,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Sleep Bag 1.0, M / Midnight",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": "10% OFF"
+        },
+        {
+          "tienda": "Zola",
+          "precio_usd": 54.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:1040801533017034516,headlineOfferDocid:1040801533017034516,imageDocid:12140829867512361339,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Baby Sleep Bag 1.0 TOG - Storm",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Kyte Baby",
+          "precio_usd": 55.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:14555945803292498959,productid:13525268599278544541,headlineOfferDocid:14769455006992238228,imageDocid:16227521649255278270,rds:PC_4242550849617944146|PROD_PC_4242550849617944146,gpcid:4242550849617944146,mid:576462917255681709,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby 1.0 Sleep Baby Sleep Bag",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Nordstrom",
+          "precio_usd": 55.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:16191508972670172038,productid:6675168753166680112,headlineOfferDocid:82080306469684346,imageDocid:6346466358749176591,gpcid:12203767471320195549,mid:576462918753173766,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte BABY Sleep Bag in Sage 1.0 TOG S",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Kyte Baby (sitio oficial)",
+          "precio_usd": 55.0,
+          "url": "https://kytebaby.com/products/sleep-bag-in-oat-1-0",
+          "titulo": "Sleep Bag in Oat 1.0 TOG | Bamboo Sleep Sack | Kyte Baby",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Lullaby Lane",
+          "precio_usd": 55.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:8211863726099638264,headlineOfferDocid:8211863726099638264,imageDocid:790557856406398450,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby - 1.0 Tog Sleep Bag - Sienna",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Kyte Baby sleep bag",
+      "ofertas_lima": [],
+      "precio_usa_usd": 21.99,
+      "tienda_ganadora": "Me 'n Mommy To Be",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:6393786360741640309,productid:18098927307064713899,headlineOfferDocid:14345057802814291774,imageDocid:10722881059800456124,gpcid:15628690997798452705,mid:576462916373348780,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kyte Baby 1.0 TOG Bamboo Sleep Bag Blue sz M",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-11-25",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 320,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 95,
+      "venta_objetivo_pen": 294,
+      "margen_pen": 199,
+      "margen_pct": 67.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 21.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Me 'n Mommy To Be"
+    },
+    {
+      "id": "aden_anais_muselina",
+      "marca": "Aden",
+      "nombre": "Manta muselina pack x4",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Mercari",
+          "precio_usd": 22.81,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:1740450836579712714,headlineOfferDocid:1740450836579712714,imageDocid:17275603630867702404,rds:PC_15496267446045057788|PROD_PC_15496267446045057788,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "aden & anais Swaddle 4-pack By Aden + Anais - New Kids | Color: Pink/Gray | Size: l",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": "18% OFF"
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 25.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:6832392557523938613,headlineOfferDocid:6832392557523938613,imageDocid:6821937488900570070,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Accessories | Aden + Anais Piece Of My Heart Classic Muslin Swaddles 4-Pack Muslin Swaddles | Color: Green/Pink | Size: Osbb | Pgold82's",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": "37% OFF"
+        },
+        {
+          "tienda": "eBay",
+          "precio_usd": 28.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:6060523371454923520,headlineOfferDocid:6060523371454923520,imageDocid:9262712221427397153,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Essentials Muslin Swaddle Blankets 4 Pack 44x44\"",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Depop",
+          "precio_usd": 28.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:2178302693461700654,headlineOfferDocid:2178302693461700654,imageDocid:4780820472629074402,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais 100% Cotton Muslin Swaddle Blankets 4 Pack, 44x44",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "HALO Sleep",
+          "precio_usd": 29.96,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:8750611570744009761,productid:12654447387943147604,headlineOfferDocid:17457442529702274516,imageDocid:5844236425545700493,rds:PC_13265710530774815814|PROD_PC_13265710530774815814,gpcid:5557218545339497636,mid:576462918731448677,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "aden + anais Muslin Swaddle",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Babylist",
+          "precio_usd": 39.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:6624636577516682795,productid:14041900226812293993,headlineOfferDocid:9447660711248308868,imageDocid:9540621307900330698,rds:PC_13632312283465526892|PROD_PC_13632312283465526892,gpcid:13632312283465526892,mid:576462783972531714,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Swaddle",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Target",
+          "precio_usd": 39.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:12386994838559953707,productid:3335000085755754453,headlineOfferDocid:6669444569328792287,imageDocid:140909812484024148,rds:PC_13632312283465526892|PROD_PC_13632312283465526892,gpcid:2732936291507908562,mid:576462783972531714,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais essentials Cotton Muslin Swaddles",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Macrobaby",
+          "precio_usd": 39.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:6624636577516682795,productid:14041900226812293993,headlineOfferDocid:1202253713413456825,imageDocid:9540621307900330698,rds:PC_13632312283465526892|PROD_PC_13632312283465526892,gpcid:13632312283465526892,mid:576462783972531714,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Swaddle",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "mercari",
+          "precio_usd": 43.65,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:8128478266162840093,headlineOfferDocid:8128478266162840093,imageDocid:14587759201642032537,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden & Anais Dumbo New Heights Essentials Muslim Cotton Muslin 4 Pack Swaddles",
+          "envio_gratis": false,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Macy's",
+          "precio_usd": 54.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:16601603144570190162,productid:15260974233740729968,headlineOfferDocid:10440150554211826864,imageDocid:6902019813264518650,rds:PC_17198205482910672371|PROD_PC_17198205482910672371,gpcid:17198205482910672371,mid:576462916466585039,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Classic Swaddles Deco 4 Pack",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Giftagram",
+          "precio_usd": 58.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:16616217119773507771,headlineOfferDocid:16616217119773507771,imageDocid:2435262948639936741,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Classic Swaddles 4 Pack",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Satara Home & Baby",
+          "precio_usd": 59.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:10381504586677908355,headlineOfferDocid:10381504586677908355,imageDocid:18438522861931714320,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Cotton Muslin Swaddle -- 4-pack Outdoors",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Nordstrom",
+          "precio_usd": 59.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:6624636577516682795,productid:14041900226812293993,headlineOfferDocid:7188559369163303104,imageDocid:9540621307900330698,rds:PC_13632312283465526892|PROD_PC_13632312283465526892,gpcid:13632312283465526892,mid:576462783972531714,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Swaddle",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Just Hatched",
+          "precio_usd": 69.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:3945877084336011862,productid:15633536322435807164,headlineOfferDocid:17825464257147001590,imageDocid:12791582468573870521,rds:PC_13085576985814390136|PROD_PC_13085576985814390136,gpcid:13085576985814390136,mid:576462576354581687,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Aden + Anais Swaddle 4 Pack",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Aden Anais muselina",
+      "ofertas_lima": [],
+      "precio_usa_usd": 22.81,
+      "tienda_ganadora": "Mercari",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:1740450836579712714,headlineOfferDocid:1740450836579712714,imageDocid:17275603630867702404,rds:PC_15496267446045057788|PROD_PC_15496267446045057788,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "aden & anais Swaddle 4-pack By Aden + Anais - New Kids | Color: Pink/Gray | Size: l",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-28",
+      "nota_usa": "18% OFF",
+      "precio_lima_ref_pen": 310,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 99,
+      "venta_objetivo_pen": 285,
+      "margen_pen": 186,
+      "margen_pct": 65.4,
+      "estado": "VERDE",
+      "precio_usa_ayer": 22.81,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Mercari"
+    },
+    {
+      "id": "solly_fular",
+      "marca": "Solly Baby",
+      "nombre": "Fular elástico",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Solly Baby",
+          "precio_usd": 48.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:7091249062645253390,productid:841934696739035807,headlineOfferDocid:16955974029480267644,imageDocid:14861054687113445947,rds:PC_9929688567439947187|PROD_PC_9929688567439947187,gpcid:9929688567439947187,mid:576462826533478245,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Ballet Baby Wrap Carrier Newborn Ready",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": "35% OFF"
+        },
+        {
+          "tienda": "EcoBambino",
+          "precio_usd": 55.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:3757874482906460443,productid:1093324677563042981,headlineOfferDocid:2254818343788104320,imageDocid:7399793043197417509,gpcid:1552894403017262370,mid:576462917255460086,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Iconic Pink Wrap",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Babylist",
+          "precio_usd": 55.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:6933870827368359546,productid:7707609134220623221,headlineOfferDocid:10875325784344354946,imageDocid:280198772955102540,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:1989815685583268400,mid:576462918869870217,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Coastal Wrap Blue Solid",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Nordstrom",
+          "precio_usd": 55.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:12402361502478469557,productid:6106134902354059718,headlineOfferDocid:2004372103250070825,imageDocid:5025154996981904821,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Scheels",
+          "precio_usd": 62.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:3607423156228844810,productid:16339108037289556846,headlineOfferDocid:676062688875052503,imageDocid:11365630212287442934,gpcid:16839012193562999428,mid:576462576254177251,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Quincy Mae X Solly Baby Ditsy Wrap",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": "25% OFF"
+        },
+        {
+          "tienda": "Gratitude Collaborative",
+          "precio_usd": 65.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:18384682809050087684,headlineOfferDocid:18384682809050087684,imageDocid:2015100068283594753,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap - Jenni Kayne + Solly Baby",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "The Baby Cubby",
+          "precio_usd": 71.4,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:6067705731784669487,headlineOfferDocid:6067705731784669487,imageDocid:5229325759636584957,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap | The Baby Cubby Blush Floret",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": "15% OFF"
+        },
+        {
+          "tienda": "NYT Wirecutter Store",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14289088553351418722,headlineOfferDocid:14289088553351418722,imageDocid:3374282889909380510,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap Basil",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "LIV & Company",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:4901771233682514593,headlineOfferDocid:4901771233682514593,imageDocid:4457251221722924692,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby - Taupe Floral Baby Carrier Wrap",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Cottontails Cloth Diaper Service",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:7714297938139747031,headlineOfferDocid:7714297938139747031,imageDocid:16980076138926938443,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Stretchy Wrap",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Dearly",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:13484080692602628765,headlineOfferDocid:13484080692602628765,imageDocid:9186149534965262271,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap - Ballet | Lightweight Baby Carrier Wrap",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Chicke baby & kids",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:9886341102361150681,headlineOfferDocid:9886341102361150681,imageDocid:3518564048433988390,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap - Orion",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Solly Baby (sitio oficial)",
+          "precio_usd": 74.0,
+          "url": "https://sollybaby.com/products/wrap-driftwood-stripe",
+          "titulo": "Solly Baby Driftwood Stripe Wrap",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Crate & Kids",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:4074239476672015837,productid:16414572699254799178,headlineOfferDocid:6186143037590751343,imageDocid:5213024901585901317,rds:PC_9282242912324524459|PROD_PC_9282242912324524459,gpcid:9282242912324524459,mid:576462918712351097,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Orion Baby Wrap Carrier Newborn Ready",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "west elm",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:14899566191183619799,productid:624038731542886696,headlineOfferDocid:11159243983323471012,imageDocid:8568482616312448833,gpcid:16190759108630757299,mid:576462916363636319,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "West Elm Solly Baby Wrap",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "The Kangaroo Pouch",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:17091597981271832815,productid:14364063337828728470,headlineOfferDocid:2217749879912786575,imageDocid:12151348429519858224,gpcid:11262716289801887936,mid:576462576352807793,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Mist Wrap",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Pump Station & Nurtury",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:796919330376380225,headlineOfferDocid:796919330376380225,imageDocid:7898316513884860144,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap, Spelt",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Pacifier Kids",
+          "precio_usd": 74.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:7255982356983039398,headlineOfferDocid:7255982356983039398,imageDocid:9934991467447644831,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "The Wrap - Cottage Rose by Solly Baby",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Suite Child",
+          "precio_usd": 74.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:4857614742029255222,headlineOfferDocid:4857614742029255222,imageDocid:13729202507544681058,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap Ballet",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Kribs and Kradles",
+          "precio_usd": 76.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:7948546022002169997,headlineOfferDocid:7948546022002169997,imageDocid:6323674652622100496,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby | Wrap - Driftwood Stripe",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Babinski's Baby",
+          "precio_usd": 84.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:5314071659751746258,headlineOfferDocid:5314071659751746258,imageDocid:3835949185441792357,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap BLUETOILE",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Baby Bliss",
+          "precio_usd": 89.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:2198623380169671520,headlineOfferDocid:2198623380169671520,imageDocid:3015414675653582702,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap | Spelt",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Drool and Co",
+          "precio_usd": 90.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:17770693301640575453,headlineOfferDocid:17770693301640575453,imageDocid:8685570281795751708,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Wrap from Solly Baby | Color: Driftwood Stripe",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Mickey Roo Maternity & Nursery",
+          "precio_usd": 90.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:4568954268655424366,productid:4170688045961317906,headlineOfferDocid:11242432580268536607,imageDocid:5947066550738520500,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:10435420537851581777,mid:576462576717897415,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Solly Baby Cream Floral Wrap",
+          "envio_gratis": false,
+          "fecha": "2026-11-29",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Solly Baby fular",
+      "ofertas_lima": [],
+      "precio_usa_usd": 48.0,
+      "tienda_ganadora": "Solly Baby",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:7091249062645253390,productid:841934696739035807,headlineOfferDocid:16955974029480267644,imageDocid:14861054687113445947,rds:PC_9929688567439947187|PROD_PC_9929688567439947187,gpcid:9929688567439947187,mid:576462826533478245,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Solly Baby Ballet Baby Wrap Carrier Newborn Ready",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-29",
+      "nota_usa": "35% OFF",
+      "precio_lima_ref_pen": 490,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 208,
+      "venta_objetivo_pen": 451,
+      "margen_pen": 243,
+      "margen_pct": 53.9,
+      "estado": "VERDE",
+      "precio_usa_ayer": 48.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Solly Baby"
+    },
+    {
+      "id": "freshly_picked_zapatos",
+      "marca": "Freshly Picked",
+      "nombre": "Zapatos primeros pasos",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Freshly Picked",
+          "precio_usd": 45.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=catalogid:9972853156412698223,productid:18179539640499311333,headlineOfferDocid:3322631591323635434,imageDocid:16566772463004520039,rds:PC_14973251441155618080|PROD_PC_14973251441155618080,gpcid:11521181306837460618,mid:576462917476251959,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Platinum Moccasin Baby Shoe - Infant | 2 | Freshly Picked",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "23% OFF"
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Freshly Picked",
+      "ofertas_lima": [],
+      "precio_usa_usd": 45.0,
+      "tienda_ganadora": "Freshly Picked",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=catalogid:9972853156412698223,productid:18179539640499311333,headlineOfferDocid:3322631591323635434,imageDocid:16566772463004520039,rds:PC_14973251441155618080|PROD_PC_14973251441155618080,gpcid:11521181306837460618,mid:576462917476251959,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Platinum Moccasin Baby Shoe - Infant | 2 | Freshly Picked",
+      "envio_gratis": false,
+      "fecha_precio_usa": null,
+      "nota_usa": "23% OFF",
+      "precio_lima_ref_pen": 420,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 195,
+      "venta_objetivo_pen": 386,
+      "margen_pen": 191,
+      "margen_pct": 49.6,
+      "estado": "VERDE",
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
+    },
+    {
+      "id": "kyte_enterizo",
+      "marca": "Kyte Baby",
+      "nombre": "Enterizo de bambú",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "The Natural Baby Company",
+          "precio_usd": 28.8,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:3778835280741760481,productid:3765722056629483886,headlineOfferDocid:4233578003139232535,imageDocid:7745118065133928910,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,gpcid:1115364412698567995,mid:576462912382143117,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Zippered Romper",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 30.39,
+          "url": "https://www.amazon.com/dp/B08284XQ64",
+          "titulo": "KYTE BABY Infant and Toddler Dual Zipper Romper, Ultra-Soft Rayon Made From Bamboo Sleeper, Boys and Girls Pajamas",
+          "envio_gratis": true,
+          "fecha": "2026-11-29",
+          "nota": ""
+        },
+        {
+          "tienda": "Mercari",
+          "precio_usd": 31.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:841750708798149438,headlineOfferDocid:841750708798149438,imageDocid:9208620668711145951,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kyte BABY Zip Romper - New - New Kids | Color: Blue | Size: 24 Months",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": "31% OFF"
+        },
+        {
+          "tienda": "Kyte Baby",
+          "precio_usd": 34.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:17611762213087303390,productid:15162102173389622426,headlineOfferDocid:7059457341205578374,imageDocid:12393312328797824001,rds:PC_9241437728971272704|PROD_PC_9241437728971272704,gpcid:9241437728971272704,mid:576462823840394285,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Bamboo Zippered Shortall Romper",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "English Country Market",
+          "precio_usd": 36.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:7081444627291131112,headlineOfferDocid:7081444627291131112,imageDocid:3926139955131978212,rds:PC_1896090760751700688|PROD_PC_1896090760751700688,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Zippered Footless Romper (Various Colors) | Kyte Baby Apricot / 3-6m",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Einstein's Attic Northport",
+          "precio_usd": 36.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:14169572690493054486,headlineOfferDocid:14169572690493054486,imageDocid:950401737766582685,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Zippered Romper in Eucalyptus 3-6 m",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Salchicha",
+          "precio_usd": 38.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:12163959818193045640,productid:5414443004977680261,headlineOfferDocid:5111494066289591610,imageDocid:15128972635988772735,gpcid:16208253040944868011,mid:576462916373191741,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Bamboo Zippered Romper in Home Run Print by Kyte Baby",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Babycakes Children's Boutique",
+          "precio_usd": 38.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:11989864315194837812,productid:11710425569016535218,headlineOfferDocid:1107457868426954027,imageDocid:582402848510063907,gpcid:13120336263324931992,mid:576462916359491988,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Bamboo Zippered Romper in Sugar Plum by Kyte Baby",
+          "envio_gratis": false,
+          "fecha": "2026-11-25",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Kyte Baby enterizo",
+      "ofertas_lima": [],
+      "precio_usa_usd": 28.8,
+      "tienda_ganadora": "The Natural Baby Company",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:3778835280741760481,productid:3765722056629483886,headlineOfferDocid:4233578003139232535,imageDocid:7745118065133928910,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,gpcid:1115364412698567995,mid:576462912382143117,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kyte Baby Zippered Romper",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-11-25",
+      "nota_usa": "20% OFF",
+      "precio_lima_ref_pen": 250,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 125,
+      "venta_objetivo_pen": 230,
+      "margen_pen": 105,
+      "margen_pct": 45.8,
+      "estado": "VERDE",
+      "precio_usa_ayer": 28.8,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "The Natural Baby Company"
+    },
+    {
+      "id": "kyte_pijama_bambu",
+      "marca": "Kyte Baby",
+      "nombre": "Pijama con cierre de bambú",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Princess and the Pea",
+          "precio_usd": 35.2,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:8605820213385348236,productid:10478259753150826811,headlineOfferDocid:15015261857257492378,imageDocid:4642482721010267622,rds:PC_602981423927261567|PROD_PC_602981423927261567,gpcid:602981423927261567,mid:576462917252587190,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Zippered Footie in Holiday Pups",
+          "envio_gratis": true,
+          "fecha": "2026-11-25",
+          "nota": ""
+        },
+        {
+          "tienda": "Kyte Baby (sitio oficial)",
+          "precio_usd": 38.0,
+          "url": "https://kytebaby.com/products/zippered-footie-in-taro",
+          "titulo": "Baby Zippered Footie Pajamas in Taro (Purple) | Kyte Baby",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Kyte Baby pijama",
+      "ofertas_lima": [],
+      "precio_usa_usd": 35.2,
+      "tienda_ganadora": "Princess and the Pea",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:8605820213385348236,productid:10478259753150826811,headlineOfferDocid:15015261857257492378,imageDocid:4642482721010267622,rds:PC_602981423927261567|PROD_PC_602981423927261567,gpcid:602981423927261567,mid:576462917252587190,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kyte Baby Zippered Footie in Holiday Pups",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-11-25",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 230,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 152,
+      "venta_objetivo_pen": 212,
+      "margen_pen": 59,
+      "margen_pct": 27.9,
+      "estado": "AMARILLO",
+      "precio_usa_ayer": 32.29,
+      "delta_pct_vs_ayer": 9.0,
+      "estado_ayer": "AMARILLO",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "kyte_toalla",
+      "marca": "Kyte Baby",
+      "nombre": "Toalla con capucha",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Amazon",
+          "precio_usd": 41.99,
+          "url": "https://www.amazon.com/dp/B0DLH67Z1D",
+          "titulo": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Kyte Baby toalla",
+      "ofertas_lima": [],
+      "precio_usa_usd": 41.99,
+      "tienda_ganadora": "Amazon",
+      "url_ganadora": "https://www.amazon.com/dp/B0DLH67Z1D",
+      "titulo_ganador": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-11-28",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 250,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 182,
+      "venta_objetivo_pen": 230,
+      "margen_pen": 48,
+      "margen_pct": 20.9,
+      "estado": "AMARILLO",
+      "precio_usa_ayer": 41.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "AMARILLO",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "skip_hop_mochila",
+      "marca": "Skip Hop",
+      "nombre": "Pañalera mochila",
+      "tc": 3.465,
+      "ranking_tiendas": [
+        {
+          "tienda": "Babylist",
+          "precio_usd": 78.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:4211015005548006553,productid:15103979681905998180,headlineOfferDocid:15937565107950613767,imageDocid:14409865267868220173,rds:PC_10807934512089617995|PROD_PC_10807934512089617995,gpcid:10807934512089617995,mid:576462891238342035,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Skip Hop Forma Backpack Diaper Bag - Black",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Target",
+          "precio_usd": 79.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:7460418315360714510,productid:3257648934021674773,headlineOfferDocid:13906246166948889845,imageDocid:1950195421657331871,rds:PC_14270724394297965420|PROD_PC_14270724394297965420,gpcid:14270724394297965420,mid:576462875869158752,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Skip Hop Forma Next Backpack Diaper Bag",
+          "envio_gratis": true,
+          "fecha": "2026-11-28",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": false,
+      "busqueda_lima": "Skip Hop pañalera mochila",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 279.3,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Rosado"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 279.3,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Verde"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 279.3,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/137957456/BOLSO-PANALERO-MAINFRAME-BLACK",
+          "titulo": "SKIP HOP Bolso Pañalero Mainframe Black"
+        },
+        {
+          "tienda": "Oechsle",
+          "precio_pen": 279.3,
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p",
+          "titulo": "Bolso Pañalero Skip Hop Forma Mauve Mist"
+        },
+        {
+          "tienda": "Oechsle",
+          "precio_pen": 279.3,
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-mainframe-black-2974513/p",
+          "titulo": "Bolso Pañalero Skip Hop Mainframe Black"
+        },
+        {
+          "tienda": "Oechsle",
+          "precio_pen": 279.3,
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-verde-salvia-2974531/p",
+          "titulo": "Bolso Pañalero Skip Hop Verde Salvia"
+        }
+      ],
+      "precio_usa_usd": 78.99,
+      "tienda_ganadora": "Babylist",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:4211015005548006553,productid:15103979681905998180,headlineOfferDocid:15937565107950613767,imageDocid:14409865267868220173,rds:PC_10807934512089617995|PROD_PC_10807934512089617995,gpcid:10807934512089617995,mid:576462891238342035,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Skip Hop Forma Backpack Diaper Bag - Black",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-11-28",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 279,
+      "tienda_lima_ref": "Falabella",
+      "costo_lima_pen": 342,
+      "venta_objetivo_pen": 257,
+      "margen_pen": -85,
+      "margen_pct": -33.1,
+      "estado": "ROJO",
+      "precio_usa_ayer": 78.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "ROJO",
+      "tienda_ayer": "Babylist"
+    },
+    {
+      "id": "little_sleepies_pack2",
+      "marca": "Little Sleepies",
+      "nombre": "Pijama de bambú",
+      "tc": 3.465,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Little Sleepies",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 210,
+      "tienda_lima_ref": "Referencia manual",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "ROJO",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "skip_hop_forma",
+      "marca": "Skip Hop",
+      "nombre": "Pañalera mochila Forma",
+      "tc": 3.465,
+      "ranking_tiendas": [],
+      "lima_estimado": false,
+      "busqueda_lima": "Skip Hop Forma",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 279.3,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Rosado"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 279.3,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Verde"
+        },
+        {
+          "tienda": "Oechsle",
+          "precio_pen": 279.3,
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p",
+          "titulo": "Bolso Pañalero Skip Hop Forma Mauve Mist"
+        }
+      ],
+      "precio_lima_ref_pen": 279,
+      "tienda_lima_ref": "Falabella",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "ROJO",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "ergobaby_omni360",
+      "marca": "Ergobaby",
+      "nombre": "Portabebé Omni 360",
+      "tc": 3.465,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Ergobaby Omni 360",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 1250,
+      "tienda_lima_ref": "Referencia manual",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "hatch_rest2",
+      "marca": "Hatch",
+      "nombre": "Luz de sueño Rest 2nd Gen",
+      "tc": 3.465,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Hatch Rest",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 520,
+      "tienda_lima_ref": "Referencia manual",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Mercari"
+    }
+  ],
+  "errores": [
+    {
+      "fuente": "mercadolibre",
+      "producto": "kyte_pijama_bambu",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "kyte_sleep_bag",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "kyte_enterizo",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "kyte_toalla",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "little_sleepies_pack2",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "posh_peanut_swaddle",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "posh_peanut_enterizo",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "kickee_pijama",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "hanna_pijama",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "halo_sleepsack",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "aden_anais_muselina",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "skip_hop_mochila",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "skip_hop_forma",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "solly_fular",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "ergobaby_omni360",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "hatch_rest2",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "freshly_picked_zapatos",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    },
+    {
+      "fuente": "mercadolibre",
+      "producto": "carters_pants4",
+      "error": "HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET"
+    }
+  ]
+}
