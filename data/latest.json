@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-02",
-  "generado": "2026-12-02T10:18:59+00:00",
-  "tipo_cambio": 3.476,
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03T14:38:23+00:00",
+  "tipo_cambio": 3.477,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
     {
       "id": "kickee_pijama",
       "marca": "Kickee Pants",
       "nombre": "Pijama de bambú",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Baby Riddle",
@@ -181,7 +181,7 @@
       "id": "halo_sleepsack",
       "marca": "Halo",
       "nombre": "Saco de dormir SleepSack",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -238,15 +238,6 @@
           "nota": "25% OFF"
         },
         {
-          "tienda": "Amazon",
-          "precio_usd": 27.96,
-          "url": "https://www.amazon.com/dp/B002L7Y30I",
-          "titulo": "HALO Sleepsack Plush Dot Velboa Wearable Blanket, TOG 1.5",
-          "envio_gratis": true,
-          "fecha": "2026-11-21",
-          "nota": ""
-        },
-        {
           "tienda": "Babylist",
           "precio_usd": 27.96,
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12607011949005768680,productid:4795270154226812528,headlineOfferDocid:81865115990810417,imageDocid:13346172103281996109,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
@@ -281,6 +272,15 @@
           "envio_gratis": true,
           "fecha": "2026-11-28",
           "nota": "10% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 34.95,
+          "url": "https://www.amazon.com/dp/B0DDZ1DNFZ",
+          "titulo": "HALO SleepSack, 100% Cotton Wearable Blanket, Swaddle Transition Sleeping Bag, TOG 0.5",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
         },
         {
           "tienda": "Albee Baby",
@@ -360,6 +360,12 @@
           "precio_pen": 249.0,
           "url": "https://www.falabella.com.pe/falabella-pe/product/155611008/swaddle-halo-sleepsack-microfleece-crema-talla-s-unisex",
           "titulo": "HALO Swaddle SleepSack Microfleece Crema Talla S Unisex"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 249.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/160136831/manta-swaddle-halo-sleepsack-ajustable-3-posiciones",
+          "titulo": "MANTA Swaddle HALO Sleepsack Ajustable 3 Posiciones"
         }
       ],
       "precio_usa_usd": 9.99,
@@ -382,129 +388,10 @@
       "tienda_ayer": "Me 'n Mommy To Be"
     },
     {
-      "id": "posh_peanut_swaddle",
-      "marca": "Posh Peanut",
-      "nombre": "Swaddle de bambú",
-      "tc": 3.476,
-      "ranking_tiendas": [
-        {
-          "tienda": "Mercari",
-          "precio_usd": 15.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:17663558468126745369,headlineOfferDocid:17663558468126745369,imageDocid:15469433867694807393,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh peanut NIB Rainbow Hearts Swaddle Blanket And Headband - New Kids | Color: Pink",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "eBay",
-          "precio_usd": 20.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:16881679365245224973,headlineOfferDocid:16881679365245224973,imageDocid:5742405275760191402,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut Pink Rose Floral Bamboo Viscose Swaddle + Headwrap Set",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "Whatnot",
-          "precio_usd": 25.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:15042627548143560376,headlineOfferDocid:15042627548143560376,imageDocid:4352915457565815651,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh peanut swaddle vguc",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "Posh Peanut",
-          "precio_usd": 32.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:8298648195260499230,productid:11531634430850265209,headlineOfferDocid:350011787931407821,imageDocid:10888093254878089939,gpcid:3875149981474198573,mid:576462563928483393,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut Girl's Hattie Picot Swaddle Headband Set",
-          "envio_gratis": true,
-          "fecha": "2026-11-26",
-          "nota": "15% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 38.0,
-          "url": "https://www.amazon.com/dp/B082XHRQSM",
-          "titulo": "Posh Peanut Newborn Baby Girl Swaddle & Headband Set, Vintage Pink Rose",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Maisonette",
-          "precio_usd": 38.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:14767824303099341180,productid:5697978116400508209,headlineOfferDocid:4903270312339552874,imageDocid:13994582540565405451,gpcid:14549986353678487702,mid:576462915810973487,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut Swaddle Headband Set",
-          "envio_gratis": true,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "Posh Peanut (sitio oficial)",
-          "precio_usd": 38.0,
-          "url": "https://poshpeanut.com/products/vintage-pink-rose-swaddle-set",
-          "titulo": "Posh Peanut Swaddle & Headband Set | Vintage Pink Rose | Floral Baby Girl Swaddle",
-          "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Mom's Milk Boutique",
-          "precio_usd": 42.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=catalogid:14748119356387706349,productid:10088354969964611706,headlineOfferDocid:17053466814676925024,imageDocid:13908299190455792323,rds:PC_17403301191176313915|PROD_PC_17403301191176313915,gpcid:17403301191176313915,mid:576462566973196662,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut Swaddle Beanie Set",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "Poshmark",
-          "precio_usd": 45.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:12297717299932151318,headlineOfferDocid:12297717299932151318,imageDocid:7935113228425479420,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut One Pieces | Posh Peanut Amethyst Swaddle (No Headwrap) | Color: Purple | Size: Newborn | Pm-95254173's Closet",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        },
-        {
-          "tienda": "mercari",
-          "precio_usd": 65.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:1416884939793965930,headlineOfferDocid:1416884939793965930,imageDocid:4580845745466160302,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut country Rose swaddle and headwrap set NIB",
-          "envio_gratis": false,
-          "fecha": "2026-11-26",
-          "nota": ""
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Posh Peanut swaddle",
-      "ofertas_lima": [],
-      "precio_usa_usd": 15.0,
-      "tienda_ganadora": "Mercari",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Posh Peanut swaddle&prds=productid:17663558468126745369,headlineOfferDocid:17663558468126745369,imageDocid:15469433867694807393,pvt:hg&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Posh peanut NIB Rainbow Hearts Swaddle Blanket And Headband - New Kids | Color: Pink",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-11-26",
-      "nota_usa": "",
-      "precio_lima_ref_pen": 290,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 65,
-      "venta_objetivo_pen": 267,
-      "margen_pen": 202,
-      "margen_pct": 75.6,
-      "estado": "VERDE",
-      "precio_usa_ayer": 15.0,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Mercari"
-    },
-    {
       "id": "posh_peanut_enterizo",
       "marca": "Posh Peanut",
       "nombre": "Enterizo de bambú estampado",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Posh Peanut",
@@ -514,15 +401,6 @@
           "envio_gratis": false,
           "fecha": "2026-11-27",
           "nota": "58% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 32.0,
-          "url": "https://www.amazon.com/dp/B09CK7248B",
-          "titulo": "Posh Peanut Baby Girl Footie Pajamas",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
         }
       ],
       "lima_estimado": true,
@@ -551,7 +429,7 @@
       "id": "hanna_pijama",
       "marca": "Hanna Andersson",
       "nombre": "Pijama de algodón orgánico",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Poshmark",
@@ -573,11 +451,11 @@
         },
         {
           "tienda": "Amazon",
-          "precio_usd": 28.0,
-          "url": "https://www.amazon.com/dp/B0H84ZC77D",
+          "precio_usd": 35.0,
+          "url": "https://www.amazon.com/dp/B0H85CHY44",
           "titulo": "Hanna Andersson HannaJams Baby Organic Cotton Long Sleeve Sleeper",
           "envio_gratis": true,
-          "fecha": "2026-11-21",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -616,7 +494,7 @@
       "id": "kyte_sleep_bag",
       "marca": "Kyte Baby",
       "nombre": "Saco de dormir 1.0 TOG",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -624,7 +502,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:12629562120651219864,headlineOfferDocid:12629562120651219864,imageDocid:6796898630225988823,rds:PC_4288268526210447366|PROD_PC_4288268526210447366,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 TOG Bamboo Sleep Bag Green sz M(9-18m)",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -633,7 +511,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:4349111244140519655,headlineOfferDocid:4349111244140519655,imageDocid:12815778812893736947,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte BABY Sleep Bag 1.0 - New Kids | Color: Gray/Purple",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": "27% OFF"
         },
         {
@@ -642,7 +520,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:2956852980379525885,productid:6718717337074882898,headlineOfferDocid:2231774386131751241,imageDocid:14282570277215543086,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,gpcid:18017425013435182712,mid:576462576309322660,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": "27% OFF"
         },
         {
@@ -651,7 +529,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:4095803239248557928,productid:3723752116624728576,headlineOfferDocid:8816009758643275487,imageDocid:6881926129327945387,rds:PC_4351698548629031139|PROD_PC_4351698548629031139,gpcid:4351698548629031139,mid:576462575966513315,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Sleep Bag 1.0 in Vintage Hockey by Kyte Baby",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -660,7 +538,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:3440812013005971337,productid:1154358346294907679,headlineOfferDocid:13105088177834956247,imageDocid:3758520359471630433,rds:PC_6294478752265857376|PROD_PC_6294478752265857376,gpcid:6294478752265857376,mid:576462917346668024,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -678,7 +556,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:2956852980379525885,productid:6718717337074882898,headlineOfferDocid:13710311434171203764,imageDocid:14282570277215543086,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,gpcid:18017425013435182712,mid:576462576309322660,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -687,7 +565,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:7108856278089182841,headlineOfferDocid:7108856278089182841,imageDocid:1010345870081861286,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby - 1.0 Tog Sleep Bag - Glacier",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -696,7 +574,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:2956852980379525885,productid:6718717337074882898,headlineOfferDocid:2595712608388214166,imageDocid:14282570277215543086,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,gpcid:18017425013435182712,mid:576462576309322660,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -705,7 +583,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:2956852980379525885,productid:6718717337074882898,headlineOfferDocid:17014642056889091909,imageDocid:14282570277215543086,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,gpcid:18017425013435182712,mid:576462576309322660,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -714,16 +592,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:13604358374714909708,productid:5288492752297174058,headlineOfferDocid:14088827656317487416,imageDocid:9591617355780663899,rds:PC_9888442520163826065|PROD_PC_9888442520163826065,gpcid:9888442520163826065,mid:576462918989801833,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Sleep Bag 1.0",
           "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 62.99,
-          "url": "https://www.amazon.com/dp/B076DGNW7Q",
-          "titulo": "KYTE BABY Sleep Bag 2.5 TOG, Rayon Made From Bamboo Wearable Blanket, Dual Zipper For Infants And Toddlers Nursery Essentials",
-          "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         }
       ],
@@ -735,7 +604,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:12629562120651219864,headlineOfferDocid:12629562120651219864,imageDocid:6796898630225988823,rds:PC_4288268526210447366|PROD_PC_4288268526210447366,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Kyte Baby 1.0 TOG Bamboo Sleep Bag Green sz M(9-18m)",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-02",
       "nota_usa": "",
       "precio_lima_ref_pen": 320,
       "tienda_lima_ref": "Referencia manual",
@@ -753,7 +622,7 @@
       "id": "kyte_enterizo",
       "marca": "Kyte Baby",
       "nombre": "Enterizo de bambú",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Mercari",
@@ -761,7 +630,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:5763734976273601022,headlineOfferDocid:5763734976273601022,imageDocid:2456168203444348571,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte BABY 18-24M Zippered Romper - New Kids | Color: White | Size: 24 Months",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": "40% OFF"
         },
         {
@@ -770,7 +639,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:13002013591681869989,productid:16897771655464350277,headlineOfferDocid:1849413327360594163,imageDocid:5623560184915086345,rds:PC_14745850086695070132|PROD_PC_14745850086695070132,gpcid:14745850086695070132,mid:576462917674809210,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Romper",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": "LOW PRICE"
         },
         {
@@ -779,7 +648,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:3219929342115908228,headlineOfferDocid:3219929342115908228,imageDocid:11223021778667970839,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Romper 0-3M",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -788,7 +657,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:140726024732342421,productid:14660759760847301255,headlineOfferDocid:11195421689484599347,imageDocid:6577304788184929950,rds:PC_11004824845342642125|PROD_PC_11004824845342642125,gpcid:11004824845342642125,mid:576462576360833591,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Zippered Sleeveless Romper in Mallard Duck Kyte Baby",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -797,7 +666,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:7615117868732799292,productid:2214320404302706733,headlineOfferDocid:16357307874368824915,imageDocid:12369301461621183048,rds:PC_3274286257495768539|PROD_PC_3274286257495768539,gpcid:5474803725375096214,mid:576462576359269229,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Zippered Romper in Midnight Kyte Baby",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -806,16 +675,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:14169572690493054486,headlineOfferDocid:14169572690493054486,imageDocid:950401737766582685,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Romper in Eucalyptus 3-6 m",
           "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 37.99,
-          "url": "https://www.amazon.com/dp/B08284XQ64",
-          "titulo": "KYTE BABY Infant and Toddler Dual Zipper Romper, Ultra-Soft Rayon Made From Bamboo Sleeper, Boys and Girls Pajamas",
-          "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -824,7 +684,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:7306229998868400603,productid:4416676935297858853,headlineOfferDocid:3424758186796864445,imageDocid:3886419226923339143,rds:PC_7674864400707382661|PROD_PC_7674864400707382661,gpcid:7674864400707382661,mid:576462916900932982,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Romper Eucalyptus",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -833,7 +693,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:5363821240010888630,productid:12178351176804428766,headlineOfferDocid:16865609020796048835,imageDocid:3360985827964623717,rds:PC_3194178263319371427|PROD_PC_3194178263319371427,gpcid:3194178263319371427,mid:576462916824636091,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Living Zippered Romper in Winter Wonderland",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         }
       ],
@@ -845,7 +705,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=productid:5763734976273601022,headlineOfferDocid:5763734976273601022,imageDocid:2456168203444348571,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,pvt:a&hl=en&gl=us&udm=28",
       "titulo_ganador": "Kyte BABY 18-24M Zippered Romper - New Kids | Color: White | Size: 24 Months",
       "envio_gratis": false,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-02",
       "nota_usa": "40% OFF",
       "precio_lima_ref_pen": 250,
       "tienda_lima_ref": "Referencia manual",
@@ -854,16 +714,16 @@
       "margen_pen": 152,
       "margen_pct": 66.0,
       "estado": "VERDE",
-      "precio_usa_ayer": 28.8,
-      "delta_pct_vs_ayer": -37.5,
+      "precio_usa_ayer": 18.0,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "The Natural Baby Company"
+      "tienda_ayer": "Mercari"
     },
     {
       "id": "aden_anais_muselina",
       "marca": "Aden",
       "nombre": "Manta muselina pack x4",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Mercari",
@@ -916,7 +776,7 @@
           "url": "https://www.amazon.com/dp/B0DVCGX73C",
           "titulo": "aden + anais Essentials Cotton Muslin Swaddle, Breathable Baby Blanket, Ideal for Boys, Girls, Newborns, Babies & Infants, Receiving Blanket, Soft and Lightweight Wrap, 4 Pack, Sage Woodland",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1027,7 +887,7 @@
       "id": "carters_pants4",
       "marca": "Carter's",
       "nombre": "Pack pantalones x4 (control)",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Carter's",
@@ -1037,15 +897,6 @@
           "envio_gratis": true,
           "fecha": "2026-12-01",
           "nota": "75% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 15.83,
-          "url": "https://www.amazon.com/dp/B073WLQT4Y",
-          "titulo": "Simple Joys by Carter's Baby Girls' 4-Pack Pant",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
         }
       ],
       "lima_estimado": false,
@@ -1111,7 +962,7 @@
       "id": "solly_fular",
       "marca": "Solly Baby",
       "nombre": "Fular elástico",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Solly Baby",
@@ -1175,15 +1026,6 @@
           "envio_gratis": true,
           "fecha": "2026-11-29",
           "nota": "15% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 74.0,
-          "url": "https://www.amazon.com/dp/B0DBN1CQ76",
-          "titulo": "Solly Baby Wrap, Newborn to Toddler Baby Carrier (8-25 Lbs), Basil",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
         },
         {
           "tienda": "NYT Wirecutter Store",
@@ -1362,46 +1204,10 @@
       "tienda_ayer": "Solly Baby"
     },
     {
-      "id": "ergobaby_omni360",
-      "marca": "Ergobaby",
-      "nombre": "Portabebé Omni 360",
-      "tc": 3.476,
-      "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 125.99,
-          "url": "https://www.amazon.com/dp/B0743L6R1T",
-          "titulo": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Ergobaby Omni 360",
-      "ofertas_lima": [],
-      "precio_usa_usd": 125.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0743L6R1T",
-      "titulo_ganador": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
-      "envio_gratis": true,
-      "fecha_precio_usa": null,
-      "nota_usa": "",
-      "precio_lima_ref_pen": 1250,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 547,
-      "venta_objetivo_pen": 1150,
-      "margen_pen": 603,
-      "margen_pct": 52.4,
-      "estado": "VERDE",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
       "id": "freshly_picked_zapatos",
       "marca": "Freshly Picked",
       "nombre": "Zapatos primeros pasos",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Freshly Picked",
@@ -1439,7 +1245,7 @@
       "id": "kyte_pijama_bambu",
       "marca": "Kyte Baby",
       "nombre": "Pijama con cierre de bambú",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Destination Baby & Kids",
@@ -1447,7 +1253,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:5022078620089522356,productid:1394247676603580230,headlineOfferDocid:4236471886648496181,imageDocid:17874245054900836498,gpcid:18152362419464575915,mid:576462784336873787,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte BABY Zippered Footie in Axolotl",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": "30% OFF"
         },
         {
@@ -1456,7 +1262,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:2406266214649026191,productid:3418984206470656032,headlineOfferDocid:8968155523942942912,imageDocid:11347894084995740004,rds:PC_14389059941354325016|PROD_PC_14389059941354325016,gpcid:14389059941354325016,mid:576462918959556158,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Zippered Footie in Mermaid by Kyte Baby",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1465,7 +1271,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:10515655471905249131,productid:15304432086664500027,headlineOfferDocid:9112000731866824832,imageDocid:14406808593915880035,rds:PC_10052940746259214168|PROD_PC_10052940746259214168,gpcid:10052940746259214168,mid:576462918990827968,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Footie in Oat Kyte Baby",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1474,7 +1280,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:5346114940124120737,headlineOfferDocid:5346114940124120737,imageDocid:8241728916146150837,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Footie - Jurassic (3-6M)",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1483,7 +1289,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:13232485282842615197,productid:8513405398448446332,headlineOfferDocid:12703225723745066813,imageDocid:14863844671147729622,rds:PC_12715774428374156868|PROD_PC_12715774428374156868,gpcid:14762356860477921277,mid:576462916492526034,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Snap Footie",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1492,7 +1298,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:975171716190109211,headlineOfferDocid:975171716190109211,imageDocid:1982892441605667208,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby | Zippered Footie",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1501,7 +1307,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:3757888024798926139,headlineOfferDocid:3757888024798926139,imageDocid:154750683005736641,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Footie 18-24m / Midnight Party",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1510,7 +1316,7 @@
           "url": "https://www.amazon.com/dp/B084RQ3735",
           "titulo": "KYTE BABY Sponsored Ad - Infant and Toddler Dual Zipper Footie, Ultra-Soft Rayon Made From Bamboo, Boys and Girls Clothing",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1519,7 +1325,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:1630708322132675188,headlineOfferDocid:1630708322132675188,imageDocid:13431003570305603994,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte BABY Zippered Footie in Midnight",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1528,7 +1334,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:7500650727178439038,productid:12415919409655494312,headlineOfferDocid:6004454797995599337,imageDocid:1534527778446362555,rds:PC_10739581864905981893|PROD_PC_10739581864905981893,gpcid:624863801339965539,mid:576462917614477702,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Bamboo Zippered Footie Leopard by Kyte Baby",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1537,7 +1343,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:14166176216450121815,headlineOfferDocid:14166176216450121815,imageDocid:9196592253289702385,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Footie Sakura / NB",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1546,7 +1352,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:17703481177472605351,productid:4149334937039190435,headlineOfferDocid:4839562464411942581,imageDocid:3397678074562900321,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,gpcid:1955607383079296994,mid:576462917588570602,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Footie in Gingerbread",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1555,7 +1361,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:15425538165647183310,headlineOfferDocid:15425538165647183310,imageDocid:3232472911448685059,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Footie | Basil",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1564,7 +1370,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:6199380670394925765,headlineOfferDocid:6199380670394925765,imageDocid:10201278616982077925,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zippered Bamboo Footie | Pine 6-12m",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1573,7 +1379,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:13582769352541835643,headlineOfferDocid:13582769352541835643,imageDocid:17753894916870724953,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "0-3 months Bundle of Kyte Baby zipper footies",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1582,7 +1388,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:5395101908468413642,headlineOfferDocid:5395101908468413642,imageDocid:3603703383548653507,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Zipper Footie Bundle (2 Pack) in Green Size 0-3 M | Bamboo",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         }
       ],
@@ -1594,7 +1400,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=catalogid:5022078620089522356,productid:1394247676603580230,headlineOfferDocid:4236471886648496181,imageDocid:17874245054900836498,gpcid:18152362419464575915,mid:576462784336873787,pvt:a&hl=en&gl=us&udm=28",
       "titulo_ganador": "Kyte BABY Zippered Footie in Axolotl",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-02",
       "nota_usa": "30% OFF",
       "precio_lima_ref_pen": 230,
       "tienda_lima_ref": "Referencia manual",
@@ -1603,82 +1409,138 @@
       "margen_pen": 103,
       "margen_pct": 48.7,
       "estado": "VERDE",
-      "precio_usa_ayer": 35.2,
-      "delta_pct_vs_ayer": -29.0,
-      "estado_ayer": "AMARILLO",
-      "tienda_ayer": "Princess and the Pea"
+      "precio_usa_ayer": 24.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Destination Baby & Kids"
     },
     {
-      "id": "hatch_rest2",
-      "marca": "Hatch",
-      "nombre": "Luz de sueño Rest 2nd Gen",
-      "tc": 3.476,
+      "id": "posh_peanut_swaddle",
+      "marca": "Posh Peanut",
+      "nombre": "Swaddle de bambú",
+      "tc": 3.477,
       "ranking_tiendas": [
         {
-          "tienda": "Amazon",
-          "precio_usd": 66.99,
-          "url": "https://www.amazon.com/dp/B0F7C6XJ3P",
-          "titulo": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
+          "tienda": "Posh Peanut (sitio oficial)",
+          "precio_usd": 38.0,
+          "url": "https://poshpeanut.com/products/vintage-pink-rose-swaddle-set",
+          "titulo": "Posh Peanut Swaddle & Headband Set | Vintage Pink Rose | Floral Baby Girl Swaddle",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Posh Peanut swaddle",
+      "ofertas_lima": [],
+      "precio_usa_usd": 38.0,
+      "tienda_ganadora": "Posh Peanut (sitio oficial)",
+      "url_ganadora": "https://poshpeanut.com/products/vintage-pink-rose-swaddle-set",
+      "titulo_ganador": "Posh Peanut Swaddle & Headband Set | Vintage Pink Rose | Floral Baby Girl Swaddle",
+      "envio_gratis": false,
+      "fecha_precio_usa": null,
+      "nota_usa": "",
+      "precio_lima_ref_pen": 290,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 165,
+      "venta_objetivo_pen": 267,
+      "margen_pen": 102,
+      "margen_pct": 38.1,
+      "estado": "VERDE",
+      "precio_usa_ayer": 15.0,
+      "delta_pct_vs_ayer": 153.3,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Mercari"
+    },
+    {
+      "id": "kyte_toalla",
+      "marca": "Kyte Baby",
+      "nombre": "Toalla con capucha",
+      "tc": 3.477,
+      "ranking_tiendas": [
+        {
+          "tienda": "Satara Home & Baby",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4459549791324236153,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "shopthelittlehen",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=productid:10805808925669158711,headlineOfferDocid:10805808925669158711,imageDocid:5045805508929095313,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Infant Hooded Towel: Sage",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Bellies to Babies Boutique",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4173754978147224028,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "The Cottage Collective",
+          "precio_usd": 44.95,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:12785509993175253894,productid:3187142942138931837,headlineOfferDocid:3261950813052654385,imageDocid:17732853892005791169,rds:PC_15679732471044040180|PROD_PC_15679732471044040180,gpcid:15679732471044040180,mid:576462916468523320,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Kyte Baby",
+          "precio_usd": 45.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:1689597653337968530,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Lake And Laurel Company",
+          "precio_usd": 45.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:465700146086431949,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "eBay",
+          "precio_usd": 99.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=productid:9669756631402363221,headlineOfferDocid:9669756631402363221,imageDocid:12776686338753045981,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Kyte Baby Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry For Babies",
           "envio_gratis": true,
           "fecha": null,
           "nota": ""
         }
       ],
       "lima_estimado": true,
-      "busqueda_lima": "Hatch Rest",
-      "ofertas_lima": [],
-      "precio_usa_usd": 66.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0F7C6XJ3P",
-      "titulo_ganador": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
-      "envio_gratis": true,
-      "fecha_precio_usa": null,
-      "nota_usa": "",
-      "precio_lima_ref_pen": 520,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 291,
-      "venta_objetivo_pen": 478,
-      "margen_pen": 187,
-      "margen_pct": 39.2,
-      "estado": "VERDE",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
-      "id": "kyte_toalla",
-      "marca": "Kyte Baby",
-      "nombre": "Toalla con capucha",
-      "tc": 3.476,
-      "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 41.99,
-          "url": "https://www.amazon.com/dp/B0DLH67Z1D",
-          "titulo": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
-          "envio_gratis": true,
-          "fecha": "2026-11-28",
-          "nota": ""
-        }
-      ],
-      "lima_estimado": true,
       "busqueda_lima": "Kyte Baby toalla",
       "ofertas_lima": [],
-      "precio_usa_usd": 41.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0DLH67Z1D",
-      "titulo_ganador": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
+      "precio_usa_usd": 40.0,
+      "tienda_ganadora": "Satara Home & Baby",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4459549791324236153,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kyte Baby Hooded Bath Towel",
       "envio_gratis": true,
-      "fecha_precio_usa": "2026-11-28",
-      "nota_usa": "",
+      "fecha_precio_usa": null,
+      "nota_usa": "LOW PRICE",
       "precio_lima_ref_pen": 250,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 182,
+      "costo_lima_pen": 174,
       "venta_objetivo_pen": 230,
-      "margen_pen": 48,
-      "margen_pct": 20.7,
+      "margen_pen": 56,
+      "margen_pct": 24.4,
       "estado": "AMARILLO",
       "precio_usa_ayer": 41.99,
-      "delta_pct_vs_ayer": 0.0,
+      "delta_pct_vs_ayer": -4.7,
       "estado_ayer": "AMARILLO",
       "tienda_ayer": "Amazon"
     },
@@ -1686,13 +1548,13 @@
       "id": "little_sleepies_pack2",
       "marca": "Little Sleepies",
       "nombre": "Pijama de bambú",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
-          "tienda": "Amazon",
-          "precio_usd": 38.0,
-          "url": "https://www.amazon.com/dp/B0D4GS5MCK",
-          "titulo": "Little Sleepies Baby Pajamas, Viscose from Bamboo, Newborn Sleeper Baby PJs",
+          "tienda": "Little Sleepies",
+          "precio_usd": 34.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Little Sleepies zippy bamboo pajamas&prds=catalogid:2011846651762768092,productid:12714973320956267959,headlineOfferDocid:13730650020665290872,imageDocid:4670946504914670729,rds:PC_17804020593831789482|PROD_PC_17804020593831789482,gpcid:4924126254320807776,mid:576462567977318833,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "little sleepies Desert Shorty Zippy",
           "envio_gratis": true,
           "fecha": null,
           "nota": ""
@@ -1701,28 +1563,30 @@
       "lima_estimado": true,
       "busqueda_lima": "Little Sleepies",
       "ofertas_lima": [],
-      "precio_usa_usd": 38.0,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0D4GS5MCK",
-      "titulo_ganador": "Little Sleepies Baby Pajamas, Viscose from Bamboo, Newborn Sleeper Baby PJs",
+      "precio_usa_usd": 34.0,
+      "tienda_ganadora": "Little Sleepies",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Little Sleepies zippy bamboo pajamas&prds=catalogid:2011846651762768092,productid:12714973320956267959,headlineOfferDocid:13730650020665290872,imageDocid:4670946504914670729,rds:PC_17804020593831789482|PROD_PC_17804020593831789482,gpcid:4924126254320807776,mid:576462567977318833,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "little sleepies Desert Shorty Zippy",
       "envio_gratis": true,
       "fecha_precio_usa": null,
       "nota_usa": "",
       "precio_lima_ref_pen": 210,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 165,
+      "costo_lima_pen": 148,
       "venta_objetivo_pen": 193,
-      "margen_pen": 28,
-      "margen_pct": 14.5,
-      "estado": "ROJO",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
+      "margen_pen": 45,
+      "margen_pct": 23.5,
+      "estado": "AMARILLO",
+      "precio_usa_ayer": 38.0,
+      "delta_pct_vs_ayer": -10.5,
+      "estado_ayer": "ROJO",
+      "tienda_ayer": "Amazon"
     },
     {
       "id": "skip_hop_mochila",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Amazon",
@@ -1730,7 +1594,7 @@
           "url": "https://www.amazon.com/dp/B078G9TH7N",
           "titulo": "Skip Hop Diaper Bag Backpack: Mainframe Large Capacity Wide Open Structure with Changing Pad & Stroller Attachement, Black with Gold Trim",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         },
         {
@@ -1797,7 +1661,7 @@
       "url_ganadora": "https://www.amazon.com/dp/B078G9TH7N",
       "titulo_ganador": "Skip Hop Diaper Bag Backpack: Mainframe Large Capacity Wide Open Structure with Changing Pad & Stroller Attachement, Black with Gold Trim",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-02",
       "nota_usa": "",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
@@ -1806,16 +1670,16 @@
       "margen_pen": 35,
       "margen_pct": 13.8,
       "estado": "ROJO",
-      "precio_usa_ayer": 78.99,
-      "delta_pct_vs_ayer": -35.4,
+      "precio_usa_ayer": 50.99,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "ROJO",
-      "tienda_ayer": "Babylist"
+      "tienda_ayer": "Amazon"
     },
     {
       "id": "skip_hop_forma",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila Forma",
-      "tc": 3.476,
+      "tc": 3.477,
       "ranking_tiendas": [
         {
           "tienda": "Amazon",
@@ -1823,7 +1687,7 @@
           "url": "https://www.amazon.com/dp/B0731TBBWF",
           "titulo": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-02",
           "nota": ""
         }
       ],
@@ -1854,7 +1718,7 @@
       "url_ganadora": "https://www.amazon.com/dp/B0731TBBWF",
       "titulo_ganador": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-02",
       "nota_usa": "",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
@@ -1863,8 +1727,42 @@
       "margen_pen": -21,
       "margen_pct": -8.2,
       "estado": "ROJO",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
+      "precio_usa_ayer": 63.99,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "ROJO",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "ergobaby_omni360",
+      "marca": "Ergobaby",
+      "nombre": "Portabebé Omni 360",
+      "tc": 3.477,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Ergobaby Omni 360",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 1250,
+      "tienda_lima_ref": "Referencia manual",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Amazon"
+    },
+    {
+      "id": "hatch_rest2",
+      "marca": "Hatch",
+      "nombre": "Luz de sueño Rest 2nd Gen",
+      "tc": 3.477,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Hatch Rest",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 520,
+      "tienda_lima_ref": "Referencia manual",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Amazon"
     }
   ],
   "errores": [
