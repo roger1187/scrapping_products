@@ -1,181 +1,73 @@
 {
-  "fecha": "2026-12-03",
-  "generado": "2026-12-03T14:38:23+00:00",
+  "fecha": "2026-12-04",
+  "generado": "2026-12-04T20:26:34+00:00",
   "tipo_cambio": 3.477,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
     {
-      "id": "kickee_pijama",
-      "marca": "Kickee Pants",
-      "nombre": "Pijama de bambú",
+      "id": "hanna_pijama",
+      "marca": "Hanna Andersson",
+      "nombre": "Pijama de algodón orgánico",
       "tc": 3.477,
       "ranking_tiendas": [
         {
-          "tienda": "Baby Riddle",
-          "precio_usd": 8.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:7128235515506905718,productid:12345744440880148512,headlineOfferDocid:3017733292559225220,imageDocid:18432097343431750313,rds:PC_2182834143688924557|PROD_PC_2182834143688924557,gpcid:2182834143688924557,mid:576462912638136588,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Baby Footie",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": "75% OFF"
-        },
-        {
-          "tienda": "Little Labels Co",
-          "precio_usd": 15.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:10655455600389873198,productid:11410387057342418338,headlineOfferDocid:6424200755761688651,imageDocid:9968084585378963413,gpcid:2888090337697723881,mid:576462556127400634,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Footie",
+          "tienda": "Hanna Andersson",
+          "precio_usd": 11.79,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:12748016429114816155,productid:968981082072355689,headlineOfferDocid:6919448544434549026,imageDocid:9785028968303238671,rds:PC_1915552880269941|PROD_PC_1915552880269941,gpcid:1915552880269941,mid:576462914535479565,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson Holiday HannaJams Sleeper Pajamas in 100% Organic Combed Cotton Baby Girls'",
           "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": ""
+          "fecha": null,
+          "nota": "74% OFF"
         },
         {
-          "tienda": "Dreams of Cuteness",
-          "precio_usd": 15.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:7205444000835845493,headlineOfferDocid:7205444000835845493,imageDocid:14457249395802515301,rds:PC_7935842706288476747|PROD_PC_7935842706288476747,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Print Footie with Zipper - Bay Gingerbread, 0-3 Months",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "kickeepants",
-          "precio_usd": 15.3,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:2695780587271525866,productid:1207608350975510521,headlineOfferDocid:11512135765194905913,imageDocid:8065633954872407453,rds:PC_3533199036338123860|PROD_PC_3533199036338123860,gpcid:16352034631347856926,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "KicKee Pants Ruffle Fitted Footie Pajamas in Lotus Lightning at Nordstrom Rack",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": "64% OFF"
-        },
-        {
-          "tienda": "Kid's Anthem",
-          "precio_usd": 18.24,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:2558469680511226153,headlineOfferDocid:2558469680511226153,imageDocid:6352542876988609996,rds:PC_16632058195102892341|PROD_PC_16632058195102892341,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants | Zipper Footie | Agave 9/12M",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": "52% OFF"
-        },
-        {
-          "tienda": "BabySupermarket",
-          "precio_usd": 18.5,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:8767689404341084472,headlineOfferDocid:8767689404341084472,imageDocid:9896249726636236355,rds:PC_10654761521766072123|PROD_PC_10654761521766072123,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Seaside Blue Porthole Ruber Ducky 2 Way Zipper Footie Blue / 6-9 Mo",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": "49% OFF"
-        },
-        {
-          "tienda": "Pacifier Kids",
-          "precio_usd": 20.5,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:4567982945684231028,productid:1012951226787184882,headlineOfferDocid:12294526872932072286,imageDocid:14182343594983315494,gpcid:13967065389229564203,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Print Footie with 2 Way Zipper Stormy Sea Gingerbread Town by Kickee Pants",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": "50% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 23.1,
-          "url": "https://www.amazon.com/dp/B003AIKWLQ",
-          "titulo": "KICKEE Pants Solid Footie with Snaps",
+          "tienda": "Poshmark",
+          "precio_usd": 19.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:15514063546501649591,headlineOfferDocid:15514063546501649591,imageDocid:6970021877712850501,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson Other | New Organic Hanna Andersson Moon And Back Pajamas 6-12 Months | Color: Green/White | Size: 6-9 Months | Navywifeboymom's",
           "envio_gratis": false,
           "fecha": null,
           "nota": ""
         },
         {
-          "tienda": "babygoroundinc",
+          "tienda": "Amazon",
           "precio_usd": 35.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:9420829205718180071,productid:12722061008924263506,headlineOfferDocid:16591117484934914692,imageDocid:15567648489061319517,gpcid:4067113618187259845,mid:576462896874215124,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Natural Tractor and Grass Footie with Zipper",
+          "url": "https://www.amazon.com/dp/B0H85CHY44",
+          "titulo": "Hanna Andersson HannaJams Baby Organic Cotton Long Sleeve Sleeper",
           "envio_gratis": true,
-          "fecha": "2026-11-27",
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
-          "tienda": "Eden Lifestyle Boutique",
-          "precio_usd": 36.5,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:10143273841641599720,headlineOfferDocid:10143273841641599720,imageDocid:5144228821883125525,rds:PC_824620108738556625|PROD_PC_824620108738556625,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Print Footie with 2 Way Zipper in Blush Stork 0-3M",
+          "tienda": "eBay",
+          "precio_usd": 80.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:691902021436750962,headlineOfferDocid:691902021436750962,imageDocid:9184502471913630391,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Hanna Andersson Baby Zip & Long John Pajamas In Organic Cotton, Lot Of",
           "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Kids on King",
-          "precio_usd": 38.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:1818068887929999963,productid:13469546003689798344,headlineOfferDocid:2296408889470646532,imageDocid:3286018246579355400,rds:PC_14037504057568924342|PROD_PC_14037504057568924342,gpcid:10600442217070074636,mid:576462916609434197,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Kickee Pants Print Footie with Zipper",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Ellington & French",
-          "precio_usd": 39.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:1582958590811616666,productid:10103753468703961677,headlineOfferDocid:10378103608276702786,imageDocid:705893406854943080,gpcid:16368645399746121201,mid:576462916900311633,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "KicKee Pants Baby Print Footie with Snaps",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Peek a Boo Baby",
-          "precio_usd": 39.99,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:17371328955766833824,productid:7043027697797172963,headlineOfferDocid:25742514875689766,imageDocid:17470112499090484943,rds:PC_7844101018212985544|PROD_PC_7844101018212985544,gpcid:8929616494368795261,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Baby Footie in Natural Bees & Honey | Print | Bamboo | KicKee Pants 12-18 M",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Zappos",
-          "precio_usd": 41.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:16502299985700508873,productid:15838918218444561784,headlineOfferDocid:8845887844595647995,imageDocid:38311888749240135,gpcid:6987480462112004994,mid:576462576599597343,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Baby KicKee Pants Footie with 2-Way Zipper",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Millie Bo Peep",
-          "precio_usd": 41.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:889267008384496234,headlineOfferDocid:889267008384496234,imageDocid:6742911675090978565,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "KicKee Pants - Print Footie with 2 Way Zipper in Moonlight Scandinavian Animals 3-6M",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Lil Rascals",
-          "precio_usd": 48.95,
-          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:5278672334882742503,productid:10638021745508779126,headlineOfferDocid:10618128478297800980,imageDocid:603415219555119621,rds:PC_14037504057568924342|PROD_PC_14037504057568924342,gpcid:8181282565603478174,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Baby KicKee Pants Print Footie w/ 2 Way Zipper",
-          "envio_gratis": false,
-          "fecha": "2026-11-27",
+          "fecha": null,
           "nota": ""
         }
       ],
       "lima_estimado": true,
-      "busqueda_lima": "Kickee Pants",
+      "busqueda_lima": "Hanna Andersson pijama",
       "ofertas_lima": [],
-      "precio_usa_usd": 8.0,
-      "tienda_ganadora": "Baby Riddle",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:7128235515506905718,productid:12345744440880148512,headlineOfferDocid:3017733292559225220,imageDocid:18432097343431750313,rds:PC_2182834143688924557|PROD_PC_2182834143688924557,gpcid:2182834143688924557,mid:576462912638136588,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Kickee Pants Baby Footie",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-11-27",
-      "nota_usa": "75% OFF",
-      "precio_lima_ref_pen": 270,
+      "precio_usa_usd": 11.79,
+      "tienda_ganadora": "Hanna Andersson",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:12748016429114816155,productid:968981082072355689,headlineOfferDocid:6919448544434549026,imageDocid:9785028968303238671,rds:PC_1915552880269941|PROD_PC_1915552880269941,gpcid:1915552880269941,mid:576462914535479565,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Hanna Andersson Holiday HannaJams Sleeper Pajamas in 100% Organic Combed Cotton Baby Girls'",
+      "envio_gratis": true,
+      "fecha_precio_usa": null,
+      "nota_usa": "74% OFF",
+      "precio_lima_ref_pen": 310,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 35,
-      "venta_objetivo_pen": 248,
-      "margen_pen": 214,
-      "margen_pct": 86.0,
+      "costo_lima_pen": 51,
+      "venta_objetivo_pen": 285,
+      "margen_pen": 234,
+      "margen_pct": 82.0,
       "estado": "VERDE",
-      "precio_usa_ayer": 8.0,
-      "delta_pct_vs_ayer": 0.0,
+      "precio_usa_ayer": 20.0,
+      "delta_pct_vs_ayer": -41.1,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Baby Riddle"
+      "tienda_ayer": "Poshmark"
     },
     {
       "id": "halo_sleepsack",
@@ -279,7 +171,7 @@
           "url": "https://www.amazon.com/dp/B0DDZ1DNFZ",
           "titulo": "HALO SleepSack, 100% Cotton Wearable Blanket, Swaddle Transition Sleeping Bag, TOG 0.5",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
@@ -388,107 +280,105 @@
       "tienda_ayer": "Me 'n Mommy To Be"
     },
     {
-      "id": "posh_peanut_enterizo",
-      "marca": "Posh Peanut",
-      "nombre": "Enterizo de bambú estampado",
+      "id": "kickee_pijama",
+      "marca": "Kickee Pants",
+      "nombre": "Pijama de bambú",
       "tc": 3.477,
       "ranking_tiendas": [
         {
-          "tienda": "Posh Peanut",
-          "precio_usd": 15.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:17412890554880106619,productid:13084175135629970453,headlineOfferDocid:2360577284124802775,imageDocid:6719086477135056070,gpcid:11292266142873678143,mid:576462894550251539,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Posh Peanut Baby Baby Black Pointelle Footie Ruffled Zippered One Piece",
+          "tienda": "Baby Riddle",
+          "precio_usd": 13.2,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:13847180919131237635,headlineOfferDocid:13847180919131237635,imageDocid:7605305182384288779,rds:PC_6246256879043950864|PROD_PC_6246256879043950864,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Bamboo Boy's Footie with Snaps - Confetti with Aloe",
           "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": "58% OFF"
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Posh Peanut",
-      "ofertas_lima": [],
-      "precio_usa_usd": 15.0,
-      "tienda_ganadora": "Posh Peanut",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:17412890554880106619,productid:13084175135629970453,headlineOfferDocid:2360577284124802775,imageDocid:6719086477135056070,gpcid:11292266142873678143,mid:576462894550251539,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Posh Peanut Baby Baby Black Pointelle Footie Ruffled Zippered One Piece",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-11-27",
-      "nota_usa": "58% OFF",
-      "precio_lima_ref_pen": 290,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 65,
-      "venta_objetivo_pen": 267,
-      "margen_pen": 202,
-      "margen_pct": 75.6,
-      "estado": "VERDE",
-      "precio_usa_ayer": 15.0,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Posh Peanut"
-    },
-    {
-      "id": "hanna_pijama",
-      "marca": "Hanna Andersson",
-      "nombre": "Pijama de algodón orgánico",
-      "tc": 3.477,
-      "ranking_tiendas": [
+          "fecha": null,
+          "nota": "59% OFF"
+        },
+        {
+          "tienda": "BabySupermarket",
+          "precio_usd": 20.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:6501869923512268625,headlineOfferDocid:6501869923512268625,imageDocid:8030289662078908892,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Pool Party 2 Way Zipper Ruffle Footie - Newborn Size - Color: Pool Party",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "49% OFF"
+        },
+        {
+          "tienda": "Eden Lifestyle Boutique",
+          "precio_usd": 21.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:7060729055757742353,productid:10374988196108460970,headlineOfferDocid:9306478482100156039,imageDocid:4076243150486272823,gpcid:18376197316691934139,mid:576462859587613049,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Holiday Footie with Zipper Christmas Plaid",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "37% OFF"
+        },
         {
           "tienda": "Poshmark",
-          "precio_usd": 20.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:15342493970539801716,headlineOfferDocid:15342493970539801716,imageDocid:13415955150570470983,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Hanna Andersson Pajamas | Hanna Andersson Moon And Back Newborn Organic Cotton Footless Pajamas New | Color: Blue/Green | Size: Newborn | Tjhagg's",
+          "precio_usd": 25.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:16169679839470284437,headlineOfferDocid:16169679839470284437,imageDocid:9334405534637502897,rds:PC_2182834143688924557|PROD_PC_2182834143688924557,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Pajamas | Nwt Kickee Pants Basic Footie With Snaps In Moss Size 0-3 Months | Color: Green | Size: 0-3mb | Jilliebabe's Closet",
           "envio_gratis": false,
-          "fecha": "2026-11-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Hanna Andersson",
-          "precio_usd": 22.5,
-          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:1939520811319223950,productid:4402015842370278117,headlineOfferDocid:15881073323320420743,imageDocid:6956294953509278840,rds:PC_1014524020930663389|PROD_PC_1014524020930663389,gpcid:1014524020930663389,mid:576462896448450929,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Hanna Andersson HannaJams Sleeper Pajamas in 100% Organic Combed Cotton Baby Girls'",
-          "envio_gratis": true,
-          "fecha": "2026-11-27",
-          "nota": "50% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 35.0,
-          "url": "https://www.amazon.com/dp/B0H85CHY44",
-          "titulo": "Hanna Andersson HannaJams Baby Organic Cotton Long Sleeve Sleeper",
-          "envio_gratis": true,
           "fecha": null,
           "nota": ""
         },
         {
-          "tienda": "Zappos",
-          "precio_usd": 35.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=catalogid:15496004837274588235,productid:10145734190399038065,headlineOfferDocid:4574986019764032368,imageDocid:6153250558323647427,rds:PC_1610242805139682323|PROD_PC_1610242805139682323,gpcid:4372731260324335722,mid:576462888309710033,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Hanna Andersson Long John Pajama Set",
+          "tienda": "eBay",
+          "precio_usd": 28.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:3047774324383395632,headlineOfferDocid:3047774324383395632,imageDocid:5518558762252053034,rds:PC_3614499157682130043|PROD_PC_3614499157682130043,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Bamboo Natural \"heart Doodles\" Footie W/ 2 Way Zipper,",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "kickeepants",
+          "precio_usd": 32.8,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:3491220105258668679,productid:16801379823084205013,headlineOfferDocid:18197247573391094208,imageDocid:10818147079203981595,rds:PC_4972144992946697050|PROD_PC_4972144992946697050,gpcid:3208061625292739248,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Print Footie with 2 Way Zipper",
           "envio_gratis": true,
-          "fecha": "2026-11-27",
+          "fecha": null,
+          "nota": "20% OFF"
+        },
+        {
+          "tienda": "Buttercup Baby Co.",
+          "precio_usd": 34.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:8924811818665570682,productid:2931799623965648167,headlineOfferDocid:3164725659566704806,imageDocid:3827000451316101875,rds:PC_9458818358132643583|PROD_PC_9458818358132643583,gpcid:12833991881585559393,mid:576462913303567311,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Kickee Pants Footie with Zipper",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Ellington & French",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=catalogid:11077111583317161929,productid:9022789855949448616,headlineOfferDocid:11460994805202568191,imageDocid:6821209288896076933,rds:PC_3533199036338123860|PROD_PC_3533199036338123860,gpcid:10789448747617921971,mid:576462576800423697,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Print Muffin Ruffle Footie with Zipper Baby Kickee Pants",
+          "envio_gratis": false,
+          "fecha": null,
           "nota": ""
         }
       ],
       "lima_estimado": true,
-      "busqueda_lima": "Hanna Andersson pijama",
+      "busqueda_lima": "Kickee Pants",
       "ofertas_lima": [],
-      "precio_usa_usd": 20.0,
-      "tienda_ganadora": "Poshmark",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Hanna Andersson organic cotton pajamas baby&prds=productid:15342493970539801716,headlineOfferDocid:15342493970539801716,imageDocid:13415955150570470983,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Hanna Andersson Pajamas | Hanna Andersson Moon And Back Newborn Organic Cotton Footless Pajamas New | Color: Blue/Green | Size: Newborn | Tjhagg's",
+      "precio_usa_usd": 13.2,
+      "tienda_ganadora": "Baby Riddle",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kickee Pants footie&prds=productid:13847180919131237635,headlineOfferDocid:13847180919131237635,imageDocid:7605305182384288779,rds:PC_6246256879043950864|PROD_PC_6246256879043950864,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Kickee Pants Bamboo Boy's Footie with Snaps - Confetti with Aloe",
       "envio_gratis": false,
-      "fecha_precio_usa": "2026-11-27",
-      "nota_usa": "",
-      "precio_lima_ref_pen": 310,
+      "fecha_precio_usa": null,
+      "nota_usa": "59% OFF",
+      "precio_lima_ref_pen": 270,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 87,
-      "venta_objetivo_pen": 285,
-      "margen_pen": 198,
-      "margen_pct": 69.5,
+      "costo_lima_pen": 57,
+      "venta_objetivo_pen": 248,
+      "margen_pen": 191,
+      "margen_pct": 76.9,
       "estado": "VERDE",
-      "precio_usa_ayer": 20.0,
-      "delta_pct_vs_ayer": 0.0,
+      "precio_usa_ayer": 8.0,
+      "delta_pct_vs_ayer": 65.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Poshmark"
+      "tienda_ayer": "Baby Riddle"
     },
     {
       "id": "kyte_sleep_bag",
@@ -905,14 +795,14 @@
         {
           "tienda": "Falabella",
           "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
@@ -929,14 +819,14 @@
         {
           "tienda": "Falabella",
           "precio_pen": 149.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 149.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
         }
       ],
       "precio_usa_usd": 3.99,
@@ -1311,15 +1201,6 @@
           "nota": ""
         },
         {
-          "tienda": "Amazon",
-          "precio_usd": 37.99,
-          "url": "https://www.amazon.com/dp/B084RQ3735",
-          "titulo": "KYTE BABY Sponsored Ad - Infant and Toddler Dual Zipper Footie, Ultra-Soft Rayon Made From Bamboo, Boys and Girls Clothing",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        },
-        {
           "tienda": "Blossom Baby + Maternity",
           "precio_usd": 37.99,
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered footie&prds=productid:1630708322132675188,headlineOfferDocid:1630708322132675188,imageDocid:13431003570305603994,rds:PC_8066952432204596088|PROD_PC_8066952432204596088,pvt:a&hl=en&gl=us&udm=28",
@@ -1447,10 +1328,48 @@
       "margen_pen": 102,
       "margen_pct": 38.1,
       "estado": "VERDE",
+      "precio_usa_ayer": 38.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Posh Peanut (sitio oficial)"
+    },
+    {
+      "id": "posh_peanut_enterizo",
+      "marca": "Posh Peanut",
+      "nombre": "Enterizo de bambú estampado",
+      "tc": 3.477,
+      "ranking_tiendas": [
+        {
+          "tienda": "Posh Peanut",
+          "precio_usd": 38.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:7814859261476903231,productid:12275258023853409572,headlineOfferDocid:17481767078797682900,imageDocid:15013770691164292952,rds:PC_9093919786428306595|PROD_PC_9093919786428306595,gpcid:9093919786428306595,mid:576462914304686640,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Posh Peanut Girls' Harriet Convertible One Piece Baby",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Posh Peanut",
+      "ofertas_lima": [],
+      "precio_usa_usd": 38.0,
+      "tienda_ganadora": "Posh Peanut",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:7814859261476903231,productid:12275258023853409572,headlineOfferDocid:17481767078797682900,imageDocid:15013770691164292952,rds:PC_9093919786428306595|PROD_PC_9093919786428306595,gpcid:9093919786428306595,mid:576462914304686640,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Posh Peanut Girls' Harriet Convertible One Piece Baby",
+      "envio_gratis": true,
+      "fecha_precio_usa": null,
+      "nota_usa": "",
+      "precio_lima_ref_pen": 290,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 165,
+      "venta_objetivo_pen": 267,
+      "margen_pen": 102,
+      "margen_pct": 38.1,
+      "estado": "VERDE",
       "precio_usa_ayer": 15.0,
       "delta_pct_vs_ayer": 153.3,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Mercari"
+      "tienda_ayer": "Posh Peanut"
     },
     {
       "id": "kyte_toalla",
@@ -1464,7 +1383,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4459549791324236153,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": "LOW PRICE"
         },
         {
@@ -1473,7 +1392,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=productid:10805808925669158711,headlineOfferDocid:10805808925669158711,imageDocid:5045805508929095313,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Infant Hooded Towel: Sage",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
@@ -1482,7 +1401,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4173754978147224028,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": "LOW PRICE"
         },
         {
@@ -1491,7 +1410,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:12785509993175253894,productid:3187142942138931837,headlineOfferDocid:3261950813052654385,imageDocid:17732853892005791169,rds:PC_15679732471044040180|PROD_PC_15679732471044040180,gpcid:15679732471044040180,mid:576462916468523320,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
@@ -1500,7 +1419,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:1689597653337968530,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
@@ -1509,7 +1428,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:465700146086431949,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         },
         {
@@ -1518,7 +1437,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=productid:9669756631402363221,headlineOfferDocid:9669756631402363221,imageDocid:12776686338753045981,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Kyte Baby Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry For Babies",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         }
       ],
@@ -1530,7 +1449,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Kyte Baby hooded bath towel&prds=catalogid:10174645565814330889,productid:8160416659801547575,headlineOfferDocid:4459549791324236153,imageDocid:10967674840751592459,rds:PC_9838315019541398863|PROD_PC_9838315019541398863,gpcid:9838315019541398863,mid:576462855027513080,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Kyte Baby Hooded Bath Towel",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-03",
       "nota_usa": "LOW PRICE",
       "precio_lima_ref_pen": 250,
       "tienda_lima_ref": "Referencia manual",
@@ -1539,10 +1458,10 @@
       "margen_pen": 56,
       "margen_pct": 24.4,
       "estado": "AMARILLO",
-      "precio_usa_ayer": 41.99,
-      "delta_pct_vs_ayer": -4.7,
+      "precio_usa_ayer": 40.0,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "AMARILLO",
-      "tienda_ayer": "Amazon"
+      "tienda_ayer": "Satara Home & Baby"
     },
     {
       "id": "little_sleepies_pack2",
@@ -1556,7 +1475,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Little Sleepies zippy bamboo pajamas&prds=catalogid:2011846651762768092,productid:12714973320956267959,headlineOfferDocid:13730650020665290872,imageDocid:4670946504914670729,rds:PC_17804020593831789482|PROD_PC_17804020593831789482,gpcid:4924126254320807776,mid:576462567977318833,pvt:a&hl=en&gl=us&udm=28",
           "titulo": "little sleepies Desert Shorty Zippy",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-03",
           "nota": ""
         }
       ],
@@ -1568,7 +1487,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Little Sleepies zippy bamboo pajamas&prds=catalogid:2011846651762768092,productid:12714973320956267959,headlineOfferDocid:13730650020665290872,imageDocid:4670946504914670729,rds:PC_17804020593831789482|PROD_PC_17804020593831789482,gpcid:4924126254320807776,mid:576462567977318833,pvt:a&hl=en&gl=us&udm=28",
       "titulo_ganador": "little sleepies Desert Shorty Zippy",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-03",
       "nota_usa": "",
       "precio_lima_ref_pen": 210,
       "tienda_lima_ref": "Referencia manual",
@@ -1577,10 +1496,10 @@
       "margen_pen": 45,
       "margen_pct": 23.5,
       "estado": "AMARILLO",
-      "precio_usa_ayer": 38.0,
-      "delta_pct_vs_ayer": -10.5,
-      "estado_ayer": "ROJO",
-      "tienda_ayer": "Amazon"
+      "precio_usa_ayer": 34.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "AMARILLO",
+      "tienda_ayer": "Little Sleepies"
     },
     {
       "id": "skip_hop_mochila",
@@ -1588,15 +1507,6 @@
       "nombre": "Pañalera mochila",
       "tc": 3.477,
       "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 50.99,
-          "url": "https://www.amazon.com/dp/B078G9TH7N",
-          "titulo": "Skip Hop Diaper Bag Backpack: Mainframe Large Capacity Wide Open Structure with Changing Pad & Stroller Attachement, Black with Gold Trim",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        },
         {
           "tienda": "Babylist",
           "precio_usd": 78.99,
@@ -1656,22 +1566,22 @@
           "titulo": "Bolso Pañalero Skip Hop Verde Salvia"
         }
       ],
-      "precio_usa_usd": 50.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B078G9TH7N",
-      "titulo_ganador": "Skip Hop Diaper Bag Backpack: Mainframe Large Capacity Wide Open Structure with Changing Pad & Stroller Attachement, Black with Gold Trim",
+      "precio_usa_usd": 78.99,
+      "tienda_ganadora": "Babylist",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:4211015005548006553,productid:15103979681905998180,headlineOfferDocid:15937565107950613767,imageDocid:14409865267868220173,rds:PC_10807934512089617995|PROD_PC_10807934512089617995,gpcid:10807934512089617995,mid:576462891238342035,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Skip Hop Forma Backpack Diaper Bag - Black",
       "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-02",
+      "fecha_precio_usa": "2026-11-28",
       "nota_usa": "",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 222,
+      "costo_lima_pen": 343,
       "venta_objetivo_pen": 257,
-      "margen_pen": 35,
-      "margen_pct": 13.8,
+      "margen_pen": -86,
+      "margen_pct": -33.6,
       "estado": "ROJO",
       "precio_usa_ayer": 50.99,
-      "delta_pct_vs_ayer": 0.0,
+      "delta_pct_vs_ayer": 54.9,
       "estado_ayer": "ROJO",
       "tienda_ayer": "Amazon"
     },
@@ -1680,17 +1590,7 @@
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila Forma",
       "tc": 3.477,
-      "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 63.99,
-          "url": "https://www.amazon.com/dp/B0731TBBWF",
-          "titulo": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        }
-      ],
+      "ranking_tiendas": [],
       "lima_estimado": false,
       "busqueda_lima": "Skip Hop Forma",
       "ofertas_lima": [
@@ -1713,22 +1613,10 @@
           "titulo": "Bolso Pañalero Skip Hop Forma Mauve Mist"
         }
       ],
-      "precio_usa_usd": 63.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0731TBBWF",
-      "titulo_ganador": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
-      "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-02",
-      "nota_usa": "",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 278,
-      "venta_objetivo_pen": 257,
-      "margen_pen": -21,
-      "margen_pct": -8.2,
-      "estado": "ROJO",
-      "precio_usa_ayer": 63.99,
-      "delta_pct_vs_ayer": 0.0,
+      "estado": "SIN DATOS",
+      "falta": "USA",
       "estado_ayer": "ROJO",
       "tienda_ayer": "Amazon"
     },
@@ -1745,8 +1633,8 @@
       "tienda_lima_ref": "Referencia manual",
       "estado": "SIN DATOS",
       "falta": "USA",
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Amazon"
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
     },
     {
       "id": "hatch_rest2",
@@ -1761,8 +1649,8 @@
       "tienda_lima_ref": "Referencia manual",
       "estado": "SIN DATOS",
       "falta": "USA",
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Amazon"
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
     }
   ],
   "errores": [
