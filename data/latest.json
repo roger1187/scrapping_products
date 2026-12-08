@@ -1,14 +1,14 @@
 {
   "fecha": "2026-12-08",
-  "generado": "2026-12-08T01:27:24+00:00",
-  "tipo_cambio": 3.478,
+  "generado": "2026-12-08T23:13:57+00:00",
+  "tipo_cambio": 3.472,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
     {
       "id": "aden_anais_muselina",
       "marca": "Aden",
       "nombre": "Manta muselina pack x4",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -181,7 +181,7 @@
       "id": "hanna_pijama",
       "marca": "Hanna Andersson",
       "nombre": "Pijama de algodón orgánico",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Hanna Andersson",
@@ -226,7 +226,7 @@
       "costo_lima_pen": 51,
       "venta_objetivo_pen": 285,
       "margen_pen": 234,
-      "margen_pct": 82.0,
+      "margen_pct": 82.1,
       "estado": "VERDE",
       "precio_usa_ayer": 11.79,
       "delta_pct_vs_ayer": 0.0,
@@ -237,7 +237,7 @@
       "id": "freshly_picked_zapatos",
       "marca": "Freshly Picked",
       "nombre": "Zapatos primeros pasos",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -290,7 +290,7 @@
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 87,
       "venta_objetivo_pen": 386,
-      "margen_pen": 299,
+      "margen_pen": 300,
       "margen_pct": 77.5,
       "estado": "VERDE",
       "precio_usa_ayer": 45.0,
@@ -302,7 +302,7 @@
       "id": "kickee_pijama",
       "marca": "Kickee Pants",
       "nombre": "Pijama de bambú",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Baby Riddle",
@@ -330,15 +330,6 @@
           "envio_gratis": false,
           "fecha": "2026-12-04",
           "nota": "37% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 23.1,
-          "url": "https://www.amazon.com/dp/B003AIKWLQ",
-          "titulo": "KICKEE Pants Solid Footie with Snaps",
-          "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
         },
         {
           "tienda": "Poshmark",
@@ -412,7 +403,7 @@
       "id": "halo_sleepsack",
       "marca": "Halo",
       "nombre": "Saco de dormir SleepSack",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Whatnot",
@@ -543,12 +534,6 @@
         },
         {
           "tienda": "Falabella",
-          "precio_pen": 229.0,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/159496978/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
-          "titulo": "MANTA Swaddle HALO SleepSack Algodon 1.5 TOG"
-        },
-        {
-          "tienda": "Falabella",
           "precio_pen": 239.0,
           "url": "https://www.falabella.com.pe/falabella-pe/product/155608328/saco-de-dormir-halo-sleepsack-algodan-mediano-verde-unisex",
           "titulo": "HALO Saco de Dormir SleepSack Algodan Mediano Verde Unisex"
@@ -558,6 +543,12 @@
           "precio_pen": 249.0,
           "url": "https://www.falabella.com.pe/falabella-pe/product/155611008/swaddle-halo-sleepsack-microfleece-crema-talla-s-unisex",
           "titulo": "HALO Swaddle SleepSack Microfleece Crema Talla S Unisex"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 249.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/160136831/manta-swaddle-halo-sleepsack-ajustable-3-posiciones",
+          "titulo": "MANTA Swaddle HALO Sleepsack Ajustable 3 Posiciones"
         }
       ],
       "precio_usa_usd": 14.0,
@@ -572,7 +563,7 @@
       "costo_lima_pen": 61,
       "venta_objetivo_pen": 211,
       "margen_pen": 150,
-      "margen_pct": 71.1,
+      "margen_pct": 71.2,
       "estado": "VERDE",
       "precio_usa_ayer": 14.0,
       "delta_pct_vs_ayer": 0.0,
@@ -583,7 +574,7 @@
       "id": "kyte_sleep_bag",
       "marca": "Kyte Baby",
       "nombre": "Saco de dormir 1.0 TOG",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -658,6 +649,15 @@
           "nota": ""
         },
         {
+          "tienda": "Amazon",
+          "precio_usd": 55.97,
+          "url": "https://www.amazon.com/dp/B07PF1D4WD",
+          "titulo": "KYTE BABY Sleep Bag 1.0 TOG, Rayon Made From Bamboo Wearable Blanket, Dual Zipper For Infants And Toddlers Nursery Essentials",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
           "tienda": "Babylist",
           "precio_usd": 58.0,
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=catalogid:2956852980379525885,productid:6718717337074882898,headlineOfferDocid:2595712608388214166,imageDocid:14282570277215543086,rds:PC_18017425013435182712|PROD_PC_18017425013435182712,gpcid:18017425013435182712,mid:576462576309322660,pvt:hg&hl=en&gl=us&udm=28",
@@ -683,15 +683,6 @@
           "envio_gratis": false,
           "fecha": "2026-12-02",
           "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 62.99,
-          "url": "https://www.amazon.com/dp/B076DGNW7Q",
-          "titulo": "KYTE BABY Sleep Bag 2.5 TOG, Rayon Made From Bamboo Wearable Blanket, Dual Zipper For Infants And Toddlers Nursery Essentials",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
         }
       ],
       "lima_estimado": true,
@@ -706,10 +697,10 @@
       "nota_usa": "",
       "precio_lima_ref_pen": 320,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 96,
+      "costo_lima_pen": 95,
       "venta_objetivo_pen": 294,
       "margen_pen": 199,
-      "margen_pct": 67.5,
+      "margen_pct": 67.6,
       "estado": "VERDE",
       "precio_usa_ayer": 21.99,
       "delta_pct_vs_ayer": 0.0,
@@ -720,7 +711,7 @@
       "id": "solly_fular",
       "marca": "Solly Baby",
       "nombre": "Fular elástico",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Whatnot",
@@ -873,7 +864,7 @@
       "costo_lima_pen": 152,
       "venta_objetivo_pen": 451,
       "margen_pen": 299,
-      "margen_pct": 66.2,
+      "margen_pct": 66.3,
       "estado": "VERDE",
       "precio_usa_ayer": 35.0,
       "delta_pct_vs_ayer": 0.0,
@@ -884,7 +875,7 @@
       "id": "kyte_enterizo",
       "marca": "Kyte Baby",
       "nombre": "Enterizo de bambú",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Mercari",
@@ -982,46 +973,10 @@
       "tienda_ayer": "Mercari"
     },
     {
-      "id": "ergobaby_omni360",
-      "marca": "Ergobaby",
-      "nombre": "Portabebé Omni 360",
-      "tc": 3.478,
-      "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 125.99,
-          "url": "https://www.amazon.com/dp/B0743L6R1T",
-          "titulo": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Ergobaby Omni 360",
-      "ofertas_lima": [],
-      "precio_usa_usd": 125.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0743L6R1T",
-      "titulo_ganador": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
-      "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-02",
-      "nota_usa": "",
-      "precio_lima_ref_pen": 1250,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 548,
-      "venta_objetivo_pen": 1150,
-      "margen_pen": 602,
-      "margen_pct": 52.4,
-      "estado": "VERDE",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
       "id": "kyte_pijama_bambu",
       "marca": "Kyte Baby",
       "nombre": "Pijama con cierre de bambú",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Destination Baby & Kids",
@@ -1180,7 +1135,7 @@
       "nota_usa": "30% OFF",
       "precio_lima_ref_pen": 230,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 109,
+      "costo_lima_pen": 108,
       "venta_objetivo_pen": 212,
       "margen_pen": 103,
       "margen_pct": 48.7,
@@ -1191,64 +1146,10 @@
       "tienda_ayer": "Destination Baby & Kids"
     },
     {
-      "id": "hatch_rest2",
-      "marca": "Hatch",
-      "nombre": "Luz de sueño Rest 2nd Gen",
-      "tc": 3.478,
-      "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 66.99,
-          "url": "https://www.amazon.com/dp/B0F7C6XJ3P",
-          "titulo": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        },
-        {
-          "tienda": "mercari",
-          "precio_usd": 69.9,
-          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7538487454550695672,headlineOfferDocid:7538487454550695672,imageDocid:6325138504484008603,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Hatch Baby Sound Machine 2nd Gen",
-          "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Poshmark",
-          "precio_usd": 75.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7074735235555506822,headlineOfferDocid:7074735235555506822,imageDocid:2083028685151118246,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Hatch Accessories | Hatch Rest 2nd Gen Baby Sound Machine & Night Light | Color: White | Size: Osbb | Heart4kidscraft's Closet",
-          "envio_gratis": false,
-          "fecha": null,
-          "nota": "65% OFF"
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Hatch Rest",
-      "ofertas_lima": [],
-      "precio_usa_usd": 66.99,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B0F7C6XJ3P",
-      "titulo_ganador": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
-      "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-02",
-      "nota_usa": "",
-      "precio_lima_ref_pen": 520,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 291,
-      "venta_objetivo_pen": 478,
-      "margen_pen": 187,
-      "margen_pct": 39.1,
-      "estado": "VERDE",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
       "id": "posh_peanut_swaddle",
       "marca": "Posh Peanut",
       "nombre": "Swaddle de bambú",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Posh Peanut (sitio oficial)",
@@ -1275,7 +1176,7 @@
       "costo_lima_pen": 165,
       "venta_objetivo_pen": 267,
       "margen_pen": 102,
-      "margen_pct": 38.1,
+      "margen_pct": 38.2,
       "estado": "VERDE",
       "precio_usa_ayer": 38.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1286,7 +1187,7 @@
       "id": "posh_peanut_enterizo",
       "marca": "Posh Peanut",
       "nombre": "Enterizo de bambú estampado",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Posh Peanut",
@@ -1313,7 +1214,7 @@
       "costo_lima_pen": 165,
       "venta_objetivo_pen": 267,
       "margen_pen": 102,
-      "margen_pct": 38.1,
+      "margen_pct": 38.2,
       "estado": "VERDE",
       "precio_usa_ayer": 38.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1321,10 +1222,55 @@
       "tienda_ayer": "Posh Peanut"
     },
     {
+      "id": "hatch_rest2",
+      "marca": "Hatch",
+      "nombre": "Luz de sueño Rest 2nd Gen",
+      "tc": 3.472,
+      "ranking_tiendas": [
+        {
+          "tienda": "mercari",
+          "precio_usd": 69.9,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7538487454550695672,headlineOfferDocid:7538487454550695672,imageDocid:6325138504484008603,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Hatch Baby Sound Machine 2nd Gen",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 75.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7074735235555506822,headlineOfferDocid:7074735235555506822,imageDocid:2083028685151118246,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Hatch Accessories | Hatch Rest 2nd Gen Baby Sound Machine & Night Light | Color: White | Size: Osbb | Heart4kidscraft's Closet",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "65% OFF"
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Hatch Rest",
+      "ofertas_lima": [],
+      "precio_usa_usd": 69.9,
+      "tienda_ganadora": "mercari",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7538487454550695672,headlineOfferDocid:7538487454550695672,imageDocid:6325138504484008603,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Hatch Baby Sound Machine 2nd Gen",
+      "envio_gratis": false,
+      "fecha_precio_usa": null,
+      "nota_usa": "",
+      "precio_lima_ref_pen": 520,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 303,
+      "venta_objetivo_pen": 478,
+      "margen_pen": 175,
+      "margen_pct": 36.6,
+      "estado": "VERDE",
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
+    },
+    {
       "id": "kyte_toalla",
       "marca": "Kyte Baby",
       "nombre": "Toalla con capucha",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Satara Home & Baby",
@@ -1405,7 +1351,7 @@
       "costo_lima_pen": 174,
       "venta_objetivo_pen": 230,
       "margen_pen": 56,
-      "margen_pct": 24.4,
+      "margen_pct": 24.5,
       "estado": "AMARILLO",
       "precio_usa_ayer": 40.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1416,7 +1362,7 @@
       "id": "little_sleepies_pack2",
       "marca": "Little Sleepies",
       "nombre": "Pijama de bambú",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Little Sleepies",
@@ -1442,8 +1388,8 @@
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 148,
       "venta_objetivo_pen": 193,
-      "margen_pen": 45,
-      "margen_pct": 23.5,
+      "margen_pen": 46,
+      "margen_pct": 23.6,
       "estado": "AMARILLO",
       "precio_usa_ayer": 34.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1454,7 +1400,7 @@
       "id": "carters_pants4",
       "marca": "Carter's",
       "nombre": "Pack pantalones x4 (control)",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [
         {
           "tienda": "Carter's",
@@ -1464,15 +1410,6 @@
           "envio_gratis": true,
           "fecha": null,
           "nota": "41% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 15.83,
-          "url": "https://www.amazon.com/dp/B073WLQT4Y",
-          "titulo": "Simple Joys by Carter's Baby Girls' 4-Pack Pant",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
         },
         {
           "tienda": "JCPenney",
@@ -1508,14 +1445,14 @@
         {
           "tienda": "Falabella",
           "precio_pen": 104.93,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 104.93,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
         }
       ],
       "precio_usa_usd": 14.0,
@@ -1529,8 +1466,8 @@
       "tienda_lima_ref": "Falabella",
       "costo_lima_pen": 61,
       "venta_objetivo_pen": 41,
-      "margen_pen": -20,
-      "margen_pct": -47.3,
+      "margen_pen": -19,
+      "margen_pct": -47.1,
       "estado": "ROJO",
       "precio_usa_ayer": 3.99,
       "delta_pct_vs_ayer": 250.9,
@@ -1541,7 +1478,7 @@
       "id": "skip_hop_mochila",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [],
       "lima_estimado": false,
       "busqueda_lima": "Skip Hop pañalera mochila",
@@ -1549,14 +1486,14 @@
         {
           "tienda": "Falabella",
           "precio_pen": 279.3,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado",
-          "titulo": "SKIP HOP Bolso Pañalero Forma Rosado"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Verde"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 279.3,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde",
-          "titulo": "SKIP HOP Bolso Pañalero Forma Verde"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado",
+          "titulo": "SKIP HOP Bolso Pañalero Forma Rosado"
         },
         {
           "tienda": "Falabella",
@@ -1594,7 +1531,7 @@
       "id": "skip_hop_forma",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila Forma",
-      "tc": 3.478,
+      "tc": 3.472,
       "ranking_tiendas": [],
       "lima_estimado": false,
       "busqueda_lima": "Skip Hop Forma",
@@ -1620,6 +1557,22 @@
       ],
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
+      "estado": "SIN DATOS",
+      "falta": "USA",
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
+    },
+    {
+      "id": "ergobaby_omni360",
+      "marca": "Ergobaby",
+      "nombre": "Portabebé Omni 360",
+      "tc": 3.472,
+      "ranking_tiendas": [],
+      "lima_estimado": true,
+      "busqueda_lima": "Ergobaby Omni 360",
+      "ofertas_lima": [],
+      "precio_lima_ref_pen": 1250,
+      "tienda_lima_ref": "Referencia manual",
       "estado": "SIN DATOS",
       "falta": "USA",
       "estado_ayer": "SIN DATOS",
