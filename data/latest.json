@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-06",
-  "generado": "2026-12-06T19:59:07+00:00",
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T01:27:24+00:00",
   "tipo_cambio": 3.478,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
@@ -234,6 +234,71 @@
       "tienda_ayer": "Hanna Andersson"
     },
     {
+      "id": "freshly_picked_zapatos",
+      "marca": "Freshly Picked",
+      "nombre": "Zapatos primeros pasos",
+      "tc": 3.478,
+      "ranking_tiendas": [
+        {
+          "tienda": "Me 'n Mommy To Be",
+          "precio_usd": 19.99,
+          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=productid:9249493489838190098,headlineOfferDocid:9249493489838190098,imageDocid:16949969633229561987,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "NEW Freshly Picked Tropical Moccasin Baby Soft Shoe Blue sz 2c",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Ville Horse",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=productid:1255674730799971086,headlineOfferDocid:1255674730799971086,imageDocid:13584221455276705217,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Freshly Picked Cream Leather Baby Moccasins Size 3",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 40.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=productid:11635731638034480208,headlineOfferDocid:11635731638034480208,imageDocid:4171744916017934936,rds:PC_7325493656411767074|PROD_PC_7325493656411767074,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Freshly Picked Shoes | Freshly Picked Brown Soft Leather Baby Moccasins | Color: Brown | Size: 4 | Ceemoney's Closet",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "32% OFF"
+        },
+        {
+          "tienda": "Freshly Picked",
+          "precio_usd": 45.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=catalogid:10013931483274093594,productid:17911149522551908839,headlineOfferDocid:16558746418812412336,imageDocid:16566772463004520039,rds:PC_11521181306837460618|PROD_PC_11521181306837460618,gpcid:11521181306837460618,mid:576462917476251959,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Freshly Picked Moccasin Baby Shoe",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "23% OFF"
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Freshly Picked",
+      "ofertas_lima": [],
+      "precio_usa_usd": 19.99,
+      "tienda_ganadora": "Me 'n Mommy To Be",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=productid:9249493489838190098,headlineOfferDocid:9249493489838190098,imageDocid:16949969633229561987,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "NEW Freshly Picked Tropical Moccasin Baby Soft Shoe Blue sz 2c",
+      "envio_gratis": true,
+      "fecha_precio_usa": null,
+      "nota_usa": "",
+      "precio_lima_ref_pen": 420,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 87,
+      "venta_objetivo_pen": 386,
+      "margen_pen": 299,
+      "margen_pct": 77.5,
+      "estado": "VERDE",
+      "precio_usa_ayer": 45.0,
+      "delta_pct_vs_ayer": -55.6,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Freshly Picked"
+    },
+    {
       "id": "kickee_pijama",
       "marca": "Kickee Pants",
       "nombre": "Pijama de bambú",
@@ -265,6 +330,15 @@
           "envio_gratis": false,
           "fecha": "2026-12-04",
           "nota": "37% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 23.1,
+          "url": "https://www.amazon.com/dp/B003AIKWLQ",
+          "titulo": "KICKEE Pants Solid Footie with Snaps",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
         },
         {
           "tienda": "Poshmark",
@@ -463,6 +537,18 @@
       "ofertas_lima": [
         {
           "tienda": "Falabella",
+          "precio_pen": 229.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/159532102/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
+          "titulo": "MANTA Swaddle HALO SleepSack Algodon 1.5 TOG"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 229.0,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/159496978/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
+          "titulo": "MANTA Swaddle HALO SleepSack Algodon 1.5 TOG"
+        },
+        {
+          "tienda": "Falabella",
           "precio_pen": 239.0,
           "url": "https://www.falabella.com.pe/falabella-pe/product/155608328/saco-de-dormir-halo-sleepsack-algodan-mediano-verde-unisex",
           "titulo": "HALO Saco de Dormir SleepSack Algodan Mediano Verde Unisex"
@@ -481,12 +567,12 @@
       "envio_gratis": false,
       "fecha_precio_usa": "2026-12-05",
       "nota_usa": "",
-      "precio_lima_ref_pen": 239,
+      "precio_lima_ref_pen": 229,
       "tienda_lima_ref": "Falabella",
       "costo_lima_pen": 61,
-      "venta_objetivo_pen": 220,
-      "margen_pen": 159,
-      "margen_pct": 72.3,
+      "venta_objetivo_pen": 211,
+      "margen_pen": 150,
+      "margen_pct": 71.1,
       "estado": "VERDE",
       "precio_usa_ayer": 14.0,
       "delta_pct_vs_ayer": 0.0,
@@ -642,7 +728,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14920163069195230984,headlineOfferDocid:14920163069195230984,imageDocid:3234747920025917785,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -651,7 +737,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:6018709816251335994,headlineOfferDocid:6018709816251335994,imageDocid:12051124016462587392,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap - Chambray (Regular)",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -660,7 +746,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:13899663279529224435,headlineOfferDocid:13899663279529224435,imageDocid:9604665622630797073,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap Almondine Chequer",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -669,7 +755,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:3870608967830794404,headlineOfferDocid:3870608967830794404,imageDocid:3224685449494207481,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -678,7 +764,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:18228117499342807959,headlineOfferDocid:18228117499342807959,imageDocid:1845638134461751256,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap - Peachy Keen Rainbow NWT - New Kids | Color: White/Brown",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": "15% OFF"
         },
         {
@@ -687,7 +773,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:8801464903921701980,headlineOfferDocid:8801464903921701980,imageDocid:7961754375887300925,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Ivy Green Baby Wrap",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -696,7 +782,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:3622945767165711108,productid:18422550663022938842,headlineOfferDocid:1190448574353258490,imageDocid:4395994906446310861,rds:PC_1151104379553309450|PROD_PC_1151104379553309450,gpcid:1151104379553309450,mid:576462917241224837,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -705,7 +791,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:840899755110142781,productid:4812601910334359705,headlineOfferDocid:7615942248310499357,imageDocid:1494575746759830776,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -714,7 +800,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:10740669898678565795,productid:16776903949931572318,headlineOfferDocid:6838028385229363996,imageDocid:12219995735519772077,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:18085388247320543600,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Ivy Baby Wrap",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -723,7 +809,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14289088553351418722,headlineOfferDocid:14289088553351418722,imageDocid:3374282889909380510,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap Basil",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -741,7 +827,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:4634724797721060330,headlineOfferDocid:4634724797721060330,imageDocid:6740360283715368059,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap - Sage Chequer",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -750,7 +836,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:5314071659751746258,headlineOfferDocid:5314071659751746258,imageDocid:3835949185441792357,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap BLUETOILE",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -759,7 +845,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:840899755110142781,productid:4812601910334359705,headlineOfferDocid:16455661125030342522,imageDocid:1494575746759830776,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         },
         {
@@ -768,7 +854,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:840899755110142781,productid:4812601910334359705,headlineOfferDocid:1080661747458271420,imageDocid:1494575746759830776,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-06",
           "nota": ""
         }
       ],
@@ -780,7 +866,7 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14920163069195230984,headlineOfferDocid:14920163069195230984,imageDocid:3234747920025917785,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Solly Baby Wrap",
       "envio_gratis": false,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-06",
       "nota_usa": "",
       "precio_lima_ref_pen": 490,
       "tienda_lima_ref": "Referencia manual",
@@ -789,10 +875,10 @@
       "margen_pen": 299,
       "margen_pct": 66.2,
       "estado": "VERDE",
-      "precio_usa_ayer": 48.0,
-      "delta_pct_vs_ayer": -27.1,
+      "precio_usa_ayer": 35.0,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Solly Baby"
+      "tienda_ayer": "Whatnot"
     },
     {
       "id": "kyte_enterizo",
@@ -834,15 +920,6 @@
           "titulo": "Bamboo Zippered Sleeveless Romper in Mallard Duck Kyte Baby",
           "envio_gratis": true,
           "fecha": "2026-12-02",
-          "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 34.99,
-          "url": "https://www.amazon.com/dp/B0F6RLB1NV",
-          "titulo": "KYTE BABY Zippered Shortall Romper",
-          "envio_gratis": true,
-          "fecha": null,
           "nota": ""
         },
         {
@@ -905,111 +982,40 @@
       "tienda_ayer": "Mercari"
     },
     {
-      "id": "carters_pants4",
-      "marca": "Carter's",
-      "nombre": "Pack pantalones x4 (control)",
+      "id": "ergobaby_omni360",
+      "marca": "Ergobaby",
+      "nombre": "Portabebé Omni 360",
       "tc": 3.478,
       "ranking_tiendas": [
         {
-          "tienda": "Carter's",
-          "precio_usd": 3.99,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:6671944027479537952,productid:15692912051422284427,headlineOfferDocid:11980642252349363152,imageDocid:11746506483234487161,rds:PC_17796970355685663464|PROD_PC_17796970355685663464,gpcid:17796970355685663464,mid:576462916875122198,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Carter's Baby Boy Racecar Fleece Pants",
+          "tienda": "Amazon",
+          "precio_usd": 125.99,
+          "url": "https://www.amazon.com/dp/B0743L6R1T",
+          "titulo": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
           "envio_gratis": true,
-          "fecha": "2026-12-01",
-          "nota": "75% OFF"
-        }
-      ],
-      "lima_estimado": false,
-      "busqueda_lima": "Carters pantalon pack x4 bebe",
-      "ofertas_lima": [
-        {
-          "tienda": "Falabella",
-          "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 104.93,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niño Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 104.93,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 104.93,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
-        }
-      ],
-      "precio_usa_usd": 3.99,
-      "tienda_ganadora": "Carter's",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:6671944027479537952,productid:15692912051422284427,headlineOfferDocid:11980642252349363152,imageDocid:11746506483234487161,rds:PC_17796970355685663464|PROD_PC_17796970355685663464,gpcid:17796970355685663464,mid:576462916875122198,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Carter's Baby Boy Racecar Fleece Pants",
-      "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-01",
-      "nota_usa": "75% OFF",
-      "precio_lima_ref_pen": 45,
-      "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 17,
-      "venta_objetivo_pen": 41,
-      "margen_pen": 24,
-      "margen_pct": 58.0,
-      "estado": "VERDE",
-      "precio_usa_ayer": 3.99,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Carter's"
-    },
-    {
-      "id": "freshly_picked_zapatos",
-      "marca": "Freshly Picked",
-      "nombre": "Zapatos primeros pasos",
-      "tc": 3.478,
-      "ranking_tiendas": [
-        {
-          "tienda": "Freshly Picked",
-          "precio_usd": 45.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=catalogid:9972853156412698223,productid:18179539640499311333,headlineOfferDocid:3322631591323635434,imageDocid:16566772463004520039,rds:PC_14973251441155618080|PROD_PC_14973251441155618080,gpcid:11521181306837460618,mid:576462917476251959,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Platinum Moccasin Baby Shoe - Infant | 2 | Freshly Picked",
-          "envio_gratis": false,
-          "fecha": "2026-12-01",
-          "nota": "23% OFF"
+          "fecha": "2026-12-02",
+          "nota": ""
         }
       ],
       "lima_estimado": true,
-      "busqueda_lima": "Freshly Picked",
+      "busqueda_lima": "Ergobaby Omni 360",
       "ofertas_lima": [],
-      "precio_usa_usd": 45.0,
-      "tienda_ganadora": "Freshly Picked",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Freshly Picked baby moccasins&prds=catalogid:9972853156412698223,productid:18179539640499311333,headlineOfferDocid:3322631591323635434,imageDocid:16566772463004520039,rds:PC_14973251441155618080|PROD_PC_14973251441155618080,gpcid:11521181306837460618,mid:576462917476251959,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Platinum Moccasin Baby Shoe - Infant | 2 | Freshly Picked",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-12-01",
-      "nota_usa": "23% OFF",
-      "precio_lima_ref_pen": 420,
+      "precio_usa_usd": 125.99,
+      "tienda_ganadora": "Amazon",
+      "url_ganadora": "https://www.amazon.com/dp/B0743L6R1T",
+      "titulo_ganador": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-12-02",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 1250,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 196,
-      "venta_objetivo_pen": 386,
-      "margen_pen": 191,
-      "margen_pct": 49.4,
+      "costo_lima_pen": 548,
+      "venta_objetivo_pen": 1150,
+      "margen_pen": 602,
+      "margen_pct": 52.4,
       "estado": "VERDE",
-      "precio_usa_ayer": 45.0,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Freshly Picked"
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
     },
     {
       "id": "kyte_pijama_bambu",
@@ -1185,20 +1191,65 @@
       "tienda_ayer": "Destination Baby & Kids"
     },
     {
+      "id": "hatch_rest2",
+      "marca": "Hatch",
+      "nombre": "Luz de sueño Rest 2nd Gen",
+      "tc": 3.478,
+      "ranking_tiendas": [
+        {
+          "tienda": "Amazon",
+          "precio_usd": 66.99,
+          "url": "https://www.amazon.com/dp/B0F7C6XJ3P",
+          "titulo": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
+          "envio_gratis": true,
+          "fecha": "2026-12-02",
+          "nota": ""
+        },
+        {
+          "tienda": "mercari",
+          "precio_usd": 69.9,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7538487454550695672,headlineOfferDocid:7538487454550695672,imageDocid:6325138504484008603,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Hatch Baby Sound Machine 2nd Gen",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 75.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Hatch Rest 2nd Gen sound machine&prds=productid:7074735235555506822,headlineOfferDocid:7074735235555506822,imageDocid:2083028685151118246,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Hatch Accessories | Hatch Rest 2nd Gen Baby Sound Machine & Night Light | Color: White | Size: Osbb | Heart4kidscraft's Closet",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "65% OFF"
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Hatch Rest",
+      "ofertas_lima": [],
+      "precio_usa_usd": 66.99,
+      "tienda_ganadora": "Amazon",
+      "url_ganadora": "https://www.amazon.com/dp/B0F7C6XJ3P",
+      "titulo_ganador": "Hatch Baby Sound Machine & Night Light Routine Builder (Putty)",
+      "envio_gratis": true,
+      "fecha_precio_usa": "2026-12-02",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 520,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 291,
+      "venta_objetivo_pen": 478,
+      "margen_pen": 187,
+      "margen_pct": 39.1,
+      "estado": "VERDE",
+      "estado_ayer": "SIN DATOS",
+      "tienda_ayer": null
+    },
+    {
       "id": "posh_peanut_swaddle",
       "marca": "Posh Peanut",
       "nombre": "Swaddle de bambú",
       "tc": 3.478,
       "ranking_tiendas": [
-        {
-          "tienda": "Amazon",
-          "precio_usd": 38.0,
-          "url": "https://www.amazon.com/dp/B082XHRQSM",
-          "titulo": "Posh Peanut Newborn Baby Girl Swaddle & Headband Set, Vintage Pink Rose",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
-        },
         {
           "tienda": "Posh Peanut (sitio oficial)",
           "precio_usd": 38.0,
@@ -1213,11 +1264,11 @@
       "busqueda_lima": "Posh Peanut swaddle",
       "ofertas_lima": [],
       "precio_usa_usd": 38.0,
-      "tienda_ganadora": "Amazon",
-      "url_ganadora": "https://www.amazon.com/dp/B082XHRQSM",
-      "titulo_ganador": "Posh Peanut Newborn Baby Girl Swaddle & Headband Set, Vintage Pink Rose",
-      "envio_gratis": true,
-      "fecha_precio_usa": "2026-12-02",
+      "tienda_ganadora": "Posh Peanut (sitio oficial)",
+      "url_ganadora": "https://poshpeanut.com/products/vintage-pink-rose-swaddle-set",
+      "titulo_ganador": "Posh Peanut Swaddle & Headband Set | Vintage Pink Rose | Floral Baby Girl Swaddle",
+      "envio_gratis": false,
+      "fecha_precio_usa": null,
       "nota_usa": "",
       "precio_lima_ref_pen": 290,
       "tienda_lima_ref": "Referencia manual",
@@ -1229,7 +1280,7 @@
       "precio_usa_ayer": 38.0,
       "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Posh Peanut (sitio oficial)"
+      "tienda_ayer": "Amazon"
     },
     {
       "id": "posh_peanut_enterizo",
@@ -1264,10 +1315,10 @@
       "margen_pen": 102,
       "margen_pct": 38.1,
       "estado": "VERDE",
-      "precio_usa_ayer": 32.0,
-      "delta_pct_vs_ayer": 18.8,
+      "precio_usa_ayer": 38.0,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Amazon"
+      "tienda_ayer": "Posh Peanut"
     },
     {
       "id": "kyte_toalla",
@@ -1301,15 +1352,6 @@
           "envio_gratis": false,
           "fecha": "2026-12-03",
           "nota": "LOW PRICE"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 41.99,
-          "url": "https://www.amazon.com/dp/B0DLH67Z1D",
-          "titulo": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
-          "envio_gratis": true,
-          "fecha": "2026-11-28",
-          "nota": ""
         },
         {
           "tienda": "The Cottage Collective",
@@ -1384,15 +1426,6 @@
           "envio_gratis": true,
           "fecha": "2026-12-03",
           "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 38.0,
-          "url": "https://www.amazon.com/dp/B0D4GS5MCK",
-          "titulo": "Little Sleepies Baby Pajamas, Viscose from Bamboo, Newborn Sleeper Baby PJs",
-          "envio_gratis": true,
-          "fecha": "2026-12-02",
-          "nota": ""
         }
       ],
       "lima_estimado": true,
@@ -1416,6 +1449,93 @@
       "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "AMARILLO",
       "tienda_ayer": "Little Sleepies"
+    },
+    {
+      "id": "carters_pants4",
+      "marca": "Carter's",
+      "nombre": "Pack pantalones x4 (control)",
+      "tc": 3.478,
+      "ranking_tiendas": [
+        {
+          "tienda": "Carter's",
+          "precio_usd": 14.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:15499214386216990829,headlineOfferDocid:15499214386216990829,imageDocid:5816695408273130325,rds:PC_11835220079320906448|PROD_PC_11835220079320906448,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Baby 2-Pack Pants 24M Grey/Black",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": "41% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 15.83,
+          "url": "https://www.amazon.com/dp/B073WLQT4Y",
+          "titulo": "Simple Joys by Carter's Baby Girls' 4-Pack Pant",
+          "envio_gratis": true,
+          "fecha": "2026-12-02",
+          "nota": ""
+        },
+        {
+          "tienda": "JCPenney",
+          "precio_usd": 16.2,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:12827770421435099663,productid:7116337658389985921,headlineOfferDocid:3526925845830401847,imageDocid:10052142416324118168,rds:PC_6730134400797972273|PROD_PC_6730134400797972273,gpcid:6730134400797972273,mid:576462918959904910,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Baby Boys 2-Piece Dinosaur Bodysuit & Pant Set",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "40% OFF"
+        }
+      ],
+      "lima_estimado": false,
+      "busqueda_lima": "Carters pantalon pack x4 bebe",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 44.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 44.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 104.93,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
+        }
+      ],
+      "precio_usa_usd": 14.0,
+      "tienda_ganadora": "Carter's",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:15499214386216990829,headlineOfferDocid:15499214386216990829,imageDocid:5816695408273130325,rds:PC_11835220079320906448|PROD_PC_11835220079320906448,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Carter's Baby 2-Pack Pants 24M Grey/Black",
+      "envio_gratis": true,
+      "fecha_precio_usa": null,
+      "nota_usa": "41% OFF",
+      "precio_lima_ref_pen": 45,
+      "tienda_lima_ref": "Falabella",
+      "costo_lima_pen": 61,
+      "venta_objetivo_pen": 41,
+      "margen_pen": -20,
+      "margen_pct": -47.3,
+      "estado": "ROJO",
+      "precio_usa_ayer": 3.99,
+      "delta_pct_vs_ayer": 250.9,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Carter's"
     },
     {
       "id": "skip_hop_mochila",
@@ -1446,15 +1566,15 @@
         },
         {
           "tienda": "Oechsle",
-          "precio_pen": 319.2,
-          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p",
-          "titulo": "Bolso Pañalero Skip Hop Forma Mauve Mist"
+          "precio_pen": 279.3,
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-mainframe-black-2974513/p",
+          "titulo": "Bolso Pañalero Skip Hop Mainframe Black"
         },
         {
           "tienda": "Oechsle",
           "precio_pen": 319.2,
-          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-mainframe-black-2974513/p",
-          "titulo": "Bolso Pañalero Skip Hop Mainframe Black"
+          "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p",
+          "titulo": "Bolso Pañalero Skip Hop Forma Mauve Mist"
         },
         {
           "tienda": "Oechsle",
@@ -1500,38 +1620,6 @@
       ],
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
-      "estado": "SIN DATOS",
-      "falta": "USA",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
-      "id": "ergobaby_omni360",
-      "marca": "Ergobaby",
-      "nombre": "Portabebé Omni 360",
-      "tc": 3.478,
-      "ranking_tiendas": [],
-      "lima_estimado": true,
-      "busqueda_lima": "Ergobaby Omni 360",
-      "ofertas_lima": [],
-      "precio_lima_ref_pen": 1250,
-      "tienda_lima_ref": "Referencia manual",
-      "estado": "SIN DATOS",
-      "falta": "USA",
-      "estado_ayer": "SIN DATOS",
-      "tienda_ayer": null
-    },
-    {
-      "id": "hatch_rest2",
-      "marca": "Hatch",
-      "nombre": "Luz de sueño Rest 2nd Gen",
-      "tc": 3.478,
-      "ranking_tiendas": [],
-      "lima_estimado": true,
-      "busqueda_lima": "Hatch Rest",
-      "ofertas_lima": [],
-      "precio_lima_ref_pen": 520,
-      "tienda_lima_ref": "Referencia manual",
       "estado": "SIN DATOS",
       "falta": "USA",
       "estado_ayer": "SIN DATOS",
