@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Precios bebé · 2026-12-12</title>
+<style>
+:root {
+  --bg: #f6f5f2; --surface: #ffffff; --text: #1d1d1b; --muted: #6b6a66; --line: #e3e1db;
+  --accent: #1f5fbf; --accent-text: #ffffff;
+  --verde: #1e7d45; --verde-bg: #e3f4ea; --amarillo: #8a5a00; --amarillo-bg: #fdf1d6;
+  --rojo: #b3261e; --rojo-bg: #fbe6e4; --gris: #5f5e5a; --gris-bg: #ecebe7;
+  --baja: #1e7d45; --sube: #b3261e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141413; --surface: #1f1f1d; --text: #ecebe7; --muted: #a3a29c; --line: #34332f;
+    --accent: #6ea2ff; --accent-text: #0d1a33;
+    --verde: #6fd39a; --verde-bg: #173826; --amarillo: #f2c260; --amarillo-bg: #3a2d0e;
+    --rojo: #ff8a80; --rojo-bg: #43201d; --gris: #b5b4ae; --gris-bg: #2c2b28;
+    --baja: #6fd39a; --sube: #ff8a80;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 16px; }
+header.top h1 { font-size: 1.3rem; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .85rem; }
+.pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .75rem; font-weight: 600;
+  white-space: nowrap; }
+.pill.VERDE { background: var(--verde-bg); color: var(--verde); }
+.pill.AMARILLO { background: var(--amarillo-bg); color: var(--amarillo); }
+.pill.ROJO { background: var(--rojo-bg); color: var(--rojo); }
+.pill.SIN { background: var(--gris-bg); color: var(--gris); }
+.tag { display: inline-block; font-size: .7rem; padding: 1px 6px; border-radius: 4px; background: var(--gris-bg);
+  color: var(--gris); margin-left: 4px; white-space: nowrap; }
+.tag.aviso { background: var(--amarillo-bg); color: var(--amarillo); }
+.btn { display: inline-block; background: var(--accent); color: var(--accent-text); text-decoration: none;
+  padding: 7px 12px; border-radius: 8px; font-weight: 600; font-size: .85rem; white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums; }
+.baja { color: var(--baja); } .sube { color: var(--sube); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+footer { color: var(--muted); font-size: .8rem; margin: 24px 0 8px; }
+
+.controles { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 10px 0; margin: 8px 0 4px; }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 999px;
+  padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer; white-space: nowrap; }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+input[type=search] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--text); font: inherit; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: .75rem; color: var(--muted); font-weight: 600; text-transform: uppercase;
+  letter-spacing: .03em; padding: 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+td.r, th.r { text-align: right; }
+td.num { white-space: nowrap; }
+.prod a { color: var(--text); font-weight: 600; text-decoration: none; }
+.prod a:hover { text-decoration: underline; }
+.marca { color: var(--muted); font-size: .8rem; }
+.margen-grande { font-weight: 700; }
+.vacio { text-align: center; color: var(--muted); padding: 30px 0; display: none; }
+tr[hidden] { display: none !important; }
+.ref-btn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline dotted; text-underline-offset: 3px; font-variant-numeric: tabular-nums; }
+.ref-btn::after { content: " ▾"; font-size: .75em; }
+.ref-btn[aria-expanded="true"]::after { content: " ▴"; }
+tr.detalle > td { background: var(--bg); padding: 12px 14px; }
+.panel h3 { font-size: .85rem; margin: 0 0 8px; }
+.panel ol { margin: 0 0 10px; padding: 0; list-style: none; }
+.panel li { display: grid; grid-template-columns: 1fr auto auto; gap: 4px 10px; align-items: baseline;
+  padding: 7px 0; border-bottom: 1px solid var(--line); }
+.panel li:last-child { border-bottom: 0; }
+.panel .tit { grid-column: 1 / -1; font-size: .78rem; color: var(--muted); overflow-wrap: anywhere; }
+.panel .ref { font-weight: 700; }
+.panel .nota { font-size: .8rem; color: var(--muted); margin: 0 0 8px; }
+.panel .buscar { font-size: .8rem; color: var(--muted); }
+.panel .buscar a { margin-right: 10px; white-space: nowrap; }
+
+/* Móvil: cada fila es una tarjeta */
+@media (max-width: 899px) {
+  table, tbody, tr, td { display: block; }
+  thead { display: none; }
+  tr { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+    margin-bottom: 10px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; }
+  td { border: 0; padding: 3px 0; }
+  td[data-l]::before { content: attr(data-l); display: block; font-size: .7rem; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .03em; }
+  td.prod { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 8px; align-items: flex-start;
+    padding-bottom: 8px; }
+  td.col-estado-desk, td.col-marca { display: none; }
+  td.r { text-align: left; }
+  td.comprar { grid-column: 1 / -1; padding-top: 8px; }
+  td.comprar .btn { display: block; text-align: center; }
+  tr.fila.abierta { border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom: 0; }
+  tr.detalle { display: block; padding: 0; margin: -1px 0 10px; border-top-left-radius: 0; border-top-right-radius: 0;
+    overflow: hidden; }
+  tr.detalle > td { padding: 12px 14px; }
+}
+@media (min-width: 900px) {
+  .prod .pill { display: none; }
+  td.prod { min-width: 170px; }
+  .btn .larga { display: none; }
+  .tabla { overflow-x: auto; }
+  td .tag { display: block; width: fit-content; margin: 3px 0 0; }
+  td.r .tag { margin-left: auto; }
+  td, th { padding-left: 6px; padding-right: 6px; }
+  .marca-mov { display: none; }
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Precios bebé: EE.UU. → Lima</h1>
+  <div class="meta">2026-12-12 · TC S/ 3.471 ·
+    14 verdes de 18</div>
+</header>
+
+<div class="controles">
+  <div class="chips" role="group" aria-label="Filtrar por estado">
+    <button class="chip" data-f="" aria-pressed="true">Todos 18</button>
+    
+    <button class="chip" data-f="VERDE" aria-pressed="false">Verde 14</button>
+    
+    <button class="chip" data-f="AMARILLO" aria-pressed="false">Amarillo 1</button>
+    
+    <button class="chip" data-f="ROJO" aria-pressed="false">Rojo 3</button>
+    
+  </div>
+  <input type="search" id="q" placeholder="Buscar producto, marca o tienda…" aria-label="Buscar">
+</div>
+
+<div class="tabla">
+<table>
+  <thead><tr>
+    <th>Producto</th><th>Marca</th><th class="r">Mejor USA</th><th>Tienda</th><th></th>
+    <th class="r">Costo Lima</th><th class="r">Ref. Lima</th><th class="r">Venta obj.</th>
+    <th class="r">Margen S/</th><th class="r">Margen %</th><th class="r">vs ayer</th><th>Estado</th>
+  </tr></thead>
+  <tbody>
+  
+  
+  <tr class="fila" data-id="aden_anais_muselina" data-estado="VERDE" data-texto="manta muselina pack x4 aden me &#39;n mommy to be">
+    <td class="prod">
+      <span><a href="producto/aden_anais_muselina.html">Manta muselina pack x4</a>
+        <span class="marca marca-mov"><br>Aden</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Aden</td>
+    <td class="r num" data-l="Mejor USA">
+      $4.99
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-05</span>
+      
+    </td>
+    <td data-l="Tienda">Me &#39;n Mommy To Be <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=aden + anais muslin swaddle 4 pack&amp;prds=productid:8128134525938346951,headlineOfferDocid:8128134525938346951,imageDocid:5011531601271922385,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Me &#39;n Mommy To Be</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 22</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-aden_anais_muselina" title="Ver todas las referencias de Lima">S/ 310</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 285</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 264</td>
+    <td class="r num margen" data-l="Margen %">92.4 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-aden_anais_muselina" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Aden Manta muselina pack x4</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 310</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Aden Anais muselina» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Aden%20Anais%20muselina" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Aden%20Anais%20muselina?_q=Aden%20Anais%20muselina&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Aden%20Anais%20muselina" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Aden-Anais-muselina" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="hanna_pijama" data-estado="VERDE" data-texto="pijama de algodón orgánico hanna andersson hanna andersson">
+    <td class="prod">
+      <span><a href="producto/hanna_pijama.html">Pijama de algodón orgánico</a>
+        <span class="marca marca-mov"><br>Hanna Andersson</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Hanna Andersson</td>
+    <td class="r num" data-l="Mejor USA">
+      $11.79
+        
+      
+    </td>
+    <td data-l="Tienda">Hanna Andersson <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Hanna Andersson organic cotton pajamas baby&amp;prds=catalogid:7499209776306801057,productid:7604433198854502129,headlineOfferDocid:4909526962189858223,imageDocid:9785028968303238671,rds:PC_1915552880269941|PROD_PC_1915552880269941,gpcid:1915552880269941,mid:576462914535479565,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Hanna Andersson</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 51</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-hanna_pijama" title="Ver todas las referencias de Lima">S/ 310</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 285</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 234</td>
+    <td class="r num margen" data-l="Margen %">82.1 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-hanna_pijama" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Hanna Andersson Pijama de algodón orgánico</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 310</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Hanna Andersson pijama» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Hanna%20Andersson%20pijama" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Hanna%20Andersson%20pijama?_q=Hanna%20Andersson%20pijama&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Hanna%20Andersson%20pijama" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Hanna-Andersson-pijama" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="freshly_picked_zapatos" data-estado="VERDE" data-texto="zapatos primeros pasos freshly picked me &#39;n mommy to be">
+    <td class="prod">
+      <span><a href="producto/freshly_picked_zapatos.html">Zapatos primeros pasos</a>
+        <span class="marca marca-mov"><br>Freshly Picked</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Freshly Picked</td>
+    <td class="r num" data-l="Mejor USA">
+      $19.99
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-08</span>
+      
+    </td>
+    <td data-l="Tienda">Me &#39;n Mommy To Be <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Freshly Picked baby moccasins&amp;prds=productid:9249493489838190098,headlineOfferDocid:9249493489838190098,imageDocid:16949969633229561987,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Me &#39;n Mommy To Be</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 87</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-freshly_picked_zapatos" title="Ver todas las referencias de Lima">S/ 420</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 386</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 300</td>
+    <td class="r num margen" data-l="Margen %">77.6 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-freshly_picked_zapatos" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Freshly Picked Zapatos primeros pasos</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 420</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Freshly Picked» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Freshly%20Picked" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Freshly%20Picked?_q=Freshly%20Picked&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Freshly%20Picked" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Freshly-Picked" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="posh_peanut_swaddle" data-estado="VERDE" data-texto="swaddle de bambú posh peanut mercari">
+    <td class="prod">
+      <span><a href="producto/posh_peanut_swaddle.html">Swaddle de bambú</a>
+        <span class="marca marca-mov"><br>Posh Peanut</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Posh Peanut</td>
+    <td class="r num" data-l="Mejor USA">
+      $15.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-11</span>
+      
+    </td>
+    <td data-l="Tienda">Mercari</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Posh Peanut swaddle&amp;prds=productid:17663558468126745369,headlineOfferDocid:17663558468126745369,imageDocid:15469433867694807393,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Mercari</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 65</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-posh_peanut_swaddle" title="Ver todas las referencias de Lima">S/ 290</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 267</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 202</td>
+    <td class="r num margen" data-l="Margen %">75.6 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-posh_peanut_swaddle" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Posh Peanut Swaddle de bambú</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 290</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Posh Peanut swaddle» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Posh%20Peanut%20swaddle" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Posh%20Peanut%20swaddle?_q=Posh%20Peanut%20swaddle&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Posh%20Peanut%20swaddle" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Posh-Peanut-swaddle" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="posh_peanut_enterizo" data-estado="VERDE" data-texto="enterizo de bambú estampado posh peanut nordstrom">
+    <td class="prod">
+      <span><a href="producto/posh_peanut_enterizo.html">Enterizo de bambú estampado</a>
+        <span class="marca marca-mov"><br>Posh Peanut</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Posh Peanut</td>
+    <td class="r num" data-l="Mejor USA">
+      $15.20
+        
+      
+    </td>
+    <td data-l="Tienda">Nordstrom <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Posh Peanut footie zippered one piece&amp;prds=catalogid:41111689129350227,productid:13825525745978588056,headlineOfferDocid:982527949945635183,imageDocid:130589104758952574,gpcid:6857648252091770726,mid:576462912533355143,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Nordstrom</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 66</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-posh_peanut_enterizo" title="Ver todas las referencias de Lima">S/ 290</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 267</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 201</td>
+    <td class="r num margen" data-l="Margen %">75.3 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        <span class="baja">▼ 60.0 %</span>
+        
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-posh_peanut_enterizo" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Posh Peanut Enterizo de bambú estampado</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 290</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Posh Peanut» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Posh%20Peanut" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Posh%20Peanut?_q=Posh%20Peanut&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Posh%20Peanut" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Posh-Peanut" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="kickee_pijama" data-estado="VERDE" data-texto="pijama de bambú kickee pants baby riddle">
+    <td class="prod">
+      <span><a href="producto/kickee_pijama.html">Pijama de bambú</a>
+        <span class="marca marca-mov"><br>Kickee Pants</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Kickee Pants</td>
+    <td class="r num" data-l="Mejor USA">
+      $15.00
+        
+      
+    </td>
+    <td data-l="Tienda">Baby Riddle</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Kickee Pants footie&amp;prds=productid:13292709353170919071,headlineOfferDocid:13292709353170919071,imageDocid:14983004353526754051,rds:PC_9458818358132643583|PROD_PC_9458818358132643583,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Baby Riddle</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 65</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-kickee_pijama" title="Ver todas las referencias de Lima">S/ 270</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 248</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 183</td>
+    <td class="r num margen" data-l="Margen %">73.8 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        <span class="sube">▲ 13.6 %</span>
+        
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-kickee_pijama" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Kickee Pants Pijama de bambú</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 270</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Kickee Pants» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Kickee%20Pants" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Kickee%20Pants?_q=Kickee%20Pants&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Kickee%20Pants" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Kickee-Pants" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="halo_sleepsack" data-estado="VERDE" data-texto="saco de dormir sleepsack halo whatnot">
+    <td class="prod">
+      <span><a href="producto/halo_sleepsack.html">Saco de dormir SleepSack</a>
+        <span class="marca marca-mov"><br>Halo</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Halo</td>
+    <td class="r num" data-l="Mejor USA">
+      $14.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-05</span>
+      
+    </td>
+    <td data-l="Tienda">Whatnot</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Halo SleepSack wearable blanket&amp;prds=productid:1847732511571977663,headlineOfferDocid:1847732511571977663,imageDocid:14667695733057931919,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Whatnot</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 61</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-halo_sleepsack" title="Ver todas las referencias de Lima">S/ 229</button>
+      
+      
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 211</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 150</td>
+    <td class="r num margen" data-l="Margen %">71.2 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-halo_sleepsack" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Halo Saco de dormir SleepSack</h3>
+      
+      <ol>
+        
+        <li>
+          <span>Falabella <span class="tag aviso">referencia</span></span>
+          <span class="num ref">S/ 229.00</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/159532102/manta-swaddle-halo-sleepsack-algodon-1-5-tog" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">MANTA Swaddle HALO SleepSack Algodon 1.5 TOG</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 229.00</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/159496978/manta-swaddle-halo-sleepsack-algodon-1-5-tog" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">MANTA Swaddle HALO SleepSack Algodon 1.5 TOG</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 239.00</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/155608328/saco-de-dormir-halo-sleepsack-algodan-mediano-verde-unisex" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">HALO Saco de Dormir SleepSack Algodan Mediano Verde Unisex</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 249.00</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/155611008/swaddle-halo-sleepsack-microfleece-crema-talla-s-unisex" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">HALO Swaddle SleepSack Microfleece Crema Talla S Unisex</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 249.00</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/160136831/manta-swaddle-halo-sleepsack-ajustable-3-posiciones" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">MANTA Swaddle HALO Sleepsack Ajustable 3 Posiciones</span>
+        </li>
+        
+      </ol>
+      <p class="nota">Se usa la más barata. Venta objetivo = S/ 229 × 0.92 = S/ 211.</p>
+      
+      <div class="buscar">Buscar «Halo SleepSack» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Halo%20SleepSack" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Halo%20SleepSack?_q=Halo%20SleepSack&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Halo%20SleepSack" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Halo-SleepSack" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="solly_fular" data-estado="VERDE" data-texto="fular elástico solly baby whatnot">
+    <td class="prod">
+      <span><a href="producto/solly_fular.html">Fular elástico</a>
+        <span class="marca marca-mov"><br>Solly Baby</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Solly Baby</td>
+    <td class="r num" data-l="Mejor USA">
+      $35.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-06</span>
+      
+    </td>
+    <td data-l="Tienda">Whatnot</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Solly Baby wrap&amp;prds=productid:14920163069195230984,headlineOfferDocid:14920163069195230984,imageDocid:3234747920025917785,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Whatnot</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 152</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-solly_fular" title="Ver todas las referencias de Lima">S/ 490</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 451</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 299</td>
+    <td class="r num margen" data-l="Margen %">66.3 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-solly_fular" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Solly Baby Fular elástico</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 490</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Solly Baby fular» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Solly%20Baby%20fular" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Solly%20Baby%20fular?_q=Solly%20Baby%20fular&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Solly%20Baby%20fular" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Solly-Baby-fular" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="kyte_pijama_bambu" data-estado="VERDE" data-texto="pijama con cierre de bambú kyte baby shopoverthemoonchildren.myshopify">
+    <td class="prod">
+      <span><a href="producto/kyte_pijama_bambu.html">Pijama con cierre de bambú</a>
+        <span class="marca marca-mov"><br>Kyte Baby</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Kyte Baby</td>
+    <td class="r num" data-l="Mejor USA">
+      $17.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-10</span>
+      
+    </td>
+    <td data-l="Tienda">shopoverthemoonchildren.myshopify</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Kyte Baby zippered footie&amp;prds=catalogid:17379548345046757821,productid:13611751996854748324,headlineOfferDocid:13045442799619161979,imageDocid:10491126184240788270,gpcid:5809632324750505993,mid:576462919122318982,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en shopoverthemoonchildren.myshopify</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 74</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-kyte_pijama_bambu" title="Ver todas las referencias de Lima">S/ 230</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 212</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 138</td>
+    <td class="r num margen" data-l="Margen %">65.1 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-kyte_pijama_bambu" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Kyte Baby Pijama con cierre de bambú</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 230</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Kyte Baby pijama» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Kyte%20Baby%20pijama" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Kyte%20Baby%20pijama?_q=Kyte%20Baby%20pijama&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Kyte%20Baby%20pijama" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Kyte-Baby-pijama" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="little_sleepies_pack2" data-estado="VERDE" data-texto="pijama de bambú little sleepies mercari">
+    <td class="prod">
+      <span><a href="producto/little_sleepies_pack2.html">Pijama de bambú</a>
+        <span class="marca marca-mov"><br>Little Sleepies</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Little Sleepies</td>
+    <td class="r num" data-l="Mejor USA">
+      $18.05
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-11</span>
+      
+    </td>
+    <td data-l="Tienda">Mercari</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Little Sleepies zippy bamboo pajamas&amp;prds=productid:8955167803352198202,headlineOfferDocid:8955167803352198202,imageDocid:1861917078230070196,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Mercari</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 78</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-little_sleepies_pack2" title="Ver todas las referencias de Lima">S/ 210</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 193</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 115</td>
+    <td class="r num margen" data-l="Margen %">59.5 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-little_sleepies_pack2" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Little Sleepies Pijama de bambú</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 210</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Little Sleepies» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Little%20Sleepies" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Little%20Sleepies?_q=Little%20Sleepies&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Little%20Sleepies" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Little-Sleepies" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="ergobaby_omni360" data-estado="VERDE" data-texto="portabebé omni 360 ergobaby amazon">
+    <td class="prod">
+      <span><a href="producto/ergobaby_omni360.html">Portabebé Omni 360</a>
+        <span class="marca marca-mov"><br>Ergobaby</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Ergobaby</td>
+    <td class="r num" data-l="Mejor USA">
+      $134.99
+        
+      
+    </td>
+    <td data-l="Tienda">Amazon <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.amazon.com/dp/B0FPR6748Q" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Amazon</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 586</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-ergobaby_omni360" title="Ver todas las referencias de Lima">S/ 1250</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 1150</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 564</td>
+    <td class="r num margen" data-l="Margen %">49.1 %</td>
+    <td class="r num" data-l="vs ayer">
+      —
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-ergobaby_omni360" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Ergobaby Portabebé Omni 360</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 1250</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Ergobaby Omni 360» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Ergobaby%20Omni%20360" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Ergobaby%20Omni%20360?_q=Ergobaby%20Omni%20360&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Ergobaby%20Omni%20360" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Ergobaby-Omni-360" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="kyte_enterizo" data-estado="VERDE" data-texto="enterizo de bambú kyte baby mercari">
+    <td class="prod">
+      <span><a href="producto/kyte_enterizo.html">Enterizo de bambú</a>
+        <span class="marca marca-mov"><br>Kyte Baby</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Kyte Baby</td>
+    <td class="r num" data-l="Mejor USA">
+      $31.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-10</span>
+      
+    </td>
+    <td data-l="Tienda">Mercari</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Kyte Baby zippered romper&amp;prds=productid:841750708798149438,headlineOfferDocid:841750708798149438,imageDocid:9208620668711145951,rds:PC_1115364412698567995|PROD_PC_1115364412698567995,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Mercari</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 135</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-kyte_enterizo" title="Ver todas las referencias de Lima">S/ 250</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 230</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 95</td>
+    <td class="r num margen" data-l="Margen %">41.5 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-kyte_enterizo" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Kyte Baby Enterizo de bambú</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 250</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Kyte Baby enterizo» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Kyte%20Baby%20enterizo" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Kyte%20Baby%20enterizo?_q=Kyte%20Baby%20enterizo&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Kyte%20Baby%20enterizo" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Kyte-Baby-enterizo" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="hatch_rest2" data-estado="VERDE" data-texto="luz de sueño rest 2nd gen hatch mercari">
+    <td class="prod">
+      <span><a href="producto/hatch_rest2.html">Luz de sueño Rest 2nd Gen</a>
+        <span class="marca marca-mov"><br>Hatch</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Hatch</td>
+    <td class="r num" data-l="Mejor USA">
+      $69.90
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-08</span>
+      
+    </td>
+    <td data-l="Tienda">mercari</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Hatch Rest 2nd Gen sound machine&amp;prds=productid:7538487454550695672,headlineOfferDocid:7538487454550695672,imageDocid:6325138504484008603,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en mercari</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 303</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-hatch_rest2" title="Ver todas las referencias de Lima">S/ 520</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 478</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 175</td>
+    <td class="r num margen" data-l="Margen %">36.6 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-hatch_rest2" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Hatch Luz de sueño Rest 2nd Gen</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 520</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Hatch Rest» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Hatch%20Rest" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Hatch%20Rest?_q=Hatch%20Rest&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Hatch%20Rest" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Hatch-Rest" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="kyte_sleep_bag" data-estado="VERDE" data-texto="saco de dormir 1.0 tog kyte baby bloomingdale&#39;s">
+    <td class="prod">
+      <span><a href="producto/kyte_sleep_bag.html">Saco de dormir 1.0 TOG</a>
+        <span class="marca marca-mov"><br>Kyte Baby</span></span>
+      <span class="pill VERDE">VERDE</span>
+    </td>
+    <td class="col-marca marca">Kyte Baby</td>
+    <td class="r num" data-l="Mejor USA">
+      $43.50
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-10</span>
+      
+    </td>
+    <td data-l="Tienda">Bloomingdale&#39;s</td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Kyte Baby sleep bag 1.0 TOG&amp;prds=catalogid:12828053198820892685,productid:3676309698123368017,headlineOfferDocid:13555836110081202686,imageDocid:1009350226192517332,rds:PC_12915561013439657490|PROD_PC_12915561013439657490,gpcid:1721086154200861689,mid:576462581272518399,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Bloomingdale&#39;s</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 189</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-kyte_sleep_bag" title="Ver todas las referencias de Lima">S/ 320</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 294</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 106</td>
+    <td class="r num margen" data-l="Margen %">35.9 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill VERDE">VERDE</span></td>
+  </tr>
+  <tr class="detalle" id="lima-kyte_sleep_bag" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Kyte Baby Saco de dormir 1.0 TOG</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 320</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Kyte Baby sleep bag» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Kyte%20Baby%20sleep%20bag" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Kyte%20Baby%20sleep%20bag?_q=Kyte%20Baby%20sleep%20bag&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Kyte%20Baby%20sleep%20bag" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Kyte-Baby-sleep-bag" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="kyte_toalla" data-estado="AMARILLO" data-texto="toalla con capucha kyte baby cotton belles boutique &amp; co">
+    <td class="prod">
+      <span><a href="producto/kyte_toalla.html">Toalla con capucha</a>
+        <span class="marca marca-mov"><br>Kyte Baby</span></span>
+      <span class="pill AMARILLO">AMARILLO</span>
+    </td>
+    <td class="col-marca marca">Kyte Baby</td>
+    <td class="r num" data-l="Mejor USA">
+      $40.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-11</span>
+      
+    </td>
+    <td data-l="Tienda">Cotton Belles Boutique &amp; Co <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Kyte Baby hooded bath towel&amp;prds=catalogid:12785509993175253894,productid:3187142942138931837,headlineOfferDocid:7270168564426241542,imageDocid:12025863983454116674,rds:PC_15679732471044040180|PROD_PC_15679732471044040180,gpcid:15679732471044040180,mid:576462916468523320,pvt:hg&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Cotton Belles Boutique &amp; Co</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 174</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-kyte_toalla" title="Ver todas las referencias de Lima">S/ 250</button>
+      
+      <span class="tag aviso" title="Sin resultados en tiendas de Lima: se usa precio_lima_manual">referencia estimada</span>
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 230</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ 56</td>
+    <td class="r num margen" data-l="Margen %">24.5 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill AMARILLO">AMARILLO</span></td>
+  </tr>
+  <tr class="detalle" id="lima-kyte_toalla" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Kyte Baby Toalla con capucha</h3>
+      
+      <p class="nota">Ninguna publicación de Lima pasó los filtros (marca y palabras requeridas). Se usa el precio manual
+        de products.yaml: <strong>S/ 250</strong> — revísalo con los links de abajo.</p>
+      
+      <div class="buscar">Buscar «Kyte Baby toalla» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Kyte%20Baby%20toalla" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Kyte%20Baby%20toalla?_q=Kyte%20Baby%20toalla&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Kyte%20Baby%20toalla" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Kyte-Baby-toalla" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="skip_hop_mochila" data-estado="ROJO" data-texto="pañalera mochila skip hop amazon">
+    <td class="prod">
+      <span><a href="producto/skip_hop_mochila.html">Pañalera mochila</a>
+        <span class="marca marca-mov"><br>Skip Hop</span></span>
+      <span class="pill ROJO">ROJO</span>
+    </td>
+    <td class="col-marca marca">Skip Hop</td>
+    <td class="r num" data-l="Mejor USA">
+      $63.99
+        
+      
+    </td>
+    <td data-l="Tienda">Amazon <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.amazon.com/dp/B0731TBBWF" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Amazon</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 278</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-skip_hop_mochila" title="Ver todas las referencias de Lima">S/ 279</button>
+      
+      
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 257</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ -21</td>
+    <td class="r num margen" data-l="Margen %">-8.0 %</td>
+    <td class="r num" data-l="vs ayer">
+      —
+    </td>
+    <td class="col-estado-desk"><span class="pill ROJO">ROJO</span></td>
+  </tr>
+  <tr class="detalle" id="lima-skip_hop_mochila" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Skip Hop Pañalera mochila</h3>
+      
+      <ol>
+        
+        <li>
+          <span>Falabella <span class="tag aviso">referencia</span></span>
+          <span class="num ref">S/ 279.30</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">SKIP HOP Bolso Pañalero Forma Rosado</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 279.30</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">SKIP HOP Bolso Pañalero Forma Verde</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 279.30</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/137957456/BOLSO-PANALERO-MAINFRAME-BLACK" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">SKIP HOP Bolso Pañalero Mainframe Black</span>
+        </li>
+        
+        <li>
+          <span>Oechsle</span>
+          <span class="num ">S/ 319.20</span>
+          <span><a href="https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">Bolso Pañalero Skip Hop Forma Mauve Mist</span>
+        </li>
+        
+        <li>
+          <span>Oechsle</span>
+          <span class="num ">S/ 319.20</span>
+          <span><a href="https://www.oechsle.pe/bolso-panalero-skip-hop-mainframe-black-2974513/p" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">Bolso Pañalero Skip Hop Mainframe Black</span>
+        </li>
+        
+        <li>
+          <span>Oechsle</span>
+          <span class="num ">S/ 319.20</span>
+          <span><a href="https://www.oechsle.pe/bolso-panalero-skip-hop-verde-salvia-2974531/p" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">Bolso Pañalero Skip Hop Verde Salvia</span>
+        </li>
+        
+      </ol>
+      <p class="nota">Se usa la más barata. Venta objetivo = S/ 279 × 0.92 = S/ 257.</p>
+      
+      <div class="buscar">Buscar «Skip Hop pañalera mochila» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Skip%20Hop%20pa%C3%B1alera%20mochila" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Skip%20Hop%20pa%C3%B1alera%20mochila?_q=Skip%20Hop%20pa%C3%B1alera%20mochila&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Skip%20Hop%20pa%C3%B1alera%20mochila" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Skip-Hop-pa%C3%B1alera-mochila" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="skip_hop_forma" data-estado="ROJO" data-texto="pañalera mochila forma skip hop amazon">
+    <td class="prod">
+      <span><a href="producto/skip_hop_forma.html">Pañalera mochila Forma</a>
+        <span class="marca marca-mov"><br>Skip Hop</span></span>
+      <span class="pill ROJO">ROJO</span>
+    </td>
+    <td class="col-marca marca">Skip Hop</td>
+    <td class="r num" data-l="Mejor USA">
+      $63.99
+        
+      
+    </td>
+    <td data-l="Tienda">Amazon <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.amazon.com/dp/B0731TBBWF" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Amazon</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 278</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-skip_hop_forma" title="Ver todas las referencias de Lima">S/ 279</button>
+      
+      
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 257</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ -21</td>
+    <td class="r num margen" data-l="Margen %">-8.0 %</td>
+    <td class="r num" data-l="vs ayer">
+      —
+    </td>
+    <td class="col-estado-desk"><span class="pill ROJO">ROJO</span></td>
+  </tr>
+  <tr class="detalle" id="lima-skip_hop_forma" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Skip Hop Pañalera mochila Forma</h3>
+      
+      <ol>
+        
+        <li>
+          <span>Falabella <span class="tag aviso">referencia</span></span>
+          <span class="num ref">S/ 279.30</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21090132/bolso-panalero-forma-rosado" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">SKIP HOP Bolso Pañalero Forma Rosado</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 279.30</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21090172/bolso-panalero-forma-verde" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">SKIP HOP Bolso Pañalero Forma Verde</span>
+        </li>
+        
+        <li>
+          <span>Oechsle</span>
+          <span class="num ">S/ 319.20</span>
+          <span><a href="https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">Bolso Pañalero Skip Hop Forma Mauve Mist</span>
+        </li>
+        
+      </ol>
+      <p class="nota">Se usa la más barata. Venta objetivo = S/ 279 × 0.92 = S/ 257.</p>
+      
+      <div class="buscar">Buscar «Skip Hop Forma» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Skip%20Hop%20Forma" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Skip%20Hop%20Forma?_q=Skip%20Hop%20Forma&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Skip%20Hop%20Forma" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Skip-Hop-Forma" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  
+  <tr class="fila" data-id="carters_pants4" data-estado="ROJO" data-texto="pack pantalones x4 (control) carter&#39;s carter&#39;s">
+    <td class="prod">
+      <span><a href="producto/carters_pants4.html">Pack pantalones x4 (control)</a>
+        <span class="marca marca-mov"><br>Carter&#39;s</span></span>
+      <span class="pill ROJO">ROJO</span>
+    </td>
+    <td class="col-marca marca">Carter&#39;s</td>
+    <td class="r num" data-l="Mejor USA">
+      $14.00
+        <span class="tag aviso" title="Precio guardado de un día anterior">del 12-08</span>
+      
+    </td>
+    <td data-l="Tienda">Carter&#39;s <span class="tag">envío gratis</span></td>
+    <td class="comprar"><a class="btn" href="https://www.google.com/search?ibp=oshop&amp;q=Carter&#39;s baby 4-pack pants&amp;prds=productid:15499214386216990829,headlineOfferDocid:15499214386216990829,imageDocid:5816695408273130325,rds:PC_11835220079320906448|PROD_PC_11835220079320906448,pvt:a&amp;hl=en&amp;gl=us&amp;udm=28" target="_blank" rel="noopener noreferrer">Comprar<span class="larga"> en Carter&#39;s</span></a></td>
+    <td class="r num" data-l="Costo Lima">S/ 61</td>
+    <td class="r num" data-l="Ref. Lima">
+      <button type="button" class="ref-btn" aria-expanded="false"
+        aria-controls="lima-carters_pants4" title="Ver todas las referencias de Lima">S/ 45</button>
+      
+      
+    </td>
+    <td class="r num" data-l="Venta objetivo">S/ 41</td>
+    <td class="r num margen-grande" data-l="Margen S/">S/ -19</td>
+    <td class="r num margen" data-l="Margen %">-47.0 %</td>
+    <td class="r num" data-l="vs ayer">
+      
+        =
+      
+    </td>
+    <td class="col-estado-desk"><span class="pill ROJO">ROJO</span></td>
+  </tr>
+  <tr class="detalle" id="lima-carters_pants4" hidden>
+    <td colspan="12"><div class="panel">
+      <h3>Referencias en Lima · Carter&#39;s Pack pantalones x4 (control)</h3>
+      
+      <ol>
+        
+        <li>
+          <span>Falabella <span class="tag aviso">referencia</span></span>
+          <span class="num ref">S/ 44.90</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 44.90</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 104.93</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">CARTERS Pantalón Bebé Niño Pack X4 Algodón</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 104.93</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón</span>
+        </li>
+        
+        <li>
+          <span>Falabella</span>
+          <span class="num ">S/ 104.93</span>
+          <span><a href="https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters" target="_blank" rel="noopener noreferrer">Ver</a></span>
+          <span class="tit">CARTERS Pantalón Bebé Niña Pack X4 Algodón</span>
+        </li>
+        
+      </ol>
+      <p class="nota">Se usa la más barata. Venta objetivo = S/ 45 × 0.92 = S/ 41.</p>
+      
+      <div class="buscar">Buscar «Carters pantalon pack x4 bebe» en:
+        <a href="https://www.falabella.com.pe/falabella-pe/search?Ntt=Carters%20pantalon%20pack%20x4%20bebe" target="_blank" rel="noopener noreferrer">Falabella</a><a href="https://www.oechsle.pe/Carters%20pantalon%20pack%20x4%20bebe?_q=Carters%20pantalon%20pack%20x4%20bebe&amp;map=ft" target="_blank" rel="noopener noreferrer">Oechsle</a><a href="https://simple.ripley.com.pe/busqueda?term=Carters%20pantalon%20pack%20x4%20bebe" target="_blank" rel="noopener noreferrer">Ripley</a><a href="https://listado.mercadolibre.com.pe/Carters-pantalon-pack-x4-bebe" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
+      </div>
+    </div></td>
+  </tr>
+  
+  </tbody>
+</table>
+</div>
+<p class="vacio" id="vacio">Ningún producto coincide.</p>
+
+
+<details style="margin-top:16px"><summary class="meta">18 consultas fallaron hoy</summary>
+  <ul class="meta"><li>mercadolibre · kyte_pijama_bambu: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · kyte_sleep_bag: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · kyte_enterizo: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · kyte_toalla: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · little_sleepies_pack2: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · posh_peanut_swaddle: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · posh_peanut_enterizo: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · kickee_pijama: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · hanna_pijama: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · halo_sleepsack: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · aden_anais_muselina: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · skip_hop_mochila: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · skip_hop_forma: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · solly_fular: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · ergobaby_omni360: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · hatch_rest2: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · freshly_picked_zapatos: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li><li>mercadolibre · carters_pants4: HTTP 403: la API pide token; configura ML_CLIENT_ID y ML_CLIENT_SECRET</li></ul>
+</details>
+
+
+<footer>Generado 2026-12-12T05:15:59+00:00 · Tipo de cambio 3.471 SUNAT</footer>
+</div>
+
+<script>
+(function () {
+  var filas = Array.prototype.slice.call(document.querySelectorAll("tbody tr.fila"));
+  var chips = document.querySelectorAll(".chip"), q = document.getElementById("q");
+  var estado = "";
+  function aplicar() {
+    var t = q.value.trim().toLowerCase(), visibles = 0;
+    filas.forEach(function (tr) {
+      var ok = (!estado || tr.dataset.estado === estado) && (!t || tr.dataset.texto.indexOf(t) !== -1);
+      tr.style.display = ok ? "" : "none";
+      var det = document.getElementById("lima-" + tr.dataset.id);
+      if (det) det.style.display = ok ? "" : "none";
+      if (ok) visibles++;
+    });
+    document.getElementById("vacio").style.display = visibles ? "none" : "block";
+  }
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      estado = c.dataset.f;
+      chips.forEach(function (o) { o.setAttribute("aria-pressed", o === c ? "true" : "false"); });
+      aplicar();
+    });
+  });
+  q.addEventListener("input", aplicar);
+  document.querySelectorAll(".ref-btn").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var det = document.getElementById(b.getAttribute("aria-controls"));
+      var abrir = det.hidden;
+      det.hidden = !abrir;
+      b.setAttribute("aria-expanded", abrir ? "true" : "false");
+      b.closest("tr").classList.toggle("abierta", abrir);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
