@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "generado": "2026-12-16T05:42:47+00:00",
+  "generado": "2026-12-16T20:54:38+00:00",
   "tipo_cambio": 3.478,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
@@ -137,6 +137,15 @@
           "envio_gratis": false,
           "fecha": "2026-12-12",
           "nota": ""
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 26.25,
+          "url": "https://www.amazon.com/dp/B0H8532TG6",
+          "titulo": "Hanna Andersson HannaJams Baby Organic Cotton Long Sleeve Sleeper",
+          "envio_gratis": true,
+          "fecha": "2026-12-15",
+          "nota": ""
         }
       ],
       "lima_estimado": true,
@@ -201,6 +210,15 @@
           "titulo": "aden + anais Cotton Muslin Swaddles",
           "envio_gratis": false,
           "fecha": "2026-12-13",
+          "nota": ""
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 39.95,
+          "url": "https://www.amazon.com/dp/B0DVCGX73C",
+          "titulo": "aden + anais Essentials Cotton Muslin Swaddle, Breathable Baby Blanket, Ideal for Boys, Girls, Newborns, Babies & Infants, Receiving Blanket, Soft and Lightweight Wrap, 4 Pack, Sage Woodland",
+          "envio_gratis": true,
+          "fecha": "2026-12-15",
           "nota": ""
         },
         {
@@ -489,15 +507,6 @@
           "nota": "39% OFF"
         },
         {
-          "tienda": "Amazon",
-          "precio_usd": 25.39,
-          "url": "https://www.amazon.com/dp/B0DL6RX78Z",
-          "titulo": "Posh Peanut Baby Girl Sleeper One Piece",
-          "envio_gratis": true,
-          "fecha": "2026-12-15",
-          "nota": ""
-        },
-        {
           "tienda": "Basically Bows & Bowties",
           "precio_usd": 36.0,
           "url": "https://www.google.com/search?ibp=oshop&q=Posh Peanut footie zippered one piece&prds=catalogid:10702988619430123282,productid:15809339801606137349,headlineOfferDocid:5033200811369118529,imageDocid:4786572445703554183,rds:PC_1160322519480965883|PROD_PC_1160322519480965883,gpcid:1160322519480965883,mid:576462814672702917,pvt:a&hl=en&gl=us&udm=28",
@@ -727,6 +736,15 @@
           "nota": "10% OFF"
         },
         {
+          "tienda": "Amazon",
+          "precio_usd": 34.95,
+          "url": "https://www.amazon.com/dp/B0DDZ1DNFZ",
+          "titulo": "HALO SleepSack, 100% Cotton Wearable Blanket, Swaddle Transition Sleeping Bag, TOG 0.5",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
           "tienda": "Walmart",
           "precio_usd": 34.95,
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:2587629972854536112,productid:11588378935753349760,headlineOfferDocid:5448876797615634197,imageDocid:8782855094605676935,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
@@ -805,13 +823,13 @@
         {
           "tienda": "Falabella",
           "precio_pen": 229.0,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/159496978/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
+          "url": "https://www.falabella.com.pe/falabella-pe/product/159532102/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
           "titulo": "MANTA Swaddle HALO SleepSack Algodon 1.5 TOG"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 229.0,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/159532102/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
+          "url": "https://www.falabella.com.pe/falabella-pe/product/159496978/manta-swaddle-halo-sleepsack-algodon-1-5-tog",
           "titulo": "MANTA Swaddle HALO SleepSack Algodon 1.5 TOG"
         },
         {
@@ -883,15 +901,6 @@
           "titulo": "Sleep Bag in Oat 1.0 TOG | Bamboo Sleep Sack | Kyte Baby",
           "envio_gratis": false,
           "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 55.97,
-          "url": "https://www.amazon.com/dp/B07PF1D4WD",
-          "titulo": "KYTE BABY Sleep Bag 1.0 TOG, Rayon Made From Bamboo Wearable Blanket, Dual Zipper For Infants And Toddlers Nursery Essentials",
-          "envio_gratis": true,
-          "fecha": "2026-12-08",
           "nota": ""
         },
         {
@@ -994,15 +1003,6 @@
           "envio_gratis": true,
           "fecha": "2026-12-14",
           "nota": "15% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 73.95,
-          "url": "https://www.amazon.com/dp/B0DBMTQJY4",
-          "titulo": "Solly Baby Wrap, Newborn to Toddler Baby Carrier (8-25 Lbs), Spelt",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
         },
         {
           "tienda": "Babylist",
@@ -1160,6 +1160,15 @@
           "nota": ""
         },
         {
+          "tienda": "Amazon",
+          "precio_usd": 37.99,
+          "url": "https://www.amazon.com/dp/B08284XQ64",
+          "titulo": "KYTE BABY Infant and Toddler Dual Zipper Romper, Ultra-Soft Rayon Made From Bamboo Sleeper, Boys and Girls Pajamas",
+          "envio_gratis": true,
+          "fecha": "2026-12-12",
+          "nota": ""
+        },
+        {
           "tienda": "Babycakes Children's Boutique",
           "precio_usd": 38.0,
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby zippered romper&prds=catalogid:11989864315194837812,productid:11710425569016535218,headlineOfferDocid:1107457868426954027,imageDocid:11908883873476808381,gpcid:13120336263324931992,mid:576462916359491988,pvt:a&hl=en&gl=us&udm=28",
@@ -1204,15 +1213,6 @@
           "titulo": "Kyte Baby Zippered Footie in Robin",
           "envio_gratis": false,
           "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 26.59,
-          "url": "https://www.amazon.com/dp/B0FMXJ1J8M",
-          "titulo": "KYTE BABY Zippered Footie",
-          "envio_gratis": true,
-          "fecha": "2026-12-12",
           "nota": ""
         },
         {
@@ -1355,15 +1355,6 @@
           "nota": "20% OFF"
         },
         {
-          "tienda": "Amazon",
-          "precio_usd": 63.99,
-          "url": "https://www.amazon.com/dp/B0731TBBWF",
-          "titulo": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
-          "envio_gratis": true,
-          "fecha": "2026-12-15",
-          "nota": ""
-        },
-        {
           "tienda": "Babylist",
           "precio_usd": 69.97,
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=catalogid:1224303788913350102,productid:15892254326165393662,headlineOfferDocid:10248752893985083651,imageDocid:17209745864091627393,rds:PC_10163717224600314915|PROD_PC_10163717224600314915,gpcid:10163717224600314915,mid:576462895435037219,pvt:hg&hl=en&gl=us&udm=28",
@@ -1484,15 +1475,6 @@
           "nota": ""
         },
         {
-          "tienda": "Amazon",
-          "precio_usd": 63.99,
-          "url": "https://www.amazon.com/dp/B0731TBBWF",
-          "titulo": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
-          "envio_gratis": true,
-          "fecha": "2026-12-15",
-          "nota": ""
-        },
-        {
           "tienda": "Babylist",
           "precio_usd": 70.24,
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:6303012978990869664,imageDocid:15461160587016137623,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
@@ -1545,12 +1527,6 @@
           "titulo": "SKIP HOP Bolso Pañalero Forma Verde"
         },
         {
-          "tienda": "Falabella",
-          "precio_pen": 279.3,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/137957456/BOLSO-PANALERO-MAINFRAME-BLACK",
-          "titulo": "SKIP HOP Bolso Pañalero Mainframe Black"
-        },
-        {
           "tienda": "Oechsle",
           "precio_pen": 279.3,
           "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-forma-mauve-mist-2974461/p",
@@ -1567,6 +1543,12 @@
           "precio_pen": 279.3,
           "url": "https://www.oechsle.pe/bolso-panalero-skip-hop-verde-salvia-2974531/p",
           "titulo": "Bolso Pañalero Skip Hop Verde Salvia"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 299.25,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/137957456/BOLSO-PANALERO-MAINFRAME-BLACK",
+          "titulo": "SKIP HOP Bolso Pañalero Mainframe Black"
         }
       ],
       "precio_usa_usd": 29.0,
@@ -1727,14 +1709,14 @@
         {
           "tienda": "Falabella",
           "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
           "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993854/pantalon-buzo-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niña Pack X4 Algodón"
+          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
         },
         {
           "tienda": "Falabella",
@@ -1815,6 +1797,15 @@
           "envio_gratis": false,
           "fecha": "2026-12-11",
           "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 41.99,
+          "url": "https://www.amazon.com/dp/B0DLH67Z1D",
+          "titulo": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
+          "envio_gratis": true,
+          "fecha": "2026-12-12",
+          "nota": ""
         },
         {
           "tienda": "Kyte Baby",
