@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-31",
-  "generado": "2026-12-31T19:35:50+00:00",
-  "tipo_cambio": 3.503,
+  "fecha": "2027-01-01",
+  "generado": "2027-01-01T19:33:29+00:00",
+  "tipo_cambio": 3.496,
   "tipo_cambio_fuente": "SUNAT",
   "productos": [
     {
       "id": "kickee_pijama",
       "marca": "Kickee Pants",
       "nombre": "Pijama de bambú",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Baby Riddle",
@@ -53,6 +53,15 @@
           "titulo": "Kickee Pants Print Footie with Two Way Zipper in Peach Blossom Moon and Stars",
           "envio_gratis": true,
           "fecha": "2026-12-30",
+          "nota": ""
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 32.99,
+          "url": "https://www.amazon.com/dp/B07G2VDLPN",
+          "titulo": "KICKEE Pants Print Footie with Zipper, Fitting Long Sleeve Pajama Baby Bodysuit, Ultra Soft Everyday One Piece Loungewear",
+          "envio_gratis": false,
+          "fecha": null,
           "nota": ""
         },
         {
@@ -107,7 +116,7 @@
       "costo_lima_pen": 43,
       "venta_objetivo_pen": 248,
       "margen_pen": 205,
-      "margen_pct": 82.5,
+      "margen_pct": 82.6,
       "estado": "VERDE",
       "precio_usa_ayer": 9.9,
       "delta_pct_vs_ayer": 0.0,
@@ -118,7 +127,7 @@
       "id": "hanna_pijama",
       "marca": "Hanna Andersson",
       "nombre": "Pijama de algodón orgánico",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Hanna Andersson",
@@ -150,8 +159,8 @@
         {
           "tienda": "Amazon",
           "precio_usd": 35.0,
-          "url": "https://www.amazon.com/dp/B0H85CHY44",
-          "titulo": "Hanna Andersson HannaJams Baby Organic Cotton Long Sleeve Sleeper",
+          "url": "https://www.amazon.com/dp/B0H85435QF",
+          "titulo": "Hanna Andersson Sponsored Ad - HannaJams Baby Organic Cotton Long Sleeve Sleeper",
           "envio_gratis": true,
           "fecha": null,
           "nota": ""
@@ -183,7 +192,7 @@
       "id": "posh_peanut_enterizo",
       "marca": "Posh Peanut",
       "nombre": "Enterizo de bambú estampado",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Nordstrom Rack",
@@ -215,7 +224,7 @@
         {
           "tienda": "Amazon",
           "precio_usd": 22.4,
-          "url": "https://www.amazon.com/dp/B09CK8BZG6",
+          "url": "https://www.amazon.com/dp/B08J1QV61B",
           "titulo": "Posh Peanut Baby Girl Footie Pajamas",
           "envio_gratis": true,
           "fecha": null,
@@ -353,10 +362,157 @@
       "tienda_ayer": "Nordstrom Rack"
     },
     {
+      "id": "carters_pants4",
+      "marca": "Carter's",
+      "nombre": "Pack pantalones x4 (control)",
+      "tc": 3.496,
+      "ranking_tiendas": [
+        {
+          "tienda": "Horus Straps Philippines",
+          "precio_usd": 7.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:14354063846780249488,productid:13857200218008145868,headlineOfferDocid:13381685880913855934,imageDocid:16716672539485154909,rds:PC_2724917338066077258|PROD_PC_2724917338066077258,gpcid:2724917338066077258,mid:576462919376959680,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Babies' Simple Joys by Carter's 4-Pack Pant",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": ""
+        },
+        {
+          "tienda": "eBay",
+          "precio_usd": 9.88,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:1878650711131983002,headlineOfferDocid:1878650711131983002,imageDocid:2244520886485262646,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "4 Pairs Carters Infants 3 Mo Joggers Pants Grey Blue",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Mercari",
+          "precio_usd": 10.84,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:7905552146242729258,headlineOfferDocid:7905552146242729258,imageDocid:901858055457551118,rds:PC_6026415172232255332|PROD_PC_6026415172232255332,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Girl 4-Pack Pull-On Pants Multi Color Sz: 3 Months - New Kids | Color: Pink/White | Size: 0-3 Months",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": "14% OFF"
+        },
+        {
+          "tienda": "Walmart",
+          "precio_usd": 12.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:5573672010970514494,productid:7285171493210261387,headlineOfferDocid:13672717137287827668,imageDocid:8921826279750774419,rds:PC_16896039271690266055|PROD_PC_16896039271690266055,gpcid:16896039271690266055,mid:576462567040487759,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Child of Mine Baby Pants Four-Pack",
+          "envio_gratis": true,
+          "fecha": "2026-12-27",
+          "nota": "14% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 17.5,
+          "url": "https://www.amazon.com/dp/B07964B1GK",
+          "titulo": "Simple Joys by Carter's unisex-baby 4-pack Fleece Pants",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "Depop",
+          "precio_usd": 23.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:8510508804315154427,headlineOfferDocid:8510508804315154427,imageDocid:12399751333963953509,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's 4-Pack Fleece Sweatpants, 18-24M, Grey/Green",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Carter's",
+          "precio_usd": 24.5,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:13868016549443869359,productid:6833643178437556790,headlineOfferDocid:17825819842542412529,imageDocid:8801224277867630643,rds:PC_12418798407951217532|PROD_PC_12418798407951217532,gpcid:12418798407951217532,mid:576462914130440195,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Carter's Baby Girl 4-Pack Pull-On Cotton Pants",
+          "envio_gratis": true,
+          "fecha": "2026-12-27",
+          "nota": "50% OFF"
+        },
+        {
+          "tienda": "Baby and Toys",
+          "precio_usd": 26.25,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:16585263536213994225,productid:3597321434136308045,headlineOfferDocid:2862473276678767023,imageDocid:17122146156128672527,rds:PC_3167266776604834458|PROD_PC_3167266776604834458,gpcid:3167266776604834458,mid:576462681936594138,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Baby Girls Carter's 4-Pack Pull-On Pants",
+          "envio_gratis": true,
+          "fecha": "2026-12-27",
+          "nota": ""
+        },
+        {
+          "tienda": "Poshmark",
+          "precio_usd": 35.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:17405109611789698058,productid:3634379596122509778,headlineOfferDocid:13801962334852104166,imageDocid:8031268641453736664,gpcid:8715826198547140623,mid:576462581649745607,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Simple Joys by Carter's unisex baby-4-pack Fleece Pants",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": "36% OFF"
+        },
+        {
+          "tienda": "ubuy.com.lb",
+          "precio_usd": 46.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:16639425233226501384,productid:17303934020006153395,headlineOfferDocid:3057614447266359920,imageDocid:11523470350696068295,gpcid:14458613101569366290,mid:576462919194298924,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Simple Joys by Carter's Baby Boys 4-Pack Pant",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": ""
+        },
+        {
+          "tienda": "pristine.mv",
+          "precio_usd": 300.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:5973058068129934653,headlineOfferDocid:5973058068129934653,imageDocid:12367321778154742205,rds:PC_693835923884730574|PROD_PC_693835923884730574,pvt:a&hl=en&gl=us&udm=28",
+          "titulo": "Simple Joys by Carter's Baby 4-Pack Pant",
+          "envio_gratis": false,
+          "fecha": "2026-12-27",
+          "nota": ""
+        }
+      ],
+      "lima_estimado": false,
+      "busqueda_lima": "Carters pantalon pack x4 bebe",
+      "ofertas_lima": [
+        {
+          "tienda": "Falabella",
+          "precio_pen": 149.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niño Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 149.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
+        },
+        {
+          "tienda": "Falabella",
+          "precio_pen": 149.9,
+          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
+          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
+        }
+      ],
+      "precio_usa_usd": 7.0,
+      "tienda_ganadora": "Horus Straps Philippines",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:14354063846780249488,productid:13857200218008145868,headlineOfferDocid:13381685880913855934,imageDocid:16716672539485154909,rds:PC_2724917338066077258|PROD_PC_2724917338066077258,gpcid:2724917338066077258,mid:576462919376959680,pvt:a&hl=en&gl=us&udm=28",
+      "titulo_ganador": "Babies' Simple Joys by Carter's 4-Pack Pant",
+      "envio_gratis": false,
+      "fecha_precio_usa": "2026-12-27",
+      "nota_usa": "",
+      "precio_lima_ref_pen": 150,
+      "tienda_lima_ref": "Falabella",
+      "costo_lima_pen": 31,
+      "venta_objetivo_pen": 138,
+      "margen_pen": 107,
+      "margen_pct": 77.8,
+      "estado": "VERDE",
+      "precio_usa_ayer": 7.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "AMARILLO",
+      "tienda_ayer": "Horus Straps Philippines"
+    },
+    {
       "id": "freshly_picked_zapatos",
       "marca": "Freshly Picked",
       "nombre": "Zapatos primeros pasos",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -416,10 +572,10 @@
       "nota_usa": "",
       "precio_lima_ref_pen": 420,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 88,
+      "costo_lima_pen": 87,
       "venta_objetivo_pen": 386,
       "margen_pen": 299,
-      "margen_pct": 77.3,
+      "margen_pct": 77.4,
       "estado": "VERDE",
       "precio_usa_ayer": 19.99,
       "delta_pct_vs_ayer": 0.0,
@@ -430,7 +586,7 @@
       "id": "posh_peanut_swaddle",
       "marca": "Posh Peanut",
       "nombre": "Swaddle de bambú",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Posh Peanut",
@@ -546,10 +702,66 @@
       "tienda_ayer": "Posh Peanut"
     },
     {
+      "id": "ergobaby_omni360",
+      "marca": "Ergobaby",
+      "nombre": "Portabebé Omni 360",
+      "tc": 3.496,
+      "ranking_tiendas": [
+        {
+          "tienda": "Mercari",
+          "precio_usd": 80.13,
+          "url": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=productid:7784466688947959568,headlineOfferDocid:7784466688947959568,imageDocid:3276899303196841732,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "ERGObaby New In Box Omni360 Baby Carrier - New Kids | Color: Black | Size: l",
+          "envio_gratis": false,
+          "fecha": null,
+          "nota": "9% OFF"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 173.99,
+          "url": "https://www.amazon.com/dp/B07B41952V",
+          "titulo": "Ergobaby Omni Classic Baby Carrier for Newborn to Toddlers 0-48 Months",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "ANB Baby",
+          "precio_usd": 180.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=catalogid:4022994461372186654,productid:1469736614727104837,headlineOfferDocid:2291063125850056907,imageDocid:19317140495333695,rds:PC_16036147784044059176|PROD_PC_16036147784044059176,gpcid:16036147784044059176,mid:576462916469433848,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Ergobaby Baby Carrier Omni 360",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
+        }
+      ],
+      "lima_estimado": true,
+      "busqueda_lima": "Ergobaby Omni 360",
+      "ofertas_lima": [],
+      "precio_usa_usd": 80.13,
+      "tienda_ganadora": "Mercari",
+      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=productid:7784466688947959568,headlineOfferDocid:7784466688947959568,imageDocid:3276899303196841732,pvt:hg&hl=en&gl=us&udm=28",
+      "titulo_ganador": "ERGObaby New In Box Omni360 Baby Carrier - New Kids | Color: Black | Size: l",
+      "envio_gratis": false,
+      "fecha_precio_usa": null,
+      "nota_usa": "9% OFF",
+      "precio_lima_ref_pen": 1250,
+      "tienda_lima_ref": "Referencia manual",
+      "costo_lima_pen": 350,
+      "venta_objetivo_pen": 1150,
+      "margen_pen": 800,
+      "margen_pct": 69.6,
+      "estado": "VERDE",
+      "precio_usa_ayer": 89.13,
+      "delta_pct_vs_ayer": -10.1,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Mercari"
+    },
+    {
       "id": "aden_anais_muselina",
       "marca": "Aden",
       "nombre": "Manta muselina pack x4",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Poshmark",
@@ -557,7 +769,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:1690845261385781630,headlineOfferDocid:1690845261385781630,imageDocid:9470521711788882327,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais Bedding | New Aden + Anais 4-Pack Classic Cotton Muslin Swaddle Blankets | Color: White | Size: Os | Mkmilano's Closet",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -566,7 +778,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:13452380263062727499,headlineOfferDocid:13452380263062727499,imageDocid:8625253621649044143,rds:PC_896378160520222266|PROD_PC_896378160520222266,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "aden + anais Essentials Classic Muslin Swaddle Blankets 4 Pack - New Kids | Color: Green/White/Orange",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -575,7 +787,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:12910646383352311847,productid:12434306384861561592,headlineOfferDocid:13498838432994704775,imageDocid:16605144060655482576,rds:PC_15979874314989974574|PROD_PC_15979874314989974574,gpcid:15979874314989974574,mid:576462918274056626,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "aden + anais Cotton Muslin Swaddles",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -584,7 +796,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:6776073945529870444,headlineOfferDocid:6776073945529870444,imageDocid:1455849424783758693,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais 4-Pack 100% Cotton Muslin Swaddles",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -593,7 +805,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:7145693225238045203,headlineOfferDocid:7145693225238045203,imageDocid:16449920377981890031,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "New Aden + Anais Classic Muslin Swaddle 4 Pack Cotton Blankets Sage Green Nature",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -602,7 +814,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:8750611570744009761,productid:12654447387943147604,headlineOfferDocid:17457442529702274516,imageDocid:5844236425545700493,rds:PC_12650601456046895103|PROD_PC_12650601456046895103,gpcid:12650601456046895103,mid:576462581785713389,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "aden + anais essentials Cotton Muslin Swaddles",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "20% OFF"
         },
         {
@@ -611,7 +823,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:10553888973232349952,headlineOfferDocid:10553888973232349952,imageDocid:4806065880462342900,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais 100% Cotton Muslin Swaddle Blankets 4 Pack, 44x44",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -620,14 +832,14 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:11594779037790444579,productid:1116604354179252715,headlineOfferDocid:13266254627440906055,imageDocid:15782420770822754227,rds:PC_14424038398648778253|PROD_PC_14424038398648778253,gpcid:14424038398648778253,mid:576462918044363176,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais Cotton Muslin Swaddle 4 Pack",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
           "tienda": "Amazon",
           "precio_usd": 39.95,
-          "url": "https://www.amazon.com/dp/B0B8TCTXBV",
-          "titulo": "aden + anais Essentials Cotton Muslin Swaddle, Breathable Baby Blanket, Ideal for Boys, Girls, Newborns, Babies & Infants, Receiving Blanket, Soft and Lightweight Wrap, 4 Pack, Alphabet Animals",
+          "url": "https://www.amazon.com/dp/B0CNKWGYXK",
+          "titulo": "aden + anais Essentials Baby Muslin Swaddle Blankets, Newborn Receiving Blanket for Swaddling, 100% Cotton Baby Swaddle Wrap, 4 Pack, Country Floral",
           "envio_gratis": true,
           "fecha": null,
           "nota": ""
@@ -638,7 +850,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:16616217119773507771,headlineOfferDocid:16616217119773507771,imageDocid:2435262948639936741,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais Classic Swaddles 4 Pack",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -647,7 +859,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:1610899487389143331,productid:17314589718306301912,headlineOfferDocid:12746450864675373732,imageDocid:6604058783955752242,rds:PC_896378160520222266|PROD_PC_896378160520222266,gpcid:5083448353977701504,mid:576462576353834647,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais Swaddle 4-Pack",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -656,7 +868,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:10381504586677908355,headlineOfferDocid:10381504586677908355,imageDocid:18438522861931714320,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + Anais Cotton Muslin Swaddle -- 4-pack Outdoors",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -665,7 +877,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=catalogid:10867728150083345850,productid:3744277663609657118,headlineOfferDocid:11275217275395014285,imageDocid:13760422464302649537,rds:PC_5083448353977701504|PROD_PC_5083448353977701504,gpcid:15879192185256616601,mid:576462901876909535,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Aden + anais Cotton Muslin Swaddle",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         }
       ],
@@ -677,25 +889,25 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=aden + anais muslin swaddle 4 pack&prds=productid:1690845261385781630,headlineOfferDocid:1690845261385781630,imageDocid:9470521711788882327,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Aden + Anais Bedding | New Aden + Anais 4-Pack Classic Cotton Muslin Swaddle Blankets | Color: White | Size: Os | Mkmilano's Closet",
       "envio_gratis": false,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-31",
       "nota_usa": "",
       "precio_lima_ref_pen": 310,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 88,
+      "costo_lima_pen": 87,
       "venta_objetivo_pen": 285,
       "margen_pen": 198,
-      "margen_pct": 69.3,
+      "margen_pct": 69.4,
       "estado": "VERDE",
-      "precio_usa_ayer": 13.5,
-      "delta_pct_vs_ayer": 48.1,
+      "precio_usa_ayer": 20.0,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
-      "tienda_ayer": "Depop"
+      "tienda_ayer": "Poshmark"
     },
     {
       "id": "kyte_sleep_bag",
       "marca": "Kyte Baby",
       "nombre": "Saco de dormir 1.0 TOG",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Me 'n Mommy To Be",
@@ -734,15 +946,6 @@
           "nota": ""
         },
         {
-          "tienda": "Kyte Baby (sitio oficial)",
-          "precio_usd": 55.0,
-          "url": "https://kytebaby.com/products/sleep-bag-in-oat-1-0",
-          "titulo": "Sleep Bag in Oat 1.0 TOG | Bamboo Sleep Sack | Kyte Baby",
-          "envio_gratis": false,
-          "fecha": null,
-          "nota": ""
-        },
-        {
           "tienda": "Lullaby Lane",
           "precio_usd": 55.0,
           "url": "https://www.google.com/search?ibp=oshop&q=Kyte Baby sleep bag 1.0 TOG&prds=productid:8402201387653800535,headlineOfferDocid:8402201387653800535,imageDocid:13524808011451284388,pvt:hg&hl=en&gl=us&udm=28",
@@ -776,6 +979,15 @@
           "titulo": "Kyte Baby 1.0 Sleep Bag",
           "envio_gratis": true,
           "fecha": "2026-12-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Kyte Baby (sitio oficial)",
+          "precio_usd": 58.0,
+          "url": "https://kytebaby.com/products/sleep-bag-in-oat-1-0",
+          "titulo": "Sleep Bag in Oat 1.0 TOG | Bamboo Sleep Sack | Kyte Baby",
+          "envio_gratis": false,
+          "fecha": null,
           "nota": ""
         },
         {
@@ -830,7 +1042,7 @@
       "costo_lima_pen": 96,
       "venta_objetivo_pen": 294,
       "margen_pen": 198,
-      "margen_pct": 67.3,
+      "margen_pct": 67.4,
       "estado": "VERDE",
       "precio_usa_ayer": 21.99,
       "delta_pct_vs_ayer": 0.0,
@@ -838,66 +1050,10 @@
       "tienda_ayer": "Me 'n Mommy To Be"
     },
     {
-      "id": "ergobaby_omni360",
-      "marca": "Ergobaby",
-      "nombre": "Portabebé Omni 360",
-      "tc": 3.503,
-      "ranking_tiendas": [
-        {
-          "tienda": "Mercari",
-          "precio_usd": 89.13,
-          "url": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=productid:2782363779210502423,headlineOfferDocid:2782363779210502423,imageDocid:15417672389499720653,rds:PC_16036147784044059176|PROD_PC_16036147784044059176,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "ERGObaby Omni 360 Baby Carrier - New Kids | Color: Gray",
-          "envio_gratis": false,
-          "fecha": "2026-12-26",
-          "nota": "14% OFF"
-        },
-        {
-          "tienda": "mercari",
-          "precio_usd": 120.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=catalogid:4022994461372186654,productid:1469736614727104837,headlineOfferDocid:1891498089384970295,imageDocid:19317140495333695,rds:PC_16036147784044059176|PROD_PC_16036147784044059176,gpcid:16036147784044059176,mid:576462916469433848,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "ERGOBABY BABY CARRIER OMNI 360",
-          "envio_gratis": false,
-          "fecha": "2026-12-26",
-          "nota": ""
-        },
-        {
-          "tienda": "eBay",
-          "precio_usd": 140.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=catalogid:4022994461372186654,productid:1469736614727104837,headlineOfferDocid:12173327206482305454,imageDocid:19317140495333695,rds:PC_16036147784044059176|PROD_PC_16036147784044059176,gpcid:16036147784044059176,mid:576462916469433848,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "ERGOBABY BABY CARRIER OMNI 360",
-          "envio_gratis": false,
-          "fecha": "2026-12-26",
-          "nota": ""
-        }
-      ],
-      "lima_estimado": true,
-      "busqueda_lima": "Ergobaby Omni 360",
-      "ofertas_lima": [],
-      "precio_usa_usd": 89.13,
-      "tienda_ganadora": "Mercari",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Ergobaby Omni 360 baby carrier&prds=productid:2782363779210502423,headlineOfferDocid:2782363779210502423,imageDocid:15417672389499720653,rds:PC_16036147784044059176|PROD_PC_16036147784044059176,pvt:hg&hl=en&gl=us&udm=28",
-      "titulo_ganador": "ERGObaby Omni 360 Baby Carrier - New Kids | Color: Gray",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-12-26",
-      "nota_usa": "14% OFF",
-      "precio_lima_ref_pen": 1250,
-      "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 390,
-      "venta_objetivo_pen": 1150,
-      "margen_pen": 760,
-      "margen_pct": 66.1,
-      "estado": "VERDE",
-      "precio_usa_ayer": 89.13,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "VERDE",
-      "tienda_ayer": "Mercari"
-    },
-    {
       "id": "solly_fular",
       "marca": "Solly Baby",
       "nombre": "Fular elástico",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Whatnot",
@@ -905,7 +1061,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14920163069195230984,headlineOfferDocid:14920163069195230984,imageDocid:3234747920025917785,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -914,7 +1070,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:4459013089139630680,headlineOfferDocid:4459013089139630680,imageDocid:9924294552653985394,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap, Checkered",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -923,7 +1079,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:6018709816251335994,headlineOfferDocid:6018709816251335994,imageDocid:12051124016462587392,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap - Chambray (Regular)",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -932,7 +1088,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:13899663279529224435,headlineOfferDocid:13899663279529224435,imageDocid:9604665622630797073,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap Almondine Chequer",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -950,7 +1106,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:3870608967830794404,headlineOfferDocid:3870608967830794404,imageDocid:3224685449494207481,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -959,7 +1115,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:7600282879400785884,productid:11046942853053202828,headlineOfferDocid:9058514845161556070,imageDocid:11383626916271623505,rds:PC_4975768309440803064|PROD_PC_4975768309440803064,gpcid:4975768309440803064,mid:576462919128400211,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Pointelle Baby Wrap Carrier Newborn Ready",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": "20% OFF"
         },
         {
@@ -977,7 +1133,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:18141784575702413560,productid:12925651172036928562,headlineOfferDocid:17888508379690727085,imageDocid:14830598263876544049,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -986,25 +1142,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:8801464903921701980,headlineOfferDocid:8801464903921701980,imageDocid:7961754375887300925,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Ivy Green Baby Wrap",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
-          "nota": ""
-        },
-        {
-          "tienda": "TikTok Shop",
-          "precio_usd": 74.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:18141784575702413560,productid:12925651172036928562,headlineOfferDocid:260086083932905612,imageDocid:14830598263876544049,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:17445348394396279810,mid:576462866778339717,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Solly Baby Wrap",
-          "envio_gratis": true,
-          "fecha": "2026-12-26",
-          "nota": ""
-        },
-        {
-          "tienda": "Mason & Crew Kids Boutique",
-          "precio_usd": 74.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:11610118863947307405,headlineOfferDocid:11610118863947307405,imageDocid:2187359470654802091,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Solly Baby Wrap Carrier | Mason & Crew Fargo Cream Floral",
-          "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -1013,16 +1151,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:5314071659751746258,headlineOfferDocid:5314071659751746258,imageDocid:7838008669382283074,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Solly Baby Wrap BLUETOILE",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
-          "nota": ""
-        },
-        {
-          "tienda": "west elm",
-          "precio_usd": 84.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=catalogid:5371226567388912985,productid:9331726188716867559,headlineOfferDocid:8663561207798746252,imageDocid:13360516562023884115,rds:PC_17445348394396279810|PROD_PC_17445348394396279810,gpcid:13086285363832795730,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "West Elm Solly Baby Wrap",
-          "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         }
       ],
@@ -1034,14 +1163,14 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Solly Baby wrap&prds=productid:14920163069195230984,headlineOfferDocid:14920163069195230984,imageDocid:3234747920025917785,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Solly Baby Wrap",
       "envio_gratis": false,
-      "fecha_precio_usa": "2026-12-26",
+      "fecha_precio_usa": null,
       "nota_usa": "",
       "precio_lima_ref_pen": 490,
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 153,
       "venta_objetivo_pen": 451,
       "margen_pen": 298,
-      "margen_pct": 66.0,
+      "margen_pct": 66.1,
       "estado": "VERDE",
       "precio_usa_ayer": 35.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1052,7 +1181,7 @@
       "id": "halo_sleepsack",
       "marca": "Halo",
       "nombre": "Saco de dormir SleepSack",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "eBay",
@@ -1060,7 +1189,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:14864716789072012291,productid:18236441034684951389,headlineOfferDocid:3625965588616729990,imageDocid:6885306076797859603,rds:PC_10743724719545818629|PROD_PC_10743724719545818629,gpcid:10743724719545818629,mid:576462912425587842,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "HALO Micro Fleece Sleepsack Swaddle",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1069,7 +1198,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:3185257207749280906,headlineOfferDocid:3185257207749280906,imageDocid:17392509213632236582,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack/Wearable Blanket Microfleece - New Kids | Color: White | Size: m",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "14% OFF"
         },
         {
@@ -1078,7 +1207,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:982658107216057158,productid:1356322877531680898,headlineOfferDocid:13821994108707010178,imageDocid:14535130673798572565,rds:PC_4500276547896153356|PROD_PC_4500276547896153356,gpcid:4500276547896153356,mid:576462916466436659,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack Wearable Blanket Velboa",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "20% OFF"
         },
         {
@@ -1087,7 +1216,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:15571326880680751151,headlineOfferDocid:15571326880680751151,imageDocid:11854448831899986037,rds:PC_211131897989035573|PROD_PC_211131897989035573,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "HALO SleepSack Wearable Blanket Midnight Moons Grey L",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1096,7 +1225,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:413671631472021583,headlineOfferDocid:413671631472021583,imageDocid:4974112009312976490,rds:PC_211131897989035573|PROD_PC_211131897989035573,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack Wearable Blanket Midnight Moons Gray, Large",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1105,7 +1234,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:2811776145043235547,productid:13340724160746638197,headlineOfferDocid:15185491857183222361,imageDocid:10446962651995332734,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack Fleece Wearable Blanket",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "10% OFF"
         },
         {
@@ -1123,7 +1252,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:2811776145043235547,productid:13340724160746638197,headlineOfferDocid:16913868869595741387,imageDocid:10446962651995332734,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack Fleece Wearable Blanket",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1132,7 +1261,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:2811776145043235547,productid:13340724160746638197,headlineOfferDocid:81865115990810417,imageDocid:10446962651995332734,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,gpcid:17372620957886624468,mid:576462502626064798,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo SleepSack Fleece Wearable Blanket",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1141,7 +1270,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12734867395326942583,productid:15876671186066446275,headlineOfferDocid:9298848262038531795,imageDocid:16779313939697979291,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo Cotton SleepSack Wearable Blanket",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1150,7 +1279,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12734867395326942583,productid:15876671186066446275,headlineOfferDocid:7445430360527004770,imageDocid:16779313939697979291,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo Cotton SleepSack Wearable Blanket",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1159,7 +1288,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:14864716789072012291,productid:18236441034684951389,headlineOfferDocid:14914592992025757110,imageDocid:6885306076797859603,rds:PC_10743724719545818629|PROD_PC_10743724719545818629,gpcid:10743724719545818629,mid:576462912425587842,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "HALO Micro Fleece Sleepsack Swaddle",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1168,7 +1297,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=productid:17998877734429644546,headlineOfferDocid:17998877734429644546,imageDocid:17266886521809188485,rds:PC_17372620957886624468|PROD_PC_17372620957886624468,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo Pajamas | Halo Innovations Sleepsack Wearable Blanket Micro Fleece | Color: Blue | Size: 12-18mb | Christian_Posh's Closet",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1177,7 +1306,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:9405094011337612163,productid:7844383730914189446,headlineOfferDocid:589130105916347756,imageDocid:14089142213076508385,rds:PC_3622602081202658788|PROD_PC_3622602081202658788,gpcid:3622602081202658788,mid:576462919381887418,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "HALO Sleepsack Wearable Baby Blanket Micro-Fleece",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1186,7 +1315,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:8127557222513364339,productid:5521969759804032043,headlineOfferDocid:8306457454006717279,imageDocid:17321341959820117506,rds:PC_1576702370962515801|PROD_PC_1576702370962515801,gpcid:1576702370962515801,mid:576462851343411993,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "HALO Supersoft Bamboo Sleepsack Wearable Blanket",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1195,7 +1324,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:12734867395326942583,productid:15876671186066446275,headlineOfferDocid:13944915572358292302,imageDocid:16779313939697979291,rds:PC_211131897989035573|PROD_PC_211131897989035573,gpcid:211131897989035573,mid:576462895691037436,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Halo Cotton SleepSack Wearable Blanket",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         }
       ],
@@ -1207,17 +1336,17 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Halo SleepSack wearable blanket&prds=catalogid:14864716789072012291,productid:18236441034684951389,headlineOfferDocid:3625965588616729990,imageDocid:6885306076797859603,rds:PC_10743724719545818629|PROD_PC_10743724719545818629,gpcid:10743724719545818629,mid:576462912425587842,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "HALO Micro Fleece Sleepsack Swaddle",
       "envio_gratis": false,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-31",
       "nota_usa": "",
       "precio_lima_ref_pen": 180,
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 79,
       "venta_objetivo_pen": 166,
       "margen_pen": 87,
-      "margen_pct": 52.4,
+      "margen_pct": 52.5,
       "estado": "VERDE",
-      "precio_usa_ayer": 14.99,
-      "delta_pct_vs_ayer": 20.0,
+      "precio_usa_ayer": 17.99,
+      "delta_pct_vs_ayer": 0.0,
       "estado_ayer": "VERDE",
       "tienda_ayer": "eBay"
     },
@@ -1225,7 +1354,7 @@
       "id": "skip_hop_forma",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila Forma",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Poshmark",
@@ -1233,43 +1362,52 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:9962646712379896962,headlineOfferDocid:9962646712379896962,imageDocid:5380792916797526627,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Bags | Skip Hop Forma Diaper Bag Backpack - Jet Black | Color: Black | Size: Os | Marzig95's Closet",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": "20% OFF"
         },
         {
           "tienda": "Amazon",
-          "precio_usd": 31.53,
-          "url": "https://www.amazon.com/dp/B0G3CTTPNB",
-          "titulo": "Skip Hop Diaper Bag Backpack with Portable Changing Pad Forma Next Black",
+          "precio_usd": 63.99,
+          "url": "https://www.amazon.com/dp/B0731TBBWF",
+          "titulo": "Skip Hop Diaper Bag Backpack: Forma, Multi-Function Baby Travel Bag with Changing Pad & Stroller Attachment, Jet Black",
           "envio_gratis": true,
           "fecha": null,
           "nota": ""
         },
         {
-          "tienda": "Target",
+          "tienda": "Babylist",
           "precio_usd": 78.99,
-          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:15308528460968715497,imageDocid:4223688882207297810,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:6303012978990869664,imageDocid:3276103531756127080,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Forma Diaper Backpack",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
-          "tienda": "Babylist",
-          "precio_usd": 78.99,
-          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:6303012978990869664,imageDocid:4223688882207297810,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
+          "tienda": "Carter's",
+          "precio_usd": 79.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:9461519072436929800,imageDocid:3276103531756127080,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Forma Diaper Backpack",
           "envio_gratis": true,
-          "fecha": "2026-12-26",
+          "fecha": null,
+          "nota": ""
+        },
+        {
+          "tienda": "mimi mono HK",
+          "precio_usd": 91.0,
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:12972636094418624311,headlineOfferDocid:12972636094418624311,imageDocid:702719779851309802,rds:PC_10163717224600314915|PROD_PC_10163717224600314915,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Skip Hop Forma Next Nappy Backpack | Baby Diaper Bag Oat",
+          "envio_gratis": false,
+          "fecha": null,
           "nota": ""
         },
         {
           "tienda": "mimi mono SG",
           "precio_usd": 117.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:14640940830952090163,headlineOfferDocid:14640940830952090163,imageDocid:1044883445116867611,rds:PC_10163717224600314915|PROD_PC_10163717224600314915,pvt:hg&hl=en&gl=us&udm=28",
-          "titulo": "Skip Hop Forma Next Nappy Backpack | Baby Diaper Bag Grey",
+          "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:14506451453865192175,headlineOfferDocid:14506451453865192175,imageDocid:12341112944312575659,rds:PC_10163717224600314915|PROD_PC_10163717224600314915,pvt:hg&hl=en&gl=us&udm=28",
+          "titulo": "Skip Hop Forma Next Nappy Backpack | Baby Diaper Bag Oat",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         },
         {
@@ -1278,7 +1416,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:16859797134451446622,headlineOfferDocid:16859797134451446622,imageDocid:8576402069457874800,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop - Next Forma Diaper Backpack with Stroll & Tote Ultimate Stroller Organizer - Oat",
           "envio_gratis": false,
-          "fecha": "2026-12-26",
+          "fecha": null,
           "nota": ""
         }
       ],
@@ -1309,14 +1447,14 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Skip Hop Forma backpack diaper bag&prds=productid:9962646712379896962,headlineOfferDocid:9962646712379896962,imageDocid:5380792916797526627,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Skip Hop Bags | Skip Hop Forma Diaper Bag Backpack - Jet Black | Color: Black | Size: Os | Marzig95's Closet",
       "envio_gratis": false,
-      "fecha_precio_usa": "2026-12-26",
+      "fecha_precio_usa": null,
       "nota_usa": "20% OFF",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 123,
+      "costo_lima_pen": 122,
       "venta_objetivo_pen": 257,
-      "margen_pen": 134,
-      "margen_pct": 52.3,
+      "margen_pen": 135,
+      "margen_pct": 52.4,
       "estado": "VERDE",
       "precio_usa_ayer": 28.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1327,7 +1465,7 @@
       "id": "hatch_rest2",
       "marca": "Hatch",
       "nombre": "Luz de sueño Rest 2nd Gen",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Mercari",
@@ -1346,6 +1484,15 @@
           "envio_gratis": false,
           "fecha": "2026-12-27",
           "nota": ""
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 79.99,
+          "url": "https://www.amazon.com/dp/B0FL4HDKH7",
+          "titulo": "Hatch Baby Sound Machine & Night Light Routine Builder (Greige)",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
         }
       ],
       "lima_estimado": true,
@@ -1362,8 +1509,8 @@
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 228,
       "venta_objetivo_pen": 478,
-      "margen_pen": 250,
-      "margen_pct": 52.3,
+      "margen_pen": 251,
+      "margen_pct": 52.4,
       "estado": "VERDE",
       "precio_usa_ayer": 52.1,
       "delta_pct_vs_ayer": 0.0,
@@ -1374,7 +1521,7 @@
       "id": "skip_hop_mochila",
       "marca": "Skip Hop",
       "nombre": "Pañalera mochila",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "chhajerenterprises",
@@ -1382,7 +1529,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=productid:12563689411695712387,headlineOfferDocid:12563689411695712387,imageDocid:5655337244469109234,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skiphop Evermore Backpack Diaper Bag in Dusty Lavender",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1400,7 +1547,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=productid:10572006173051841239,headlineOfferDocid:10572006173051841239,imageDocid:9705943248100502655,rds:PC_474479180691606807|PROD_PC_474479180691606807,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Greenwich Chic Diaper Bag Backpack Beige Large Unisex",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1409,7 +1556,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:13543505791989554369,imageDocid:16234702829858239059,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Forma Diaper Backpack",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "34% OFF"
         },
         {
@@ -1418,7 +1565,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=productid:14026195104077796290,headlineOfferDocid:14026195104077796290,imageDocid:1534424329489365889,rds:PC_15869898591349611131|PROD_PC_15869898591349611131,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Mainframe Wide Open Backpack Diaper Bag - New Kids | Color: Black | Size: l",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1427,7 +1574,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:13192913043709138596,productid:14286619091368522776,headlineOfferDocid:10043627849754264736,imageDocid:8535164382437126758,rds:PC_4033211103596277881|PROD_PC_4033211103596277881,gpcid:4033211103596277881,mid:576462918949596705,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Suite 6 in 1 Diaper Backpack Set",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": "25% OFF"
         },
         {
@@ -1436,7 +1583,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:2558621613968142633,productid:3535597300402177073,headlineOfferDocid:13573721548313816082,imageDocid:16234702829858239059,rds:PC_10988352307842757898|PROD_PC_10988352307842757898,gpcid:10988352307842757898,mid:576462576109763924,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Forma Diaper Backpack",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1445,7 +1592,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:992408058173614232,productid:2255831083600530862,headlineOfferDocid:722453380227867511,imageDocid:11757104739233972072,rds:PC_5024236213434869729|PROD_PC_5024236213434869729,gpcid:5024236213434869729,mid:576462864727410168,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Greenwich Simply Chic Convertible Diaper Backpack",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1454,7 +1601,7 @@
           "url": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=catalogid:11091549553796074682,productid:15261025366698985922,headlineOfferDocid:3756695771633513669,imageDocid:16707017354118506742,rds:PC_15869898591349611131|PROD_PC_15869898591349611131,gpcid:15869898591349611131,mid:576462576504525448,pvt:hg&hl=en&gl=us&udm=28",
           "titulo": "Skip Hop Mainframe Wide Open Diaper Backpack",
           "envio_gratis": false,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         }
       ],
@@ -1503,25 +1650,25 @@
       "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Skip Hop diaper bag backpack&prds=productid:12563689411695712387,headlineOfferDocid:12563689411695712387,imageDocid:5655337244469109234,pvt:hg&hl=en&gl=us&udm=28",
       "titulo_ganador": "Skiphop Evermore Backpack Diaper Bag in Dusty Lavender",
       "envio_gratis": false,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-31",
       "nota_usa": "",
       "precio_lima_ref_pen": 279,
       "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 136,
+      "costo_lima_pen": 135,
       "venta_objetivo_pen": 257,
       "margen_pen": 121,
-      "margen_pct": 47.2,
+      "margen_pct": 47.3,
       "estado": "VERDE",
-      "precio_usa_ayer": 39.58,
-      "delta_pct_vs_ayer": -21.7,
-      "estado_ayer": "AMARILLO",
-      "tienda_ayer": "Mercari"
+      "precio_usa_ayer": 31.0,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "chhajerenterprises"
     },
     {
       "id": "kyte_pijama_bambu",
       "marca": "Kyte Baby",
       "nombre": "Pijama con cierre de bambú",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Amazon",
@@ -1529,7 +1676,7 @@
           "url": "https://www.amazon.com/dp/B0FMXX1ZZF",
           "titulo": "KYTE BABY Zippered Footie",
           "envio_gratis": true,
-          "fecha": null,
+          "fecha": "2026-12-31",
           "nota": ""
         },
         {
@@ -1631,25 +1778,25 @@
       "url_ganadora": "https://www.amazon.com/dp/B0FMXX1ZZF",
       "titulo_ganador": "KYTE BABY Zippered Footie",
       "envio_gratis": true,
-      "fecha_precio_usa": null,
+      "fecha_precio_usa": "2026-12-31",
       "nota_usa": "",
       "precio_lima_ref_pen": 230,
       "tienda_lima_ref": "Referencia manual",
       "costo_lima_pen": 116,
       "venta_objetivo_pen": 212,
       "margen_pen": 95,
-      "margen_pct": 45.0,
+      "margen_pct": 45.1,
       "estado": "VERDE",
-      "precio_usa_ayer": 36.0,
-      "delta_pct_vs_ayer": -26.1,
-      "estado_ayer": "AMARILLO",
-      "tienda_ayer": "The Little Cottage"
+      "precio_usa_ayer": 26.59,
+      "delta_pct_vs_ayer": 0.0,
+      "estado_ayer": "VERDE",
+      "tienda_ayer": "Amazon"
     },
     {
       "id": "little_sleepies_pack2",
       "marca": "Little Sleepies",
       "nombre": "Pijama de bambú",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Poshmark",
@@ -1681,7 +1828,7 @@
         {
           "tienda": "Amazon",
           "precio_usd": 38.0,
-          "url": "https://www.amazon.com/dp/B0FH2X6P8N",
+          "url": "https://www.amazon.com/dp/B0BCN4JR3L",
           "titulo": "Little Sleepies Baby Pajamas, Viscose from Bamboo, Newborn Sleeper Baby PJs",
           "envio_gratis": true,
           "fecha": null,
@@ -1718,10 +1865,10 @@
       "nota_usa": "",
       "precio_lima_ref_pen": 210,
       "tienda_lima_ref": "Referencia manual",
-      "costo_lima_pen": 123,
+      "costo_lima_pen": 122,
       "venta_objetivo_pen": 193,
       "margen_pen": 71,
-      "margen_pct": 36.5,
+      "margen_pct": 36.7,
       "estado": "VERDE",
       "precio_usa_ayer": 28.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1732,7 +1879,7 @@
       "id": "kyte_enterizo",
       "marca": "Kyte Baby",
       "nombre": "Enterizo de bambú",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "Kyte Baby",
@@ -1741,6 +1888,15 @@
           "titulo": "Kyte Baby Zipper Shortall Romper in Dachshund",
           "envio_gratis": true,
           "fecha": "2026-12-28",
+          "nota": ""
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 34.99,
+          "url": "https://www.amazon.com/dp/B07JQ39XHT",
+          "titulo": "KYTE BABY Unisex Soft Romper with Snap Closure, 97% Rayon made from Bamboo, 3% Spandex",
+          "envio_gratis": true,
+          "fecha": "2026-12-29",
           "nota": ""
         },
         {
@@ -1795,7 +1951,7 @@
       "costo_lima_pen": 149,
       "venta_objetivo_pen": 230,
       "margen_pen": 81,
-      "margen_pct": 35.3,
+      "margen_pct": 35.4,
       "estado": "VERDE",
       "precio_usa_ayer": 34.0,
       "delta_pct_vs_ayer": 0.0,
@@ -1803,163 +1959,10 @@
       "tienda_ayer": "Kyte Baby"
     },
     {
-      "id": "carters_pants4",
-      "marca": "Carter's",
-      "nombre": "Pack pantalones x4 (control)",
-      "tc": 3.503,
-      "ranking_tiendas": [
-        {
-          "tienda": "Horus Straps Philippines",
-          "precio_usd": 7.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:14354063846780249488,productid:13857200218008145868,headlineOfferDocid:13381685880913855934,imageDocid:16716672539485154909,rds:PC_2724917338066077258|PROD_PC_2724917338066077258,gpcid:2724917338066077258,mid:576462919376959680,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Babies' Simple Joys by Carter's 4-Pack Pant",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": ""
-        },
-        {
-          "tienda": "eBay",
-          "precio_usd": 9.88,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:1878650711131983002,headlineOfferDocid:1878650711131983002,imageDocid:2244520886485262646,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "4 Pairs Carters Infants 3 Mo Joggers Pants Grey Blue",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Mercari",
-          "precio_usd": 10.84,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:7905552146242729258,headlineOfferDocid:7905552146242729258,imageDocid:901858055457551118,rds:PC_6026415172232255332|PROD_PC_6026415172232255332,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Carter's Girl 4-Pack Pull-On Pants Multi Color Sz: 3 Months - New Kids | Color: Pink/White | Size: 0-3 Months",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": "14% OFF"
-        },
-        {
-          "tienda": "Walmart",
-          "precio_usd": 12.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:5573672010970514494,productid:7285171493210261387,headlineOfferDocid:13672717137287827668,imageDocid:8921826279750774419,rds:PC_16896039271690266055|PROD_PC_16896039271690266055,gpcid:16896039271690266055,mid:576462567040487759,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Carter's Child of Mine Baby Pants Four-Pack",
-          "envio_gratis": true,
-          "fecha": "2026-12-27",
-          "nota": "14% OFF"
-        },
-        {
-          "tienda": "Amazon",
-          "precio_usd": 17.5,
-          "url": "https://www.amazon.com/dp/B07964B1GK",
-          "titulo": "Simple Joys by Carter's unisex-baby 4-pack Fleece Pants",
-          "envio_gratis": true,
-          "fecha": null,
-          "nota": ""
-        },
-        {
-          "tienda": "Depop",
-          "precio_usd": 23.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:8510508804315154427,headlineOfferDocid:8510508804315154427,imageDocid:12399751333963953509,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Carter's 4-Pack Fleece Sweatpants, 18-24M, Grey/Green",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Carter's",
-          "precio_usd": 24.5,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:13868016549443869359,productid:6833643178437556790,headlineOfferDocid:17825819842542412529,imageDocid:8801224277867630643,rds:PC_12418798407951217532|PROD_PC_12418798407951217532,gpcid:12418798407951217532,mid:576462914130440195,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Carter's Baby Girl 4-Pack Pull-On Cotton Pants",
-          "envio_gratis": true,
-          "fecha": "2026-12-27",
-          "nota": "50% OFF"
-        },
-        {
-          "tienda": "Baby and Toys",
-          "precio_usd": 26.25,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:16585263536213994225,productid:3597321434136308045,headlineOfferDocid:2862473276678767023,imageDocid:17122146156128672527,rds:PC_3167266776604834458|PROD_PC_3167266776604834458,gpcid:3167266776604834458,mid:576462681936594138,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Baby Girls Carter's 4-Pack Pull-On Pants",
-          "envio_gratis": true,
-          "fecha": "2026-12-27",
-          "nota": ""
-        },
-        {
-          "tienda": "Poshmark",
-          "precio_usd": 35.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:17405109611789698058,productid:3634379596122509778,headlineOfferDocid:13801962334852104166,imageDocid:8031268641453736664,gpcid:8715826198547140623,mid:576462581649745607,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Simple Joys by Carter's unisex baby-4-pack Fleece Pants",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": "36% OFF"
-        },
-        {
-          "tienda": "ubuy.com.lb",
-          "precio_usd": 46.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:16639425233226501384,productid:17303934020006153395,headlineOfferDocid:3057614447266359920,imageDocid:11523470350696068295,gpcid:14458613101569366290,mid:576462919194298924,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Simple Joys by Carter's Baby Boys 4-Pack Pant",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": ""
-        },
-        {
-          "tienda": "pristine.mv",
-          "precio_usd": 300.0,
-          "url": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=productid:5973058068129934653,headlineOfferDocid:5973058068129934653,imageDocid:12367321778154742205,rds:PC_693835923884730574|PROD_PC_693835923884730574,pvt:a&hl=en&gl=us&udm=28",
-          "titulo": "Simple Joys by Carter's Baby 4-Pack Pant",
-          "envio_gratis": false,
-          "fecha": "2026-12-27",
-          "nota": ""
-        }
-      ],
-      "lima_estimado": false,
-      "busqueda_lima": "Carters pantalon pack x4 bebe",
-      "ofertas_lima": [
-        {
-          "tienda": "Falabella",
-          "precio_pen": 44.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/20993838/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 149.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21501668/pantalon-bebe-nino-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niño Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 149.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500541/pantalon-bebe-nino-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Buzo Bebé Niño Niña Pack X4 Algodón"
-        },
-        {
-          "tienda": "Falabella",
-          "precio_pen": 149.9,
-          "url": "https://www.falabella.com.pe/falabella-pe/product/21500533/pantalon-bebe-nina-pack-x4-algodon-carters",
-          "titulo": "CARTERS Pantalón Bebé Niña Pack X4 Algodón"
-        }
-      ],
-      "precio_usa_usd": 7.0,
-      "tienda_ganadora": "Horus Straps Philippines",
-      "url_ganadora": "https://www.google.com/search?ibp=oshop&q=Carter's baby 4-pack pants&prds=catalogid:14354063846780249488,productid:13857200218008145868,headlineOfferDocid:13381685880913855934,imageDocid:16716672539485154909,rds:PC_2724917338066077258|PROD_PC_2724917338066077258,gpcid:2724917338066077258,mid:576462919376959680,pvt:a&hl=en&gl=us&udm=28",
-      "titulo_ganador": "Babies' Simple Joys by Carter's 4-Pack Pant",
-      "envio_gratis": false,
-      "fecha_precio_usa": "2026-12-27",
-      "nota_usa": "",
-      "precio_lima_ref_pen": 45,
-      "tienda_lima_ref": "Falabella",
-      "costo_lima_pen": 31,
-      "venta_objetivo_pen": 41,
-      "margen_pen": 11,
-      "margen_pct": 25.8,
-      "estado": "AMARILLO",
-      "precio_usa_ayer": 7.0,
-      "delta_pct_vs_ayer": 0.0,
-      "estado_ayer": "AMARILLO",
-      "tienda_ayer": "Horus Straps Philippines"
-    },
-    {
       "id": "kyte_toalla",
       "marca": "Kyte Baby",
       "nombre": "Toalla con capucha",
-      "tc": 3.503,
+      "tc": 3.496,
       "ranking_tiendas": [
         {
           "tienda": "shopthelittlehen",
@@ -1978,6 +1981,15 @@
           "envio_gratis": false,
           "fecha": "2026-12-29",
           "nota": "LOW PRICE"
+        },
+        {
+          "tienda": "Amazon",
+          "precio_usd": 41.99,
+          "url": "https://www.amazon.com/dp/B0DLH67Z1D",
+          "titulo": "KYTE BABY Hooded Bath Towel, Ultra Soft Bamboo Rayon Terry for Babies & Toddlers, 32 x 32 Inches, Blush",
+          "envio_gratis": true,
+          "fecha": null,
+          "nota": ""
         },
         {
           "tienda": "The Cottage Collective",
@@ -2031,7 +2043,7 @@
       "costo_lima_pen": 175,
       "venta_objetivo_pen": 230,
       "margen_pen": 55,
-      "margen_pct": 23.8,
+      "margen_pct": 24.0,
       "estado": "AMARILLO",
       "precio_usa_ayer": 40.0,
       "delta_pct_vs_ayer": 0.0,
